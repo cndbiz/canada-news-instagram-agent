@@ -1,0 +1,46 @@
+# Thought-provoking Canadian history, on a rotation. wiki = English Wikipedia article title.
+# Picked for debate and curiosity: turning points, injustices, near-misses and "what if" moments.
+topics:
+  - {name: "The Chinese Head Tax", wiki: "Chinese head tax in Canada"}
+  - {name: "The October Crisis", wiki: "October Crisis"}
+  - {name: "The Komagata Maru", wiki: "Komagata Maru incident"}
+  - {name: "The Avro Arrow", wiki: "Avro Canada CF-105 Arrow"}
+  - {name: "The 1995 Quebec Referendum", wiki: "1995 Quebec referendum"}
+  - {name: "Residential schools", wiki: "Canadian Indian residential school system"}
+  - {name: "The Halifax Explosion", wiki: "Halifax Explosion"}
+  - {name: "Japanese Canadian internment", wiki: "Internment of Japanese Canadians"}
+  - {name: "The Persons Case", wiki: "Edwards v Canada (AG)"}
+  - {name: "The Winnipeg General Strike", wiki: "Winnipeg general strike"}
+  - {name: "The North-West Rebellion and Louis Riel", wiki: "North-West Rebellion"}
+  - {name: "The Oka Crisis", wiki: "Oka Crisis"}
+  - {name: "The Conscription Crisis of 1944", wiki: "Conscription Crisis of 1944"}
+  - {name: "The MS St. Louis", wiki: "MS St. Louis"}
+  - {name: "The Sixties Scoop", wiki: "Sixties Scoop"}
+  - {name: "The War of 1812", wiki: "War of 1812"}
+  - {name: "The Canadian Pacific Railway", wiki: "Canadian Pacific Railway"}
+  - {name: "The Klondike Gold Rush", wiki: "Klondike Gold Rush"}
+  - {name: "Vimy Ridge", wiki: "Battle of Vimy Ridge"}
+  - {name: "The Dieppe Raid", wiki: "Dieppe Raid"}
+  - {name: "The Quiet Revolution", wiki: "Quiet Revolution"}
+  - {name: "Patriating the Constitution", wiki: "Patriation"}
+  - {name: "The Meech Lake Accord", wiki: "Meech Lake Accord"}
+  - {name: "The National Energy Program", wiki: "National Energy Program"}
+  - {name: "The Canada-US Free Trade Agreement", wiki: "Canada–United States Free Trade Agreement"}
+  - {name: "The Hudson's Bay Company and Rupert's Land", wiki: "Rupert's Land"}
+  - {name: "The Underground Railroad to Canada", wiki: "Underground Railroad"}
+  - {name: "The Acadian Expulsion", wiki: "Expulsion of the Acadians"}
+  - {name: "The Battle of the Plains of Abraham", wiki: "Battle of the Plains of Abraham"}
+  - {name: "The Franklin Expedition", wiki: "Franklin's lost expedition"}
+  - {name: "The Gouzenko Affair", wiki: "Igor Gouzenko"}
+  - {name: "Pierre Trudeau's 1970 War Measures Act", wiki: "War Measures Act"}
+  - {name: "Medicare and Tommy Douglas", wiki: "Tommy Douglas"}
+  - {name: "The Great Flag Debate", wiki: "Great Canadian flag debate"}
+  - {name: "The Sponsorship Scandal", wiki: "Sponsorship scandal"}
+  - {name: "Expo 67", wiki: "Expo 67"}
+  - {name: "The Summit Series", wiki: "1972 Summit Series"}
+  - {name: "The Indian Act", wiki: "Indian Act"}
+  - {name: "Canada's 1982 Charter of Rights", wiki: "Canadian Charter of Rights and Freedoms"}
+  - {name: "The Montreal Protocol", wiki: "Montreal Protocol"}
+  - {name: "The Canadian Caper", wiki: "Canadian caper"}
+  - {name: "Newfoundland joins Canada", wiki: "Dominion of Newfoundland"}
+  - {name: "The Truth and Reconciliation Commission", wiki: "Truth and Reconciliation Commission of Canada"}

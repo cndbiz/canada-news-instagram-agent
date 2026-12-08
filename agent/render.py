@@ -281,15 +281,18 @@ def render_cta(post: dict, cfg: dict, out_path: Path) -> Path:
     draw_leaf(ImageDraw.Draw(wm), W / 2, H * 0.42, 820, light + (28,))
     img.paste(wm, (0, 0), wm)
     d = ImageDraw.Draw(img)
-    who = "brand" if post["category"] == "BRAND SPOTLIGHT" else "Canadian"
-    lines = ["Who should we", f"feature next?"]
+    if post["category"] == "CANADIAN HISTORY":
+        lines, sub = ["Where do", "you stand?"], "Share your view in the comments."
+    else:
+        who = "brand" if post["category"] == "BRAND SPOTLIGHT" else "Canadian"
+        lines, sub = ["Who should we", "feature next?"], f"Name a {who} in the comments."
     f = _font("InterDisplay-Black.otf", 96)
     y = H * 0.36
     for line in lines:
         d.text((W / 2, y), line, font=f, fill=light, anchor="mm")
         y += 110
     sf = _font("Inter-Regular.otf", 42)
-    d.text((W / 2, y + 40), f"Name a {who} in the comments.", font=sf, fill=light, anchor="mm")
+    d.text((W / 2, y + 40), sub, font=sf, fill=light, anchor="mm")
     d.text((W / 2, H - 200), f"Follow @{cfg['handle']}", font=_font("Inter-Bold.otf", 52), fill=light, anchor="mm")
     d.text((W / 2, H - 135), "for daily Canadian news, brands and icons", font=_font("Inter-Regular.otf", 32),
            fill=light, anchor="mm")

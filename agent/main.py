@@ -6,13 +6,14 @@ tick: at draft time, collect news and build the whole day (feed posts, Reels, ca
 Commands: tick, draft [day], publish [day], approve <day> <numbers|all>, skip <day> <numbers>,
           comment <day> (reads COMMENT_BODY), whoami, refresh-token.
 """
+import json
 import os
 import re
 import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import spotlight, state
+from . import history, spotlight, state
 from .collect import collect
 from .config import ROOT, env, load_config
 from .host import public_url
@@ -109,7 +110,7 @@ def brief_story(news: list[dict], spots: list[dict], cfg, t):
                                           cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker=p["category"],
                                           footer="Full story on our feed today", photo=load_photo(p)))
         if spots:
-            out.append(render_story_frame("list", "Also today", [f"Spotlight: {s['name']}" for s in spots]
+            out.append(render_story_frame("list", "Also today", [_label(s) for s in spots]
                                           + ["Turn on post notifications so you never miss a brief"],
                                           cfg, folder / f"{n:02d}-{len(out) + 1}.jpg", kicker="COMING UP"))
         return out
@@ -117,9 +118,13 @@ def brief_story(news: list[dict], spots: list[dict], cfg, t):
             "source": "", "link": "", "story_title": "brief", "frames_fn": frames}
 
 
+def _label(p: dict) -> str:
+    return f"{'History' if p.get('kind') == 'history' else 'Spotlight'}: {p['name']}"
+
+
 def recap_story(feed: list[dict], cfg, t):
     def frames(folder, n):
-        heads = [f"Spotlight: {p['name']}" if p.get("style") == "spotlight" else p["headline"] for p in feed]
+        heads = [_label(p) if p.get("style") == "spotlight" else p["headline"] for p in feed]
         return [render_story_frame("cover", "Today in Canada", [t.strftime("%A, %B %-d")], cfg,
                                    folder / f"{n:02d}-1.jpg", kicker="DAILY RECAP"),
                 render_story_frame("list", "The day's stories", heads[:6], cfg, folder / f"{n:02d}-2.jpg",
@@ -146,11 +151,13 @@ def draft(cfg, day: str) -> dict:
     slots = sorted(todays_slots(cfg, t), key=slot_minutes)
     feed_news = [s for s in slots if s["kind"] == "news"]
     feed_spot = [s for s in slots if s["kind"] == "spotlight"]
+    feed_hist = [s for s in slots if s["kind"] == "history"]
 
     stories = collect(cfg["sources"], cfg["content"]["max_story_age_hours"], state.seen_links())
     spots = make_spotlights(len(feed_spot), cfg, stories)
     news = pick_and_write(stories, len(feed_news), cfg)
-    news_iter, spot_iter = iter(news), iter(spots)
+    hist = history.make_history(len(feed_hist), cfg) if feed_hist else []
+    news_iter, spot_iter, hist_iter = iter(news), iter(spots), iter(hist)
     weekly = write_weekly(week_headlines(cfg, t), cfg) if any(s["kind"] == "weekly" for s in slots) else None
 
     posts = []
@@ -159,12 +166,14 @@ def draft(cfg, day: str) -> dict:
             post = next(news_iter, None)
         elif s["kind"] == "spotlight":
             post = next(spot_iter, None)
+        elif s["kind"] == "history":
+            post = next(hist_iter, None)
         elif s["kind"] == "weekly":
             post = weekly
         elif s["kind"] == "brief":
-            post = brief_story(news, spots, cfg, t)
+            post = brief_story(news, spots + hist, cfg, t)
         elif s["kind"] == "recap":
-            post = recap_story(news + spots, cfg, t)
+            post = recap_story(news + spots + hist, cfg, t)
         else:
             post = None
         if post:
@@ -354,6 +363,12 @@ def main(argv: list[str]) -> None:
         (state.QUEUE_DIR / f"{day}.json").unlink(missing_ok=True)
         shutil.rmtree(ROOT / "media" / day, ignore_errors=True)
         draft(cfg, day)
+    elif cmd == "preview-history":  # write + render one history carousel to media/preview (not queued)
+        post = history.write_history(history.next_topics(1)[0], cfg)
+        post.update(format="carousel", number=1)
+        attach_photo(post, cfg, "preview")
+        build_media(post, cfg, "preview", [])
+        print(json.dumps({k: post[k] for k in ("name", "hook", "headline", "images", "caption")}, indent=2))
     elif cmd == "publish-now":  # publish one approved post immediately: publish-now <day> <number>
         day, num = argv[1], int(argv[2])
         q = state.load_queue(day)

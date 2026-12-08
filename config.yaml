@@ -4,7 +4,7 @@ timezone: "America/Toronto"
 
 schedule:
   draft_hour: 5                     # local hour to collect news and make drafts
-  # Daily plan. kind: news | spotlight | brief | recap | weekly.  format: single | carousel | reel | story
+  # Daily plan. kind: news | spotlight | history | brief | recap | weekly.  format: single | carousel | reel | story
   # Optional days: [mon, tue, ...] limits a slot to those days.
   slots:
     - {time: "07:00", kind: brief,     format: story}      # Morning Brief Story: top 3 + what's coming
@@ -15,6 +15,7 @@ schedule:
     - {time: "19:30", kind: news,      format: reel}       # evening news Reel
     - {time: "21:00", kind: recap,     format: story}      # Today in Canada recap Story
     - {time: "11:30", kind: weekly,    format: carousel, days: [fri]}   # Week in Canada for professionals
+    - {time: "14:30", kind: history,   format: carousel, days: [mon, wed, sat]}  # thought-provoking Canadian history
 
 reels:
   seconds: 9
@@ -31,8 +32,9 @@ brand:
   muted: "#5A5A5A"
   tone: >
     Confident, sharp and factual, like a trusted Canadian news brand. Proud of
-    Canadian wins, neutral and balanced on politics and controversy. Plain
-    language, short sentences, at most 2 emojis.
+    Canadian wins. Lean into debate: cover controversial and political topics,
+    lay out each side fairly, and end open-ended. Never take a side, in the
+    post or the caption. Plain language, short sentences, at most 2 emojis.
   logo: ""                          # optional path to a PNG logo, e.g. assets/logo.png
 
 content:
@@ -47,6 +49,7 @@ content:
     - "BUSINESS SPOTLIGHT"
     - "FAMOUS CANADIANS"
     - "PEOPLE SPOTLIGHT"
+    - "CANADIAN HISTORY"
   max_story_age_hours: 48
   hashtags_core: ["#Canada", "#CanadaNews", "#Canadian"]
   avoid: "graphic violence, unverified rumours, celebrity gossip, stories with no real Canadian angle"

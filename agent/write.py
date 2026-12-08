@@ -45,14 +45,17 @@ Choosing stories:
 Writing:
 - Everything in your own words. Never copy sentences from the source; do not quote more than five words.
 - Use only facts present in the story text. Do not invent numbers, names, quotes or dates.
-- Politics and controversy: strictly neutral and non-partisan. Report what happened and who said what; \
-no opinions, no loaded words, no taking sides. Attribute claims ("the government says", "critics argue").
+- Controversy drives engagement: do pick debated and political stories, and frame the tension \
+(what each side wants, what is at stake). But stay strictly neutral and non-partisan in the image text \
+and the caption: report what happened and who said what, give each side fairly, no opinions, no loaded \
+words, never imply who is right. Attribute claims ("the government says", "critics argue").
 - Categories allowed: {categories}.
 - Hooks: the first caption line and the image hook must make people stop scrolling: create curiosity, \
 name the stakes for Canadians, or lead with the surprising number. Specific and accurate; no clickbait, no ALL CAPS, \
 no "you won't believe".
 - Caption: the hook line, then 2 to 3 short sentences on what happened and why it matters to Canadians, \
-then a question that invites comments (for politics, ask for views without leading). \
+then an open-ended question that invites comments (on debated topics, ask where people stand \
+without leading them toward an answer). \
 Do not include hashtags or the source in the caption; they are added later.
 - Hashtags: specific and relevant (place, party, industry, person), mixed with broad Canadian news tags. No banned or spammy tags."""
 
