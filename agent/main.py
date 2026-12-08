@@ -403,6 +403,33 @@ def main(argv: list[str]) -> None:
         p.update(status="approved", old_permalink=p.pop("permalink", ""), slot="breaking")
         state.save_queue(day, q)
         print(f"[redo] #{num} rebuilt: {p.get('photo_credit')} layout={p.get('layout')}")
+    elif cmd == "reel-variants":  # reel-variants <day> <n>: try re-encodes until Instagram accepts one
+        import subprocess
+        from .publish import _publish_reel_once
+        day, num = argv[1], int(argv[2])
+        q = state.load_queue(day)
+        p = next(x for x in q["posts"] if x["number"] == num)
+        src = ROOT / p["video"]
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        uid = env("IG_USER_ID")
+        base = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-movflags", "+faststart",
+                "-use_editlist", "0"]
+        variants = {
+            "no_audio": base + ["-profile:v", "main", "-level", "4.1", "-an"],
+            "aac48": base + ["-profile:v", "main", "-level", "4.1", "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k"],
+            "baseline_no_audio": base + ["-profile:v", "baseline", "-level", "4.0", "-an"],
+        }
+        for name, args in variants.items():
+            out = src.with_name(src.stem + f"-{name}.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), *args, str(out)], check=True)
+            try:
+                link = _publish_reel_once(ig, uid, out, p["caption"], public_url(ROOT / p["image"], cfg))
+                p.update(status="posted", permalink=link, posted_at=now(cfg).isoformat(), reel_variant=name)
+                state.save_queue(day, q)
+                print(f"[reel-variants] {name} WORKED: {link}")
+                break
+            except RuntimeError as exc:
+                print(f"[reel-variants] {name} failed: {str(exc)[:160]}")
     elif cmd == "photo-test":  # photo-test "Name" ["Name" ...]: which people have a usable free photo
         for name in [n.strip() for n in " ".join(argv[1:]).split(",") if n.strip()]:
             hit = find_photo([], name, person=name)
