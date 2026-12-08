@@ -112,7 +112,7 @@ def publish_reel(ig: "Instagram", user_id: str, video_path, caption: str, cover_
 def _publish_reel_once(ig: "Instagram", user_id: str, video_path, caption: str, cover_url: str = "",
                        video_url: str = "") -> str:
     """Uploads the video file directly (resumable upload), so it needs no public video host."""
-    params = {"media_type": "REELS", "caption": caption, "share_to_feed": "true"}
+    params = {"media_type": "REELS", "caption": caption}
     if cover_url:
         params["cover_url"] = cover_url
     if video_url:
@@ -129,7 +129,14 @@ def _publish_reel_once(ig: "Instagram", user_id: str, video_path, caption: str, 
         if not up.ok:
             raise RuntimeError(f"Reel upload failed: {up.status_code} {up.text}")
     _wait(ig, container, tries=120, delay=5)
-    return _finish(ig, user_id, container)
+    for i in range(3):  # Reels sometimes report FINISHED a little before they can be published
+        time.sleep(15 + 30 * i)
+        try:
+            return _finish(ig, user_id, container)
+        except RuntimeError as exc:
+            if i == 2:
+                raise
+            print(f"[reel] publish not ready yet, retrying: {str(exc)[:120]}")
 
 
 def publish_story(ig: "Instagram", user_id: str, image_url: str) -> str:
