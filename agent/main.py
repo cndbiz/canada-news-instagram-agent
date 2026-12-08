@@ -243,7 +243,12 @@ def check_breaking(cfg, day: str) -> None:
 def write_review(queue: dict, cfg: dict, posts: list[dict], title_note: str = "") -> None:
     """Markdown body for the GitHub approval issue."""
     url = lambda rel: _safe_url(rel, cfg)
-    lines = [f"{title_note}Drafts for **{queue['day']}**. Comment `approve all`, `approve 1 3`, or `skip 2`.", ""]
+    if cfg["approval"]["required"]:
+        intro = f"Drafts for **{queue['day']}**. Comment `approve all`, `approve 1 3`, or `skip 2`."
+    else:
+        intro = (f"Today's lineup for **{queue['day']}**. These post automatically at their times. "
+                 "To stop one, comment `skip 2` (its number) before it goes out.")
+    lines = [title_note + intro, ""]
     for p in posts:
         when = "as soon as approved" if p["slot"] == "breaking" else p["slot"]
         lines.append(f"### {p['number']}. {p['format'].upper()} at {when}: {p['category']}: {p['headline']}")

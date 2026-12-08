@@ -21,7 +21,7 @@ reels:
   audio: ""                         # optional royalty-free track, e.g. assets/music.mp3 (leave empty for silent)
 
 approval:
-  required: true                    # true = drafts wait for "approve" on the GitHub issue
+  required: false                   # true = drafts wait for "approve" on the GitHub issue
                                     # false = posts go out automatically
 
 brand:
