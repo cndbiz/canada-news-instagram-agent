@@ -94,6 +94,23 @@ def publish_carousel(ig: "Instagram", user_id: str, image_urls: list[str], capti
 
 def publish_reel(ig: "Instagram", user_id: str, video_path, caption: str, cover_url: str = "",
                  video_url: str = "") -> str:
+    """Tries the resumable upload first; if Instagram rejects it, retries without the custom cover,
+    then by letting Instagram fetch the video from its public URL."""
+    attempts = [(cover_url, ""), ("", "")]
+    if video_url:
+        attempts.append(("", video_url))
+    last = None
+    for cover, url in attempts:
+        try:
+            return _publish_reel_once(ig, user_id, video_path, caption, cover, url)
+        except RuntimeError as exc:
+            last = exc
+            print(f"[reel] attempt failed (cover={'yes' if cover else 'no'}, via={'url' if url else 'upload'}): {str(exc)[:200]}")
+    raise last
+
+
+def _publish_reel_once(ig: "Instagram", user_id: str, video_path, caption: str, cover_url: str = "",
+                       video_url: str = "") -> str:
     """Uploads the video file directly (resumable upload), so it needs no public video host."""
     params = {"media_type": "REELS", "caption": caption, "share_to_feed": "true"}
     if cover_url:

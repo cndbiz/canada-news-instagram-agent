@@ -79,7 +79,7 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
     cmd += ["-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high", "-preset", "medium",
-            "-crf", "20", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out_path)]
+            "-crf", "20", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-use_editlist", "0", str(out_path)]  # Instagram: moov first, no edit lists
     out_path.parent.mkdir(parents=True, exist_ok=True)
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 

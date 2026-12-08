@@ -312,7 +312,8 @@ def publish(cfg, post: dict) -> str:
     if fmt == "carousel":
         return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"])
     if fmt == "reel":
-        return publish_reel(ig, uid, ROOT / post["video"], post["caption"], cover_url=url(post["image"]))
+        return publish_reel(ig, uid, ROOT / post["video"], post["caption"], cover_url=url(post["image"]),
+                            video_url=url(post["video"]))
     if fmt == "story":
         return ", ".join(publish_story(ig, uid, url(i)) for i in post["images"])
     return ig.publish_image(uid, url(post["image"]), post["caption"])
