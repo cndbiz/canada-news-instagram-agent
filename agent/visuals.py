@@ -46,7 +46,7 @@ def pexels(query: str) -> tuple[Image.Image, str] | None:
     return None
 
 
-def _commons_files(params: dict) -> list[dict]:
+def _commons_files(params: dict, min_width: int = 900) -> list[dict]:
     base = {"action": "query", "format": "json", "prop": "imageinfo",
             "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1600}
     r = requests.get("https://commons.wikimedia.org/w/api.php", params={**base, **params}, headers=UA, timeout=25)
@@ -59,21 +59,23 @@ def _commons_files(params: dict) -> list[dict]:
         lic = (meta.get("LicenseShortName") or {}).get("value", "")
         if not FREE.match(lic.strip()) or info.get("mime") not in ("image/jpeg", "image/png"):
             continue
-        if info.get("width", 0) < 900:
+        if info.get("width", 0) < min_width:
             continue
         artist = _clean((meta.get("Artist") or {}).get("value", "")) or "Unknown"
-        out.append({"url": info.get("thumburl") or info["url"], "credit": f"Photo: {artist} / {lic} / Wikimedia Commons",
+        out.append({"title": page.get("title", ""), "url": info.get("thumburl") or info["url"], "credit": f"Photo: {artist} / {lic} / Wikimedia Commons",
                     "w": info.get("width", 1), "h": info.get("height", 1)})
     return out
 
 
-def commons_search(query: str) -> tuple[Image.Image, str] | None:
+def commons_search(query: str, min_width: int = 900, must_contain: str = "") -> tuple[Image.Image, str] | None:
     if not query:
         return None
     try:
         files = _commons_files({"generator": "search", "gsrsearch": f"{query} filetype:bitmap",
-                                "gsrnamespace": 6, "gsrlimit": 10})
+                                "gsrnamespace": 6, "gsrlimit": 20}, min_width)
         for f in files:
+            if must_contain and must_contain.lower() not in f["title"].lower():
+                continue  # for people: the file name must name them, so we never show the wrong person
             img = _download(f["url"])
             if img:
                 return img, f["credit"]
@@ -82,7 +84,7 @@ def commons_search(query: str) -> tuple[Image.Image, str] | None:
     return None
 
 
-def wiki_lead_photo(title: str) -> tuple[Image.Image, str] | None:
+def wiki_lead_photo(title: str, min_width: int = 900) -> tuple[Image.Image, str] | None:
     """Lead image of an English Wikipedia article, only if it is a free Commons file."""
     if not title:
         return None
@@ -94,7 +96,7 @@ def wiki_lead_photo(title: str) -> tuple[Image.Image, str] | None:
         name = page.get("pageimage")
         if not name:
             return None
-        files = _commons_files({"titles": f"File:{name}"})
+        files = _commons_files({"titles": f"File:{name}"}, min_width)
         if files:
             img = _download(files[0]["url"])
             if img:
@@ -104,7 +106,23 @@ def wiki_lead_photo(title: str) -> tuple[Image.Image, str] | None:
     return None
 
 
-def find_photo(queries: list[str], wiki_title: str = "") -> tuple[Image.Image, str] | None:
+def person_photo(name: str, wiki_title: str = "") -> tuple[Image.Image, str] | None:
+    """A free-licence photo of a named person: their Wikipedia lead image, else a Commons file named after them."""
+    hit = wiki_lead_photo(wiki_title or name, min_width=450)
+    if hit:
+        return hit
+    last = name.split("(")[0].split()[-1]
+    for q in (name, f'"{name}"', f"{name} portrait"):
+        hit = commons_search(q, min_width=450, must_contain=last)
+        if hit:
+            return hit
+    print(f"[visuals] no free photo of {name}")
+    return None
+
+
+def find_photo(queries: list[str], wiki_title: str = "", person: str = "") -> tuple[Image.Image, str] | None:
+    if person:
+        return person_photo(person, wiki_title)
     if wiki_title:
         hit = wiki_lead_photo(wiki_title)
         if hit:

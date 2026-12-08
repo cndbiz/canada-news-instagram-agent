@@ -46,7 +46,11 @@ def attach_photo(post: dict, cfg: dict, day: str) -> None:
     """Find a free-licence photo once per post and keep it on disk for every render that needs it."""
     if post.get("format") == "story" or post.get("photo_file") is not None:
         return
-    hit = find_photo(post.get("photo_queries", []), post.get("wiki", ""))
+    if post.get("photo_hit"):  # already found while choosing the spotlight
+        hit = post.pop("photo_hit")
+    else:
+        hit = find_photo(post.get("photo_queries", []), post.get("wiki", ""),
+                         person=post["name"] if post.get("subject_kind") == "person" else "")
     if not hit:
         post["photo_file"] = ""
         return
@@ -199,9 +203,17 @@ def make_spotlights(count: int, cfg: dict, stories) -> list[dict]:
             break
         key = subject["name"].split("(")[0].split()[-1].lower()
         context = "\n".join(f"- {s.title} ({s.source})" for s in stories if key in s.title.lower())[:1500]
+        hit = None
+        if subject["kind"] == "person":  # people always get their photo on the cover
+            hit = find_photo([], subject.get("wiki", ""), person=subject["name"])
+            if not hit:
+                print(f"[spotlight] skipping {subject['name']}: no free photo")
+                spotlight.mark_used(subject["name"])
+                continue
         post = spotlight.write_spotlight(subject, cfg, context)
         spotlight.mark_used(subject["name"])  # thin ones are skipped next time too
         if post:
+            post.update(subject_kind=subject["kind"], photo_hit=hit)
             out.append(post)
     return out
 
@@ -378,6 +390,10 @@ def main(argv: list[str]) -> None:
         (state.QUEUE_DIR / f"{day}.json").unlink(missing_ok=True)
         shutil.rmtree(ROOT / "media" / day, ignore_errors=True)
         draft(cfg, day)
+    elif cmd == "photo-test":  # photo-test "Name" ["Name" ...]: which people have a usable free photo
+        for name in [n.strip() for n in " ".join(argv[1:]).split(",") if n.strip()]:
+            hit = find_photo([], name, person=name)
+            print(f"[photo-test] {name}: {hit[1] if hit else 'NONE'} {hit[0].size if hit else ''}")
     elif cmd == "preview-history":  # write + render one history carousel to media/preview (not queued)
         post = history.write_history(history.next_topics(1)[0], cfg)
         post.update(format="carousel", number=1)
