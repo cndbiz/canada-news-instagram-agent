@@ -1,0 +1,187 @@
+{
+  "day": "2026-12-08",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:00",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-08/01-1.jpg",
+        "media/2026-12-08/01-2.jpg",
+        "media/2026-12-08/01-3.jpg",
+        "media/2026-12-08/01-4.jpg",
+        "media/2026-12-08/01-5.jpg"
+      ],
+      "image": "media/2026-12-08/01-1.jpg",
+      "status": "pending"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Liberals Flip Seats in Closely Watched Byelections",
+      "subline": "Liberal wins come at the expense of both the Conservatives and the Bloc Québécois",
+      "caption": "Byelection night delivered a shake-up on the federal map. 🗳️ The Liberals picked up seats previously held by the Conservatives and the Bloc Québécois. In Ontario's Brantford--Brant-South, Conservative candidate Kevin Davis conceded to Liberal Joy O'Donnell. Observers are calling the result a setback for Conservative Leader Pierre Poilievre, and all parties will be reading the numbers closely. What do you make of these byelection results?\n\nSource: Global News Canada. Summary written by @canadianbusiness; read the full story at Global News Canada.\n\n#Canada #CanadaNews #Canadian #CanadianPolitics #Byelection #CdnPoli #LiberalParty #ConservativeParty #BlocQuebecois #PierrePoilievre #Brantford #Ontario #Quebec #Ottawa",
+      "photo_query": "Parliament Hill Ottawa",
+      "source": "Global News Canada",
+      "link": "https://globalnews.ca/news/12183250/byelections-2026-results/",
+      "story_title": "Liberals takes seats from Conservatives, Bloc in hotly watched byelections",
+      "slot": "07:30",
+      "format": "single",
+      "number": 2,
+      "image": "media/2026-12-08/02.jpg",
+      "status": "pending"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Wayne Gretzky",
+      "headline": "From a Brantford backyard rink to the Great One",
+      "facts": [
+        "Only NHL player to top 200 points in a season, and he did it 4 times",
+        "More career assists than any other player has total points",
+        "Held 61 NHL records when he retired in 1999"
+      ],
+      "slides": [
+        {
+          "title": "Born in Brantford",
+          "body": "Wayne Gretzky was born on January 26, 1961, in Brantford, Ontario. He sharpened his game on a backyard rink and played minor hockey far above the level of kids his age."
+        },
+        {
+          "title": "Brains over brawn",
+          "body": "He was never the biggest or strongest player on the ice. His edge was hockey sense: sharp instincts, stamina and an unmatched ability to read the play."
+        },
+        {
+          "title": "Rewriting the record book",
+          "body": "Over 20 NHL seasons with four teams, he became the league's all-time leader in points and assists. He topped 200 points in a season four times. No one else has done it even once."
+        },
+        {
+          "title": "The Great One's legacy",
+          "body": "When he retired in 1999, he held 61 NHL records. He later worked as a head coach. Surveys of writers, ex-players and coaches led the NHL to call him the greatest player ever."
+        }
+      ],
+      "subline": "",
+      "caption": "A kid from Brantford became the Great One. 🏒\n\nWayne Gretzky learned the game on a backyard rink in Ontario. He wasn't the biggest player, but nobody read the ice better. He finished his career as the NHL's top scorer and assist leader, with more assists than any other player has total points. When he retired in 1999, he owned 61 NHL records. 🇨🇦\n\nWhat's your favourite Gretzky moment or record?\n\nSource: Wikipedia and public records. Know a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadaNews #Canadian #CanadianIcons #WayneGretzky #TheGreatOne #Gretzky #NHL #Hockey #CanadianHockey #Brantford #Ontario #ProudCanadian #HockeyLegend #HockeyHistory #Canadians #CanadianBusiness",
+      "photo_query": "",
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+      "story_title": "Wayne Gretzky",
+      "slot": "10:00",
+      "format": "carousel",
+      "number": 3,
+      "image": "media/2026-12-08/03-1.jpg",
+      "images": [
+        "media/2026-12-08/03-1.jpg",
+        "media/2026-12-08/03-2.jpg",
+        "media/2026-12-08/03-3.jpg",
+        "media/2026-12-08/03-4.jpg",
+        "media/2026-12-08/03-5.jpg",
+        "media/2026-12-08/03-6.jpg"
+      ],
+      "status": "pending"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Bank of Canada Rate Hike Widely Expected This Week",
+      "subline": "Economists see a hike on Wednesday, December 9 as close to certain",
+      "caption": "Borrowing costs could be heading higher. 📈 Economists widely expect the Bank of Canada to raise its key interest rate when it announces its decision on Wednesday, December 9. Markets are treating the move as all but locked in. A hike would affect variable-rate mortgages, lines of credit and loans for households across the country. How would a rate hike affect your budget?\n\nSource: Morningstar. Summary written by @canadianbusiness; read the full story at Morningstar.\n\n#Canada #CanadaNews #Canadian #BankOfCanada #InterestRates #RateHike #CanadianEconomy #Mortgages #CostOfLiving #CanadianHousing #PersonalFinance #Loonie #Economy",
+      "photo_query": "Bank of Canada building",
+      "source": "Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
+      "story_title": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week - Morningstar",
+      "slot": "12:30",
+      "format": "reel",
+      "number": 4,
+      "video": "media/2026-12-08/04-reel.mp4",
+      "image": "media/2026-12-08/04-reel.jpg",
+      "status": "pending"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Loblaw",
+      "headline": "From 1919 to Canada's biggest grocer",
+      "facts": [
+        "Established in 1919 as a Canadian retailer",
+        "Largest food retailer in Canada",
+        "About 220,000 full-time and part-time employees"
+      ],
+      "slides": [
+        {
+          "title": "Rooted in 1919",
+          "body": "Loblaw Companies Limited got its start in 1919. More than a century later, it remains a Canadian-built retail giant."
+        },
+        {
+          "title": "Canada's Top Food Retailer",
+          "body": "Loblaw is now the largest food retailer in the country. Its corporate and franchise supermarkets run under 22 regional and market-segment banners, including Loblaws."
+        },
+        {
+          "title": "Brands Canadians Know",
+          "body": "Its private label lineup includes President's Choice, No Name and Joe Fresh. The range covers groceries, clothing, baby products, pharmaceuticals, phones and financial services."
+        },
+        {
+          "title": "Loblaw Today",
+          "body": "Beyond groceries, Loblaw spans pharmacies, banking and apparel. It employs about 220,000 people and is controlled by George Weston Limited, led by chair Galen G. Weston."
+        }
+      ],
+      "subline": "",
+      "caption": "Chances are, something in your kitchen came from Loblaw. 🛒\n\nFounded in 1919, Loblaw has grown into Canada's largest food retailer.\nIt runs supermarkets under 22 banners, plus pharmacies, banking and apparel.\nIts own brands include President's Choice, No Name and Joe Fresh.\nAbout 220,000 people work across the company.\n\nWhat's your go-to President's Choice or No Name product? Tell us below 👇\n\nSource: Wikipedia and public records. Know a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadaNews #Canadian #CanadianIcons #Loblaw #Loblaws #PresidentsChoice #NoName #JoeFresh #CanadianBusiness #MadeInCanada #CanadianBrands #Grocery #Retail #CanadianHistory #ShopCanadian",
+      "photo_query": "",
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Loblaw_Companies",
+      "story_title": "Loblaw",
+      "slot": "17:00",
+      "format": "carousel",
+      "number": 5,
+      "image": "media/2026-12-08/05-1.jpg",
+      "images": [
+        "media/2026-12-08/05-1.jpg",
+        "media/2026-12-08/05-2.jpg",
+        "media/2026-12-08/05-3.jpg",
+        "media/2026-12-08/05-4.jpg",
+        "media/2026-12-08/05-5.jpg",
+        "media/2026-12-08/05-6.jpg"
+      ],
+      "status": "pending"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Auto Dealers Want Guardrails on Chinese EV Imports",
+      "subline": "Canada's deal with China allows up to 49,000 Chinese EVs a year at a 6.1% tariff",
+      "caption": "Canada's car dealers are asking Ottawa to set rules for Chinese EVs. An auto dealers group is urging the federal government to adopt guardrails for vehicles coming from China. Earlier this year, Ottawa struck a deal with China allowing up to 49,000 Chinese electric vehicles into Canada each year at a 6.1% tariff. The issue touches car prices, consumer choice and Canada's domestic auto industry. Should Canada add new rules for Chinese-made vehicles?\n\nSource: Global News Canada. Summary written by @canadianbusiness; read the full story at Global News Canada.\n\n#Canada #CanadaNews #Canadian #ElectricVehicles #EV #AutoIndustry #ChineseEVs #CanadaChina #Trade #Tariffs #CanadianBusiness #Cars #CanadianEconomy",
+      "photo_query": "electric car dealership",
+      "source": "Global News Canada",
+      "link": "https://globalnews.ca/news/12182761/chinese-vehicle-guardrails-needed-canada-auto-dealers/",
+      "story_title": "Feds urged to adopt ‘guardrails’ for Chinese vehicles by auto dealers group",
+      "slot": "19:30",
+      "format": "reel",
+      "number": 6,
+      "video": "media/2026-12-08/06-reel.mp4",
+      "image": "media/2026-12-08/06-reel.jpg",
+      "status": "pending"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:00",
+      "format": "story",
+      "number": 7,
+      "images": [
+        "media/2026-12-08/07-1.jpg",
+        "media/2026-12-08/07-2.jpg"
+      ],
+      "image": "media/2026-12-08/07-1.jpg",
+      "status": "pending"
+    }
+  ]
+}
