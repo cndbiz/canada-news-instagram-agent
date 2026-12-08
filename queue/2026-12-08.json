@@ -20,7 +20,7 @@
         "media/2026-12-08/01-5.jpg"
       ],
       "image": "media/2026-12-08/01-1.jpg",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "category": "INTEREST RATES",
@@ -45,7 +45,7 @@
       "photo_file": "media/2026-12-08/02-photo.jpg",
       "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia Commons",
       "image": "media/2026-12-08/02-1.jpg",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "style": "spotlight",
@@ -97,7 +97,7 @@
         "media/2026-12-08/03-5.jpg",
         "media/2026-12-08/03-6.jpg"
       ],
-      "status": "pending"
+      "status": "approved"
     },
     {
       "category": "ECONOMY",
@@ -123,7 +123,7 @@
       "photo_credit": "Photo: TheWxResearcher / CC0 / Wikimedia Commons",
       "video": "media/2026-12-08/04-reel.mp4",
       "image": "media/2026-12-08/04-reel.jpg",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "style": "spotlight",
@@ -176,7 +176,7 @@
         "media/2026-12-08/05-5.jpg",
         "media/2026-12-08/05-6.jpg"
       ],
-      "status": "pending"
+      "status": "approved"
     },
     {
       "category": "POLITICS",
@@ -202,7 +202,7 @@
       "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia Commons",
       "video": "media/2026-12-08/06-reel.mp4",
       "image": "media/2026-12-08/06-reel.jpg",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "category": "DAILY RECAP",
@@ -220,7 +220,7 @@
         "media/2026-12-08/07-2.jpg"
       ],
       "image": "media/2026-12-08/07-1.jpg",
-      "status": "pending"
+      "status": "approved"
     }
   ]
 }
