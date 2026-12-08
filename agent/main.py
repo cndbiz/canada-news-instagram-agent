@@ -349,6 +349,16 @@ def main(argv: list[str]) -> None:
         (state.QUEUE_DIR / f"{day}.json").unlink(missing_ok=True)
         shutil.rmtree(ROOT / "media" / day, ignore_errors=True)
         draft(cfg, day)
+    elif cmd == "publish-now":  # publish one approved post immediately: publish-now <day> <number>
+        day, num = argv[1], int(argv[2])
+        q = state.load_queue(day)
+        post = next(p for p in q["posts"] if p["number"] == num)
+        if post["status"] != "approved":
+            raise SystemExit(f"Post {num} is {post['status']}, not approved")
+        link = publish(cfg, post)
+        post.update(status="posted", permalink=link, posted_at=now(cfg).isoformat())
+        state.save_queue(day, q)
+        print(f"[publish-now] #{num}: {link}")
     elif cmd == "rerender-reels":
         day = argv[1] if len(argv) > 1 else today
         q = state.load_queue(day)

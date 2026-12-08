@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "tick, draft, redraft, publish, whoami"
+        description: "tick, draft, redraft, publish, whoami, approve DAY all, publish-now DAY N"
         default: "tick"
   issue_comment:
     types: [created]
@@ -52,7 +52,7 @@ jobs:
         if: github.event_name != 'issue_comment'
         env:
           COMMAND: ${{ inputs.command || 'tick' }}
-        run: python -m agent.main "$COMMAND"
+        run: python -m agent.main $COMMAND
 
       - name: Save state
         run: |
