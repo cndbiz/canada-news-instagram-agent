@@ -349,7 +349,10 @@ def tick(cfg) -> None:
     day = t.strftime("%Y-%m-%d")
     if t.hour >= cfg["schedule"]["draft_hour"] and not state.load_queue(day):
         draft(cfg, day)
-    if t.hour >= 6:
+    last_file = ROOT / "state" / "last_breaking_check.txt"
+    last = datetime.fromisoformat(last_file.read_text().strip()) if last_file.exists() else None
+    if 6 <= t.hour < 23 and (last is None or (t - last).total_seconds() >= 55 * 60):
+        last_file.write_text(t.isoformat())  # hourly: each check is one Claude call
         check_breaking(cfg, day)
     publish_due(cfg, day, t)
     if t.weekday() == 0 and t.hour == cfg["schedule"]["draft_hour"] and t.minute < 30 \
