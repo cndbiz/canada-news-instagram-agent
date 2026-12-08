@@ -222,8 +222,11 @@ def check_breaking(cfg, day: str) -> None:
     stories = collect(bcfg["sources"], bcfg.get("max_age_hours", 3), state.seen_links())
     if not stories:
         return
-    already = [p.get("story_title", "") for p in queue["posts"]]
-    post = write_breaking(stories, cfg, already)
+    already = [p.get("headline", "") for p in queue["posts"]]
+    for back in range(1, 4):  # also the last 3 days, so old news is not re-posted as breaking
+        old = state.load_queue((now(cfg) - timedelta(days=back)).strftime("%Y-%m-%d"))
+        already += [p.get("headline", "") for p in (old or {}).get("posts", [])]
+    post = write_breaking(stories, cfg, [a for a in already if a], now(cfg).strftime("%A %B %-d, %Y"))
     state.mark_seen([s.link for s in stories])  # screened; don't re-screen
     if not post:
         print("[breaking] nothing major")
@@ -307,6 +310,16 @@ def publish(cfg, post: dict) -> str:
     return ig.publish_image(uid, url(post["image"]), post["caption"])
 
 
+def _uploaded(post: dict, cfg) -> bool:
+    """Instagram fetches media from the public repo, so files made in this run must be pushed first."""
+    import requests
+    files = post.get("images") or [post["image"]]
+    try:
+        return all(requests.head(public_url(ROOT / f, cfg), timeout=15).status_code == 200 for f in files)
+    except Exception:
+        return False
+
+
 def publish_due(cfg, day: str, t) -> None:
     queue = state.load_queue(day)
     if not queue:
@@ -317,6 +330,9 @@ def publish_due(cfg, day: str, t) -> None:
             continue
         due = post["slot"] == "breaking" or slot_minutes({"time": post["slot"]}) <= minutes
         if not due:
+            continue
+        if not _uploaded(post, cfg):
+            print(f"[publish] #{post['number']} waiting for its media to reach GitHub")
             continue
         try:
             link = publish(cfg, post)

@@ -136,11 +136,13 @@ outside the normal schedule. Set is_major=true only for truly major, time-sensit
 a Bank of Canada interest rate decision; major economic data (CPI, jobs, GDP); a sharp TSX or loonie move; \
 a major merger, acquisition, bankruptcy or IPO of a well-known Canadian company; a major national political event \
 (election called, PM or cabinet change, major federal announcement); a national emergency. \
-Ordinary news is not breaking. If is_major is true, write the post with category BREAKING, INTEREST RATES \
+Ordinary news is not breaking. The event itself must have happened or been announced TODAY: \
+a later article, follow-up, analysis or reaction about data or news released on an earlier day is NOT breaking \
+(for example, a jobs report from last Friday re-reported today). If unsure when it happened, set is_major=false. If is_major is true, write the post with category BREAKING, INTEREST RATES \
 or BUSINESS NEWS and put the key number or decision in the headline."""
 
 
-def write_breaking(stories: list[Story], cfg: dict, already: list[str]) -> dict | None:
+def write_breaking(stories: list[Story], cfg: dict, already: list[str], today: str = "") -> dict | None:
     if not stories:
         return None
     listing = "\n".join(f"[{i}] {s.title} ({s.source})\n    {s.summary[:400]}" for i, s in enumerate(stories[:40]))
@@ -153,8 +155,8 @@ def write_breaking(stories: list[Story], cfg: dict, already: list[str]) -> dict 
         betas=["server-side-fallback-2026-07-01"], fallbacks="default",
         output_config={"effort": cfg["claude"].get("effort", "medium")},
         system=system,
-        messages=[{"role": "user", "content": f"Headlines from the last few hours:\n\n{listing}\n\n"
-                   f"Already posted today (do not repeat these stories):\n{done}"}],
+        messages=[{"role": "user", "content": f"Today is {today}.\n\nHeadlines from the last few hours:\n\n{listing}\n\n"
+                   f"Already posted in the last few days (do not repeat these stories):\n{done}"}],
         output_format=Breaking,
     )
     b = response.parsed_output

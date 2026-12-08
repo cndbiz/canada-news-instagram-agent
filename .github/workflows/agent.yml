@@ -2,7 +2,7 @@ name: Instagram agent
 
 on:
   schedule:
-    - cron: "2,32 * * * *"       # every 30 minutes; the agent checks Toronto time itself
+    - cron: "7,22,37,52 * * * *" # every 15 minutes (GitHub often runs these late); the agent checks Toronto time itself
   workflow_dispatch:
     inputs:
       command:
@@ -60,6 +60,14 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add -A queue state media
           git diff --cached --quiet || (git commit -m "agent: update $(date -u +%FT%H:%MZ)" && git push)
+
+      - name: Publish posts whose media was just uploaded
+        if: github.event_name != 'workflow_dispatch' || inputs.command == 'tick'
+        run: |
+          sleep 20
+          python -m agent.main publish
+          git add -A queue state media
+          git diff --cached --quiet || (git commit -m "agent: publish $(date -u +%FT%H:%MZ)" && git push)
 
       - name: Open approval issue
         if: hashFiles('review.md') != ''
