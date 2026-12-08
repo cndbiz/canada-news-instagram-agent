@@ -44,20 +44,27 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
     photo_img = _cover(photo[0], W, 900).convert("RGBA") if photo else None
 
     probe = ImageDraw.Draw(Image.new("RGB", (1, 1)))
-    head_font = _font("InterDisplay-Black.otf", 104)
-    head_lines = _wrap(probe, post["headline"], head_font, W - 2 * pad)
-    while len(head_lines) > 5 and head_font.size > 64:
-        head_font = _font("InterDisplay-Black.otf", head_font.size - 8)
-        head_lines = _wrap(probe, post["headline"], head_font, W - 2 * pad)
-    head_layers = [_text_layer(l, head_font, light) for l in head_lines]
-    line_h = int(head_font.size * 1.14)
+    text_top = 1000 if photo else 560
     sub_font = _font("Inter-Regular.otf", 46)
-    sub_layers = [_text_layer(l, sub_font, (215, 215, 215)) for l in _wrap(probe, post["subline"], sub_font, W - 2 * pad)[:4]]
+    sub_lines = _wrap(probe, post["subline"], sub_font, W - 2 * pad)[:3]
+    size = 104
+    while True:
+        head_font = _font("InterDisplay-Black.otf", size)
+        head_lines = _wrap(probe, post["headline"], head_font, W - 2 * pad)
+        line_h = int(size * 1.14)
+        bottom = text_top + len(head_lines) * line_h + 70 + len(sub_lines) * 62
+        if bottom <= H - 330 or size <= 56:
+            break
+        size -= 6
+    if bottom > H - 330:  # still too tall: drop the subline
+        sub_lines = []
+    head_layers = [_text_layer(l, head_font, light) for l in head_lines]
+    sub_layers = [_text_layer(l, sub_font, (215, 215, 215)) for l in sub_lines]
     cat_layer = _text_layer(post["category"], _font("Inter-Bold.otf", 40), light)
     src_layer = _text_layer(f"Source: {post['source']}  |  Full story in caption", _font("Inter-Regular.otf", 32), (200, 200, 200))
+    credit_layer = _text_layer(photo[1][:70], _font("Inter-Regular.otf", 22), (190, 190, 190)) if photo else None
     handle_layer = _text_layer(f"@{cfg['handle']}", _font("Inter-Bold.otf", 44), light)
 
-    text_top = 1000 if photo_img else 560
     hook_text = post.get("hook", "")
     intro = 1.6 if hook_text else 0.0
     hook_f = _font("InterDisplay-Black.otf", 110)
@@ -128,6 +135,8 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
         for i, layer in enumerate(sub_layers):
             _paste_fade(frame, layer, (pad, sub_top + i * 62), _ease((t - start - 0.3 - i * 0.15) / 0.5))
 
+        if credit_layer:
+            _paste_fade(frame, credit_layer, (W - pad - credit_layer.width, 860), 1)
         # Footer
         d.rectangle([0, H - 190, W, H], fill=red)
         _paste_fade(frame, handle_layer, (pad, H - 140), 1)
