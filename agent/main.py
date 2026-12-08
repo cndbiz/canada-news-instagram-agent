@@ -390,6 +390,18 @@ def main(argv: list[str]) -> None:
         (state.QUEUE_DIR / f"{day}.json").unlink(missing_ok=True)
         shutil.rmtree(ROOT / "media" / day, ignore_errors=True)
         draft(cfg, day)
+    elif cmd == "redo":  # redo <day> <n>: find a fresh photo, rebuild media and queue it to post again
+        day, num = argv[1], int(argv[2])
+        q = state.load_queue(day)
+        p = next(x for x in q["posts"] if x["number"] == num)
+        p.pop("photo_file", None)
+        if p.get("style") == "spotlight" and p.get("category") == "CANADIAN ICON":
+            p["subject_kind"] = "person"
+        attach_photo(p, cfg, day)
+        build_media(p, cfg, day, [])
+        p.update(status="approved", old_permalink=p.pop("permalink", ""), slot="breaking")
+        state.save_queue(day, q)
+        print(f"[redo] #{num} rebuilt: {p.get('photo_credit')} layout={p.get('layout')}")
     elif cmd == "photo-test":  # photo-test "Name" ["Name" ...]: which people have a usable free photo
         for name in [n.strip() for n in " ".join(argv[1:]).split(",") if n.strip()]:
             hit = find_photo([], name, person=name)
