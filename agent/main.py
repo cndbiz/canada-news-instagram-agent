@@ -80,6 +80,10 @@ def build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
     if fmt == "reel":
         video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo)
         post.update(video=rel(video), image=rel(video.with_suffix(".jpg")))
+        # 4:5 feed image of the same story, posted instead if Instagram rejects the Reel
+        layout = layouts.choose(post, photo, recent)
+        feed = layouts.LAYOUTS[layout](post, cfg, folder / f"{n:02d}-feed.jpg", photo)
+        post["fallback_image"] = rel(feed)
     elif fmt == "story":
         post["images"] = [rel(p) for p in post.pop("frames_fn")(folder, n)]
         post["image"] = post["images"][0]
@@ -312,8 +316,15 @@ def publish(cfg, post: dict) -> str:
     if fmt == "carousel":
         return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"])
     if fmt == "reel":
-        return publish_reel(ig, uid, ROOT / post["video"], post["caption"], cover_url=url(post["image"]),
-                            video_url=url(post["video"]))
+        try:
+            return publish_reel(ig, uid, ROOT / post["video"], post["caption"], cover_url=url(post["image"]),
+                                video_url=url(post["video"]))
+        except RuntimeError as exc:
+            if not post.get("fallback_image"):
+                raise
+            print(f"[publish] Reel #{post['number']} rejected, posting it as an image: {str(exc)[:150]}")
+            post["posted_as"] = "image (Reel rejected)"
+            return ig.publish_image(uid, url(post["fallback_image"]), post["caption"])
     if fmt == "story":
         return ", ".join(publish_story(ig, uid, url(i)) for i in post["images"])
     return ig.publish_image(uid, url(post["image"]), post["caption"])
@@ -322,7 +333,7 @@ def publish(cfg, post: dict) -> str:
 def _uploaded(post: dict, cfg) -> bool:
     """Instagram fetches media from the public repo, so files made in this run must be pushed first."""
     import requests
-    files = post.get("images") or [post["image"]]
+    files = (post.get("images") or [post["image"]]) + ([post["fallback_image"]] if post.get("fallback_image") else [])
     try:
         return all(requests.head(public_url(ROOT / f, cfg), timeout=15).status_code == 200 for f in files)
     except Exception:

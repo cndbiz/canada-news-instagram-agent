@@ -96,7 +96,7 @@ def publish_reel(ig: "Instagram", user_id: str, video_path, caption: str, cover_
                  video_url: str = "") -> str:
     """Tries the resumable upload first; if Instagram rejects it, retries without the custom cover,
     then by letting Instagram fetch the video from its public URL."""
-    attempts = [(cover_url, ""), ("", "")]
+    attempts = [(cover_url, "")]
     if video_url:
         attempts.append(("", video_url))
     last = None
@@ -129,12 +129,12 @@ def _publish_reel_once(ig: "Instagram", user_id: str, video_path, caption: str, 
         if not up.ok:
             raise RuntimeError(f"Reel upload failed: {up.status_code} {up.text}")
     _wait(ig, container, tries=120, delay=5)
-    for i in range(3):  # Reels sometimes report FINISHED a little before they can be published
+    for i in range(2):  # Reels sometimes report FINISHED a little before they can be published
         time.sleep(15 + 30 * i)
         try:
             return _finish(ig, user_id, container)
         except RuntimeError as exc:
-            if i == 2:
+            if i == 1 or '"is_transient":false' in str(exc):
                 raise
             print(f"[reel] publish not ready yet, retrying: {str(exc)[:120]}")
 
