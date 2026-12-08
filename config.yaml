@@ -57,6 +57,7 @@ claude:
 
 instagram:
   api_version: "v24.0"
+  user_id: "17841402312734588"       # @canadianbusiness Instagram account ID (from the Meta app)
 
 images:
   # Where Instagram downloads images from (it needs a public https URL).

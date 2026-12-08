@@ -292,7 +292,7 @@ def tick(cfg) -> None:
     if t.weekday() == 0 and t.hour == cfg["schedule"]["draft_hour"] and t.minute < 30 \
             and os.environ.get("IG_ACCESS_TOKEN"):
         try:  # keep the 60-day token alive
-            Instagram(os.environ["IG_ACCESS_TOKEN"]).refresh_token()
+            Instagram(os.environ["IG_ACCESS_TOKEN"], cfg["instagram"]["api_version"]).refresh_token()
             print("[token] refreshed")
         except Exception as exc:
             print(f"[token] refresh failed: {exc}")
@@ -300,6 +300,8 @@ def tick(cfg) -> None:
 
 def main(argv: list[str]) -> None:
     cfg = load_config()
+    if cfg["instagram"].get("user_id") and not os.environ.get("IG_USER_ID"):
+        os.environ["IG_USER_ID"] = str(cfg["instagram"]["user_id"])
     cmd = argv[0] if argv else "tick"
     t = now(cfg)
     today = t.strftime("%Y-%m-%d")
@@ -320,7 +322,7 @@ def main(argv: list[str]) -> None:
     elif cmd == "whoami":
         print(Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"]).me())
     elif cmd == "refresh-token":
-        print(Instagram(env("IG_ACCESS_TOKEN")).refresh_token())
+        print(Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"]).refresh_token())
     else:
         raise SystemExit(__doc__)
 

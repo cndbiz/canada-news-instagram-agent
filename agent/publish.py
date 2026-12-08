@@ -4,12 +4,19 @@ import time
 import requests
 
 BASE = "https://graph.instagram.com"
+FB_BASE = "https://graph.facebook.com"
 
 
 class Instagram:
+    """Works with both token kinds:
+    - Instagram-login tokens (start with "IG") -> graph.instagram.com
+    - Facebook / system-user tokens from "Unified login" (start with "EAA") -> graph.facebook.com,
+      which needs the Instagram account ID (IG_USER_ID)."""
+
     def __init__(self, token: str, version: str = "v24.0"):
         self.token = token
-        self.base = f"{BASE}/{version}"
+        self.facebook = not token.startswith("IG")
+        self.base = f"{FB_BASE if self.facebook else BASE}/{version}"
 
     def _get(self, path, **params):
         r = requests.get(f"{self.base}/{path}", params={**params, "access_token": self.token}, timeout=30)
@@ -24,6 +31,13 @@ class Instagram:
         return r.json()
 
     def me(self) -> dict:
+        if self.facebook:
+            import os
+            uid = os.environ.get("IG_USER_ID", "")
+            if not uid:
+                raise RuntimeError("IG_USER_ID is required with a Facebook/system-user token")
+            info = self._get(uid, fields="id,username,name")
+            return {"user_id": info["id"], "username": info.get("username"), "name": info.get("name")}
         return self._get("me", fields="user_id,username,account_type")
 
     def publish_image(self, user_id: str, image_url: str, caption: str) -> str:
@@ -40,6 +54,8 @@ class Instagram:
         return link or media_id
 
     def refresh_token(self) -> dict:
+        if self.facebook:
+            return {"note": "system-user tokens do not expire; nothing to refresh"}
         r = requests.get(f"{BASE}/refresh_access_token",
                          params={"grant_type": "ig_refresh_token", "access_token": self.token}, timeout=30)
         r.raise_for_status()
