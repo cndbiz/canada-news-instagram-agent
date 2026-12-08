@@ -62,7 +62,7 @@ def _commons_files(params: dict, min_width: int = 900) -> list[dict]:
         if info.get("width", 0) < min_width:
             continue
         artist = _clean((meta.get("Artist") or {}).get("value", "")) or "Unknown"
-        out.append({"title": page.get("title", ""), "url": info.get("thumburl") or info["url"], "credit": f"Photo: {artist} / {lic} / Wikimedia Commons",
+        out.append({"title": page.get("title", ""), "url": info.get("thumburl") or info["url"], "credit": f"Photo: {artist} / {lic} / Wikimedia",
                     "w": info.get("width", 1), "h": info.get("height", 1)})
     return out
 
