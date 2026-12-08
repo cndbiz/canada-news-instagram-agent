@@ -23,57 +23,71 @@
       "status": "pending"
     },
     {
-      "category": "POLITICS",
-      "headline": "Liberals Flip Seats in Closely Watched Byelections",
-      "subline": "Liberal wins come at the expense of both the Conservatives and the Bloc Québécois",
-      "caption": "Byelection night delivered a shake-up on the federal map. 🗳️ The Liberals picked up seats previously held by the Conservatives and the Bloc Québécois. In Ontario's Brantford--Brant-South, Conservative candidate Kevin Davis conceded to Liberal Joy O'Donnell. Observers are calling the result a setback for Conservative Leader Pierre Poilievre, and all parties will be reading the numbers closely. What do you make of these byelection results?\n\nSource: Global News Canada. Summary written by @canadianbusiness; read the full story at Global News Canada.\n\n#Canada #CanadaNews #Canadian #CanadianPolitics #Byelection #CdnPoli #LiberalParty #ConservativeParty #BlocQuebecois #PierrePoilievre #Brantford #Ontario #Quebec #Ottawa",
-      "photo_query": "Parliament Hill Ottawa",
-      "source": "Global News Canada",
-      "link": "https://globalnews.ca/news/12183250/byelections-2026-results/",
-      "story_title": "Liberals takes seats from Conservatives, Bloc in hotly watched byelections",
+      "category": "INTEREST RATES",
+      "headline": "Economists expect the Bank of Canada to raise rates Wednesday",
+      "subline": "A hike would push borrowing costs up for mortgage holders and anyone carrying debt",
+      "caption": "Borrowing in Canada could soon get more expensive. 📈\n\nEconomists expect the Bank of Canada to raise its key interest rate at its Wednesday, December 9 decision. A hike would mean higher costs for variable-rate mortgages, lines of credit and loans. The bigger question now is what the central bank signals for 2027.\n\nHow would a rate hike affect your budget?\n\nSource: Canadian Mortgage Trends. Summary written by @canadianbusiness; read the full story at Canadian Mortgage Trends.\n\n#Canada #CanadaNews #Canadian #BankofCanada #InterestRates #CanadianEconomy #RateHike #Mortgage #CanadianMortgage #CostOfLiving #PersonalFinance #CanadianHousing #Economy #Ottawa",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Tiff Macklem",
+        "Canadian house for sale sign"
+      ],
+      "hook": "A rate hike may be days away",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Canadian Mortgage Trends",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHBSeDRsdlloWkh6U2t6NHh1dFJHaUFJeWp3V1h4eng1S0QyZjJ2bS1GRFZOZVZBbHBaVjZqajN3bnZOUmkweGt5aml6eVVheGE2b3haWnU2N0FlODZkTUFzamdsRElXc1ZyemxiVGRLd2JvQkRtX2w0NVZrallaUUNjXy1NUFRSZkhLVUdBTUZydTkxZi1pRnVyZWs2Y3J6M3Fnb0w4M3pvT28?oc=5",
+      "story_title": "Economists expect a Bank of Canada hike Wednesday. Then what? - Canadian Mortgage Trends",
       "slot": "07:30",
       "format": "single",
       "number": 2,
-      "image": "media/2026-12-08/02.jpg",
+      "photo_file": "media/2026-12-08/02-photo.jpg",
+      "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia Commons",
+      "image": "media/2026-12-08/02-1.jpg",
       "status": "pending"
     },
     {
       "style": "spotlight",
       "category": "CANADIAN ICON",
-      "name": "Wayne Gretzky",
-      "headline": "From a Brantford backyard rink to the Great One",
+      "name": "Russell Peters",
+      "headline": "From Toronto comedy clubs to Netflix history",
+      "hook": "Toronto stand-up who went global",
+      "wiki": "Russell Peters",
       "facts": [
-        "Only NHL player to top 200 points in a season, and he did it 4 times",
-        "More career assists than any other player has total points",
-        "Held 61 NHL records when he retired in 1999"
+        "Started performing stand-up in Toronto in 1989",
+        "Ranked No. 3 on Forbes' highest-paid comedians list in 2013",
+        "Won a Peabody and an International Emmy as a producer"
       ],
       "slides": [
         {
-          "title": "Born in Brantford",
-          "body": "Wayne Gretzky was born on January 26, 1961, in Brantford, Ontario. He sharpened his game on a backyard rink and played minor hockey far above the level of kids his age."
+          "title": "Toronto Beginnings",
+          "body": "Russell Peters was born on September 29, 1970. He first took the stage in Toronto in 1989 and began building his career as a stand-up comedian."
         },
         {
-          "title": "Brains over brawn",
-          "body": "He was never the biggest or strongest player on the ice. His edge was hockey sense: sharp instincts, stamina and an unmatched ability to read the play."
+          "title": "Award-Winning Rise",
+          "body": "His work earned national recognition in 2008, when he won a Gemini Award. He also works as an actor and producer."
         },
         {
-          "title": "Rewriting the record book",
-          "body": "Over 20 NHL seasons with four teams, he became the league's all-time leader in points and assists. He topped 200 points in a season four times. No one else has done it even once."
+          "title": "A Global Milestone",
+          "body": "In 2013, Forbes ranked him third among the world's highest-paid comedians. That same year, he became the first comedian to get a Netflix stand-up special."
         },
         {
-          "title": "The Great One's legacy",
-          "body": "When he retired in 1999, he held 61 NHL records. He later worked as a head coach. Surveys of writers, ex-players and coaches led the NHL to call him the greatest player ever."
+          "title": "Producer and Beyond",
+          "body": "As a producer of Hip-Hop Evolution (2016), he won a Peabody Award and an International Emmy for Best Arts Programming. Today he lives in Los Angeles."
         }
       ],
       "subline": "",
-      "caption": "A kid from Brantford became the Great One. 🏒\n\nWayne Gretzky learned the game on a backyard rink in Ontario. He wasn't the biggest player, but nobody read the ice better. He finished his career as the NHL's top scorer and assist leader, with more assists than any other player has total points. When he retired in 1999, he owned 61 NHL records. 🇨🇦\n\nWhat's your favourite Gretzky moment or record?\n\nSource: Wikipedia and public records. Know a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadaNews #Canadian #CanadianIcons #WayneGretzky #TheGreatOne #Gretzky #NHL #Hockey #CanadianHockey #Brantford #Ontario #ProudCanadian #HockeyLegend #HockeyHistory #Canadians #CanadianBusiness",
-      "photo_query": "",
+      "caption": "From Toronto open mics to comedy history. 🎤\n\nRussell Peters started doing stand-up in Toronto in 1989. He won a Gemini Award in 2008. In 2013, Forbes ranked him No. 3 among the world's highest-paid comedians, and he became the first comedian with a Netflix stand-up special. As a producer, he also won a Peabody and an International Emmy for Hip-Hop Evolution. 🇨🇦\n\nWhat's your favourite Russell Peters bit? Tell us in the comments.\n\nSource: Wikipedia and public records. Know a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadaNews #Canadian #CanadianIcons #RussellPeters #CanadianComedy #StandUpComedy #Toronto #ProudlyCanadian #CanadianTalent #Comedian #Netflix #HipHopEvolution #PeabodyAward #InternationalEmmy #GeminiAward #CanadianBusiness #MadeInCanada",
+      "photo_queries": [],
       "source": "Wikipedia",
-      "link": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
-      "story_title": "Wayne Gretzky",
+      "link": "https://en.wikipedia.org/wiki/Russell_Peters",
+      "story_title": "Russell Peters",
       "slot": "10:00",
       "format": "carousel",
       "number": 3,
+      "photo_file": "",
+      "layout": "spotlight_card",
       "image": "media/2026-12-08/03-1.jpg",
       "images": [
         "media/2026-12-08/03-1.jpg",
@@ -86,17 +100,27 @@
       "status": "pending"
     },
     {
-      "category": "INTEREST RATES",
-      "headline": "Bank of Canada Rate Hike Widely Expected This Week",
-      "subline": "Economists see a hike on Wednesday, December 9 as close to certain",
-      "caption": "Borrowing costs could be heading higher. 📈 Economists widely expect the Bank of Canada to raise its key interest rate when it announces its decision on Wednesday, December 9. Markets are treating the move as all but locked in. A hike would affect variable-rate mortgages, lines of credit and loans for households across the country. How would a rate hike affect your budget?\n\nSource: Morningstar. Summary written by @canadianbusiness; read the full story at Morningstar.\n\n#Canada #CanadaNews #Canadian #BankOfCanada #InterestRates #RateHike #CanadianEconomy #Mortgages #CostOfLiving #CanadianHousing #PersonalFinance #Loonie #Economy",
-      "photo_query": "Bank of Canada building",
-      "source": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
-      "story_title": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week - Morningstar",
+      "category": "ECONOMY",
+      "headline": "Overdue private mortgages are climbing in Toronto and Hamilton",
+      "subline": "Delinquencies on private mortgages are surging, pointing to strain in a riskier corner of the market",
+      "caption": "A risky pocket of Toronto's mortgage market is showing cracks.\n\nLate payments on private mortgages are rising sharply in the Toronto and Hamilton areas. Private lenders often serve borrowers who can't qualify at the big banks, and usually charge higher rates. Rising delinquencies there can be an early sign of pressure on stretched homeowners.\n\nAre you feeling the squeeze on housing costs where you live?\n\nSource: Globe and Mail Business. Summary written by @canadianbusiness; read the full story at Globe and Mail Business.\n\n#Canada #CanadaNews #Canadian #Toronto #Hamilton #TorontoRealEstate #Mortgage #HousingMarket #CanadianHousing #GTA #Ontario #CostOfLiving #CanadianEconomy #RealEstate",
+      "photo_queries": [
+        "Toronto skyline condos",
+        "Hamilton Ontario houses",
+        "Canadian suburban homes"
+      ],
+      "hook": "Toronto's riskiest mortgages are falling behind",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/article-toronto-has-a-growing-pocket-of-risky-mortgages-with-overdue-payments/",
+      "story_title": "Toronto has a growing pocket of risky mortgages with overdue payments",
       "slot": "12:30",
       "format": "reel",
       "number": 4,
+      "photo_file": "media/2026-12-08/04-photo.jpg",
+      "photo_credit": "Photo: TheWxResearcher / CC0 / Wikimedia Commons",
       "video": "media/2026-12-08/04-reel.mp4",
       "image": "media/2026-12-08/04-reel.jpg",
       "status": "pending"
@@ -104,40 +128,45 @@
     {
       "style": "spotlight",
       "category": "BRAND SPOTLIGHT",
-      "name": "Loblaw",
-      "headline": "From 1919 to Canada's biggest grocer",
+      "name": "Tim Hortons",
+      "headline": "From one Hamilton shop to 6,043 restaurants",
+      "hook": "How a hockey star built Timmies",
+      "wiki": "Tim Hortons",
       "facts": [
-        "Established in 1919 as a Canadian retailer",
-        "Largest food retailer in Canada",
-        "About 220,000 full-time and part-time employees"
+        "Founded in 1964 in Hamilton, Ontario",
+        "Co-founded by NHL player Tim Horton and Jim Charade",
+        "Canada's largest quick-service chain, in 14 countries"
       ],
       "slides": [
         {
-          "title": "Rooted in 1919",
-          "body": "Loblaw Companies Limited got its start in 1919. More than a century later, it remains a Canadian-built retail giant."
+          "title": "A Hamilton beginning",
+          "body": "In 1964, hockey player Tim Horton and Jim Charade opened Tim Hortons in Hamilton, Ontario. It came after an earlier attempt at running hamburger restaurants."
         },
         {
-          "title": "Canada's Top Food Retailer",
-          "body": "Loblaw is now the largest food retailer in the country. Its corporate and franchise supermarkets run under 22 regional and market-segment banners, including Loblaws."
+          "title": "Ron Joyce joins the team",
+          "body": "Investor Ron Joyce partnered with Horton in 1967. After Horton died in 1974, Joyce took over operations and grew the chain into a multi-billion dollar franchise."
         },
         {
-          "title": "Brands Canadians Know",
-          "body": "Its private label lineup includes President's Choice, No Name and Joe Fresh. The range covers groceries, clothing, baby products, pharmaceuticals, phones and financial services."
+          "title": "Big corporate milestones",
+          "body": "Tim Hortons merged with Wendy's in 1995 and ran under it until 2006. In 2014, it joined Burger King under Toronto-based Restaurant Brands International."
         },
         {
-          "title": "Loblaw Today",
-          "body": "Beyond groceries, Loblaw spans pharmacies, banking and apparel. It employs about 220,000 people and is controlled by George Weston Limited, led by chair Galen G. Weston."
+          "title": "Timmies today",
+          "body": "Still headquartered in Toronto, Tim's is Canada's largest quick-service restaurant chain. It now runs 6,043 restaurants across 14 countries."
         }
       ],
       "subline": "",
-      "caption": "Chances are, something in your kitchen came from Loblaw. 🛒\n\nFounded in 1919, Loblaw has grown into Canada's largest food retailer.\nIt runs supermarkets under 22 banners, plus pharmacies, banking and apparel.\nIts own brands include President's Choice, No Name and Joe Fresh.\nAbout 220,000 people work across the company.\n\nWhat's your go-to President's Choice or No Name product? Tell us below 👇\n\nSource: Wikipedia and public records. Know a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadaNews #Canadian #CanadianIcons #Loblaw #Loblaws #PresidentsChoice #NoName #JoeFresh #CanadianBusiness #MadeInCanada #CanadianBrands #Grocery #Retail #CanadianHistory #ShopCanadian",
-      "photo_query": "",
+      "caption": "From a single Hamilton shop to a Canadian icon. ☕\n\nTim Hortons was founded in 1964 by NHL player Tim Horton and Jim Charade. Investor Ron Joyce later turned it into a multi-billion dollar franchise. Today it is Canada's largest quick-service chain, with 6,043 restaurants in 14 countries. Whether you call it Tim's, Timmies or Timmy's, it's part of daily life for many Canadians. 🇨🇦\n\nWhat's your go-to Timmies order?\n\nSource: Wikipedia and public records. Know a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadaNews #Canadian #CanadianIcons #TimHortons #Timmies #CanadianBusiness #CanadianBrands #MadeInCanada #Hamilton #Toronto #Coffee #CanadianHistory #TimHorton #Entrepreneurship #Franchise #ProudlyCanadian",
+      "photo_queries": [],
       "source": "Wikipedia",
-      "link": "https://en.wikipedia.org/wiki/Loblaw_Companies",
-      "story_title": "Loblaw",
+      "link": "https://en.wikipedia.org/wiki/Tim_Hortons",
+      "story_title": "Tim Hortons",
       "slot": "17:00",
       "format": "carousel",
       "number": 5,
+      "photo_file": "media/2026-12-08/05-photo.jpg",
+      "photo_credit": "Photo: Chris Woodrich / CC BY-SA 4.0 / Wikimedia Commons",
+      "layout": "spotlight_hero",
       "image": "media/2026-12-08/05-1.jpg",
       "images": [
         "media/2026-12-08/05-1.jpg",
@@ -150,17 +179,27 @@
       "status": "pending"
     },
     {
-      "category": "BUSINESS NEWS",
-      "headline": "Auto Dealers Want Guardrails on Chinese EV Imports",
-      "subline": "Canada's deal with China allows up to 49,000 Chinese EVs a year at a 6.1% tariff",
-      "caption": "Canada's car dealers are asking Ottawa to set rules for Chinese EVs. An auto dealers group is urging the federal government to adopt guardrails for vehicles coming from China. Earlier this year, Ottawa struck a deal with China allowing up to 49,000 Chinese electric vehicles into Canada each year at a 6.1% tariff. The issue touches car prices, consumer choice and Canada's domestic auto industry. Should Canada add new rules for Chinese-made vehicles?\n\nSource: Global News Canada. Summary written by @canadianbusiness; read the full story at Global News Canada.\n\n#Canada #CanadaNews #Canadian #ElectricVehicles #EV #AutoIndustry #ChineseEVs #CanadaChina #Trade #Tariffs #CanadianBusiness #Cars #CanadianEconomy",
-      "photo_query": "electric car dealership",
-      "source": "Global News Canada",
-      "link": "https://globalnews.ca/news/12182761/chinese-vehicle-guardrails-needed-canada-auto-dealers/",
-      "story_title": "Feds urged to adopt ‘guardrails’ for Chinese vehicles by auto dealers group",
+      "category": "POLITICS",
+      "headline": "Carney signals Canada is open to a trade deal with Brazil or Mercosur",
+      "subline": "Ottawa is seeking trade and investment pacts worldwide to lean less on the U.S.",
+      "caption": "Could South America become Canada's next big trading partner? 🌎\n\nPrime Minister Mark Carney says Canada is open to a trade deal with Brazil or the Mercosur bloc. It is part of a wider government push to sign trade and investment agreements around the world. The stated goal is to reduce Canada's reliance on the United States.\n\nWhat do you think about Canada's push to diversify its trade?\n\nSource: Globe and Mail Business. Summary written by @canadianbusiness; read the full story at Globe and Mail Business.\n\n#Canada #CanadaNews #Canadian #MarkCarney #CanadaTrade #Brazil #Mercosur #CanadianPolitics #TradeDeal #CanadianEconomy #Ottawa #CdnPoli #InternationalTrade",
+      "photo_queries": [
+        "Mark Carney",
+        "Parliament Hill Ottawa",
+        "cargo ship container port"
+      ],
+      "hook": "Canada eyes South America to cut U.S. reliance",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/article-trade-deal-brazil-mercosur-carney/",
+      "story_title": "Canada open to trade deal with Brazil or Mercosur, Carney says",
       "slot": "19:30",
       "format": "reel",
       "number": 6,
+      "photo_file": "media/2026-12-08/06-photo.jpg",
+      "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia Commons",
       "video": "media/2026-12-08/06-reel.mp4",
       "image": "media/2026-12-08/06-reel.jpg",
       "status": "pending"
