@@ -1,0 +1,329 @@
+"""Entry point. `python -m agent.main tick` runs every 30 minutes on GitHub Actions.
+
+tick: at draft time, collect news and build the whole day (feed posts, Reels, carousels, Stories);
+      at each slot time, publish that slot's post once it is approved;
+      every run, check for major breaking news.
+Commands: tick, draft [day], publish [day], approve <day> <numbers|all>, skip <day> <numbers>,
+          comment <day> (reads COMMENT_BODY), whoami, refresh-token.
+"""
+import os
+import re
+import sys
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from . import spotlight, state
+from .collect import collect
+from .config import ROOT, env, load_config
+from .host import public_url
+from .publish import Instagram, publish_carousel, publish_reel, publish_story
+from .reel import render_reel
+from .render import (fetch_photo, render_cta, render_post, render_slide, render_spotlight,
+                     render_story_frame)
+from .write import pick_and_write, write_breaking, write_weekly
+
+DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+
+
+def now(cfg):
+    return datetime.now(ZoneInfo(cfg["timezone"]))
+
+
+def slot_minutes(slot) -> int:
+    h, m = str(slot["time"]).split(":")
+    return int(h) * 60 + int(m)
+
+
+def todays_slots(cfg, t):
+    return [s for s in cfg["schedule"]["slots"] if DAYS[t.weekday()] in s.get("days", DAYS)]
+
+
+# ---------------------------------------------------------------- building media
+
+def build_media(post: dict, cfg: dict, day: str) -> None:
+    """Render images / video for a post according to its format."""
+    folder = ROOT / "media" / day
+    n, fmt = post["number"], post["format"]
+    pexels = os.environ.get("PEXELS_API_KEY") if cfg["images"].get("pexels_photos") else None
+    photo = fetch_photo(post["photo_query"], pexels) if pexels and post.get("photo_query") else None
+    rel = lambda p: p.relative_to(ROOT).as_posix()
+
+    if fmt == "reel":
+        video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo)
+        post.update(video=rel(video), image=rel(video.with_suffix(".jpg")))
+    elif fmt == "carousel":
+        if post.get("style") == "spotlight":
+            cover = render_spotlight(post, cfg, folder / f"{n:02d}-1.jpg")
+        else:
+            cover = render_post(post, cfg, folder / f"{n:02d}-1.jpg", photo)
+        slides = post.get("slides") or []
+        imgs = [cover] + [render_slide(s, i + 2, len(slides) + 2, post, cfg, folder / f"{n:02d}-{i + 2}.jpg")
+                          for i, s in enumerate(slides)]
+        imgs.append(render_cta(post, cfg, folder / f"{n:02d}-{len(imgs) + 1}.jpg"))
+        post.update(image=rel(cover), images=[rel(p) for p in imgs])
+    elif fmt == "story":
+        post["images"] = [rel(p) for p in post.pop("frames_fn")(folder, n)]
+        post["image"] = post["images"][0]
+    else:
+        out = (render_spotlight(post, cfg, folder / f"{n:02d}.jpg") if post.get("style") == "spotlight"
+               else render_post(post, cfg, folder / f"{n:02d}.jpg", photo))
+        post["image"] = rel(out)
+
+
+def brief_story(news: list[dict], spots: list[dict], cfg, t):
+    def frames(folder, n):
+        date = t.strftime("%a %b %-d")
+        out = [render_story_frame("cover", "Your Canada Morning Brief", [date + ". What to know before 9."],
+                                  cfg, folder / f"{n:02d}-1.jpg", kicker="MORNING BRIEF")]
+        for i, p in enumerate(news[:3]):
+            out.append(render_story_frame("item", p["headline"], [p["subline"], f"Source: {p['source']}"],
+                                          cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker=p["category"],
+                                          footer="Full story on our feed today"))
+        if spots:
+            out.append(render_story_frame("list", "Also today", [f"Spotlight: {s['name']}" for s in spots]
+                                          + ["Turn on post notifications so you never miss a brief"],
+                                          cfg, folder / f"{n:02d}-{len(out) + 1}.jpg", kicker="COMING UP"))
+        return out
+    return {"category": "MORNING BRIEF", "headline": "Morning Brief (Story)", "subline": "", "caption": "",
+            "source": "", "link": "", "story_title": "brief", "frames_fn": frames}
+
+
+def recap_story(feed: list[dict], cfg, t):
+    def frames(folder, n):
+        heads = [f"Spotlight: {p['name']}" if p.get("style") == "spotlight" else p["headline"] for p in feed]
+        return [render_story_frame("cover", "Today in Canada", [t.strftime("%A, %B %-d")], cfg,
+                                   folder / f"{n:02d}-1.jpg", kicker="DAILY RECAP"),
+                render_story_frame("list", "The day's stories", heads[:6], cfg, folder / f"{n:02d}-2.jpg",
+                                   kicker="CATCH UP", footer="Tap our profile for the full posts")]
+    return {"category": "DAILY RECAP", "headline": "Evening recap (Story)", "subline": "", "caption": "",
+            "source": "", "link": "", "story_title": "recap", "frames_fn": frames}
+
+
+def week_headlines(cfg, t) -> list[str]:
+    out = []
+    for back in range(7):
+        q = state.load_queue((t - timedelta(days=back)).strftime("%Y-%m-%d"))
+        for p in (q or {}).get("posts", []):
+            if p["format"] != "story" and p.get("status") == "posted" and p.get("story_title") not in ("week",):
+                out.append(f"{p['category']}: {p['headline']}. {p.get('subline', '')} ({p.get('source', '')})")
+    return out
+
+
+def draft(cfg, day: str) -> dict:
+    if state.load_queue(day):
+        print(f"[draft] queue for {day} already exists")
+        return state.load_queue(day)
+    t = now(cfg)
+    slots = sorted(todays_slots(cfg, t), key=slot_minutes)
+    feed_news = [s for s in slots if s["kind"] == "news"]
+    feed_spot = [s for s in slots if s["kind"] == "spotlight"]
+
+    stories = collect(cfg["sources"], cfg["content"]["max_story_age_hours"], state.seen_links())
+    spots = make_spotlights(len(feed_spot), cfg, stories)
+    news = pick_and_write(stories, len(feed_news), cfg)
+    news_iter, spot_iter = iter(news), iter(spots)
+    weekly = write_weekly(week_headlines(cfg, t), cfg) if any(s["kind"] == "weekly" for s in slots) else None
+
+    posts = []
+    for s in slots:
+        if s["kind"] == "news":
+            post = next(news_iter, None)
+        elif s["kind"] == "spotlight":
+            post = next(spot_iter, None)
+        elif s["kind"] == "weekly":
+            post = weekly
+        elif s["kind"] == "brief":
+            post = brief_story(news, spots, cfg, t)
+        elif s["kind"] == "recap":
+            post = recap_story(news + spots, cfg, t)
+        else:
+            post = None
+        if post:
+            post.update(slot=s["time"], format=s["format"])
+            posts.append(post)
+
+    approved = not cfg["approval"]["required"]
+    for i, post in enumerate(posts, 1):
+        post["number"] = i
+        build_media(post, cfg, day)
+        post["status"] = "approved" if approved else "pending"
+    queue = {"day": day, "posts": posts}
+    state.save_queue(day, queue)
+    state.mark_seen([p["link"] for p in posts if p.get("link") and p.get("style") != "spotlight"])
+    print(f"[draft] {len(posts)} drafts saved for {day}")
+    write_review(queue, cfg, posts)
+    return queue
+
+
+def make_spotlights(count: int, cfg: dict, stories) -> list[dict]:
+    out = []
+    for subject in spotlight.next_subjects(count + 4):
+        if len(out) >= count:
+            break
+        key = subject["name"].split("(")[0].split()[-1].lower()
+        context = "\n".join(f"- {s.title} ({s.source})" for s in stories if key in s.title.lower())[:1500]
+        post = spotlight.write_spotlight(subject, cfg, context)
+        spotlight.mark_used(subject["name"])  # thin ones are skipped next time too
+        if post:
+            out.append(post)
+    return out
+
+
+# ---------------------------------------------------------------- breaking news
+
+def check_breaking(cfg, day: str) -> None:
+    bcfg = cfg.get("breaking", {})
+    if not bcfg.get("enabled"):
+        return
+    queue = state.load_queue(day) or {"day": day, "posts": []}
+    if sum(1 for p in queue["posts"] if p.get("slot") == "breaking") >= bcfg.get("max_per_day", 2):
+        return
+    stories = collect(bcfg["sources"], bcfg.get("max_age_hours", 3), state.seen_links())
+    if not stories:
+        return
+    already = [p.get("story_title", "") for p in queue["posts"]]
+    post = write_breaking(stories, cfg, already)
+    state.mark_seen([s.link for s in stories])  # screened; don't re-screen
+    if not post:
+        print("[breaking] nothing major")
+        return
+    approved = not cfg["approval"]["required"]
+    base = len(queue["posts"])
+    post.update(slot="breaking", format="single", number=base + 1, status="approved" if approved else "pending")
+    build_media(post, cfg, day)
+    t = now(cfg)
+    frame = render_story_frame("item", post["headline"], [post["subline"], f"Source: {post['source']}"], cfg,
+                               ROOT / "media" / day / f"{base + 2:02d}-1.jpg", kicker="BREAKING",
+                               footer="Details on our feed now")
+    story = {"category": "BREAKING", "headline": f"Breaking (Story): {post['headline']}", "subline": "",
+             "caption": "", "source": post["source"], "link": "", "story_title": "breaking-story",
+             "slot": "breaking", "format": "story", "number": base + 2, "status": post["status"],
+             "images": [frame.relative_to(ROOT).as_posix()], "image": frame.relative_to(ROOT).as_posix()}
+    queue["posts"] += [post, story]
+    state.save_queue(day, queue)
+    print(f"[breaking] {post['headline']}")
+    write_review(queue, cfg, [post, story], title_note="BREAKING: ")
+
+
+# ---------------------------------------------------------------- review + approvals
+
+def write_review(queue: dict, cfg: dict, posts: list[dict], title_note: str = "") -> None:
+    """Markdown body for the GitHub approval issue."""
+    url = lambda rel: _safe_url(rel, cfg)
+    lines = [f"{title_note}Drafts for **{queue['day']}**. Comment `approve all`, `approve 1 3`, or `skip 2`.", ""]
+    for p in posts:
+        when = "as soon as approved" if p["slot"] == "breaking" else p["slot"]
+        lines.append(f"### {p['number']}. {p['format'].upper()} at {when}: {p['category']}: {p['headline']}")
+        for img in p.get("images", [p["image"]]):
+            lines.append(f'<img src="{url(img)}" width="220">')
+        if p.get("video"):
+            lines.append(f"[Watch the Reel]({url(p['video'])})")
+        if p.get("caption"):
+            lines += ["", "```", p["caption"], "```"]
+        if p.get("link"):
+            lines.append(f"Story: {p['link']}")
+        lines.append("")
+    (ROOT / "review.md").write_text("\n".join(lines))
+
+
+def _safe_url(rel, cfg):
+    try:
+        return public_url(ROOT / rel, cfg)
+    except SystemExit:
+        return rel
+
+
+def set_status(day: str, numbers: list[str], status: str) -> None:
+    queue = state.load_queue(day)
+    if not queue:
+        raise SystemExit(f"No drafts for {day}")
+    for p in queue["posts"]:
+        if p["status"] != "posted" and ("all" in numbers or str(p["number"]) in numbers):
+            p["status"] = status
+    state.save_queue(day, queue)
+    print(f"[{status}] {day}: " + ", ".join(f"{p['number']}={p['status']}" for p in queue["posts"]))
+
+
+# ---------------------------------------------------------------- publishing
+
+def publish(cfg, post: dict) -> str:
+    ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+    uid = env("IG_USER_ID", required=False) or ig.me()["user_id"]
+    url = lambda rel: public_url(ROOT / rel, cfg)
+    fmt = post["format"]
+    if fmt == "carousel":
+        return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"])
+    if fmt == "reel":
+        return publish_reel(ig, uid, ROOT / post["video"], post["caption"], cover_url=url(post["image"]))
+    if fmt == "story":
+        return ", ".join(publish_story(ig, uid, url(i)) for i in post["images"])
+    return ig.publish_image(uid, url(post["image"]), post["caption"])
+
+
+def publish_due(cfg, day: str, t) -> None:
+    queue = state.load_queue(day)
+    if not queue:
+        return
+    minutes = t.hour * 60 + t.minute
+    for post in queue["posts"]:
+        if post["status"] != "approved":
+            continue
+        due = post["slot"] == "breaking" or slot_minutes({"time": post["slot"]}) <= minutes
+        if not due:
+            continue
+        try:
+            link = publish(cfg, post)
+            post.update(status="posted", permalink=link, posted_at=now(cfg).isoformat())
+            print(f"[publish] #{post['number']} {post['format']}: {link}")
+        except Exception as exc:
+            post["error"] = str(exc)[:500]
+            print(f"[publish] #{post['number']} failed: {exc}")
+        state.save_queue(day, queue)
+
+
+def tick(cfg) -> None:
+    t = now(cfg)
+    day = t.strftime("%Y-%m-%d")
+    if t.hour >= cfg["schedule"]["draft_hour"] and not state.load_queue(day):
+        draft(cfg, day)
+    if t.hour >= 6:
+        check_breaking(cfg, day)
+    publish_due(cfg, day, t)
+    if t.weekday() == 0 and t.hour == cfg["schedule"]["draft_hour"] and t.minute < 30 \
+            and os.environ.get("IG_ACCESS_TOKEN"):
+        try:  # keep the 60-day token alive
+            Instagram(os.environ["IG_ACCESS_TOKEN"]).refresh_token()
+            print("[token] refreshed")
+        except Exception as exc:
+            print(f"[token] refresh failed: {exc}")
+
+
+def main(argv: list[str]) -> None:
+    cfg = load_config()
+    cmd = argv[0] if argv else "tick"
+    t = now(cfg)
+    today = t.strftime("%Y-%m-%d")
+    if cmd == "tick":
+        tick(cfg)
+    elif cmd == "draft":
+        draft(cfg, argv[1] if len(argv) > 1 else today)
+    elif cmd == "publish":
+        publish_due(cfg, argv[1] if len(argv) > 1 else today, t)
+    elif cmd in ("approve", "skip"):
+        set_status(argv[1], argv[2:] or ["all"], "approved" if cmd == "approve" else "skipped")
+    elif cmd == "comment":
+        body = os.environ.get("COMMENT_BODY", "").lower()
+        for verb, status in (("approve", "approved"), ("skip", "skipped")):
+            m = re.search(rf"\b{verb}\b([\s\d,]*|\s+all)", body)
+            if m:
+                set_status(argv[1], re.findall(r"\d+|all", m.group(1)) or ["all"], status)
+    elif cmd == "whoami":
+        print(Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"]).me())
+    elif cmd == "refresh-token":
+        print(Instagram(env("IG_ACCESS_TOKEN")).refresh_token())
+    else:
+        raise SystemExit(__doc__)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

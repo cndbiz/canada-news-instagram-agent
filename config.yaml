@@ -1,0 +1,97 @@
+# Daily Canadian news Instagram agent - settings
+handle: "canadianbusiness"          # Instagram handle, without @
+timezone: "America/Toronto"
+
+schedule:
+  draft_hour: 5                     # local hour to collect news and make drafts
+  # Daily plan. kind: news | spotlight | brief | recap | weekly.  format: single | carousel | reel | story
+  # Optional days: [mon, tue, ...] limits a slot to those days.
+  slots:
+    - {time: "07:00", kind: brief,     format: story}      # Morning Brief Story: top 3 + what's coming
+    - {time: "07:30", kind: news,      format: single}     # lead story of the morning
+    - {time: "10:00", kind: spotlight, format: carousel}   # Canadian brand spotlight (alternates with people)
+    - {time: "12:30", kind: news,      format: reel}       # business / economy Reel for the lunch scroll
+    - {time: "17:00", kind: spotlight, format: carousel}   # famous Canadian spotlight
+    - {time: "19:30", kind: news,      format: reel}       # evening news Reel
+    - {time: "21:00", kind: recap,     format: story}      # Today in Canada recap Story
+    - {time: "11:30", kind: weekly,    format: carousel, days: [fri]}   # Week in Canada for professionals
+
+reels:
+  seconds: 9
+  audio: ""                         # optional royalty-free track, e.g. assets/music.mp3 (leave empty for silent)
+
+approval:
+  required: true                    # true = drafts wait for "approve" on the GitHub issue
+                                    # false = posts go out automatically
+
+brand:
+  primary: "#D52B1E"                # Canada red
+  dark: "#141414"
+  light: "#FFFFFF"
+  muted: "#5A5A5A"
+  tone: >
+    Confident, sharp and factual, like a trusted Canadian news brand. Proud of
+    Canadian wins, neutral and balanced on politics and controversy. Plain
+    language, short sentences, at most 2 emojis.
+  logo: ""                          # optional path to a PNG logo, e.g. assets/logo.png
+
+content:
+  categories:
+    - "BREAKING"
+    - "CANADA NEWS"
+    - "POLITICS"
+    - "ECONOMY"
+    - "INTEREST RATES"
+    - "BUSINESS NEWS"
+    - "CANADIAN BRANDS"
+    - "BUSINESS SPOTLIGHT"
+    - "FAMOUS CANADIANS"
+    - "PEOPLE SPOTLIGHT"
+  max_story_age_hours: 48
+  hashtags_core: ["#Canada", "#CanadaNews", "#Canadian"]
+  avoid: "graphic violence, unverified rumours, celebrity gossip, stories with no real Canadian angle"
+
+claude:
+  model: "claude-opus-5-5"
+  effort: "medium"
+
+instagram:
+  api_version: "v24.0"
+
+images:
+  # Where Instagram downloads images from (it needs a public https URL).
+  # github_raw: images are committed to this repo, which must be public.
+  host: "github_raw"
+  pexels_photos: true               # use a free-licence Pexels photo when PEXELS_API_KEY is set
+
+breaking:
+  enabled: true                     # check every hour for major news and post it right away
+  max_per_day: 2                    # extra posts on top of the 5 scheduled ones
+  max_age_hours: 3
+  sources:
+    - {name: "Bank of Canada", url: "https://www.bankofcanada.ca/content_type/press-releases/feed/"}
+    - {name: "Statistics Canada", url: "https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/rss/dai-quo-eng.xml"}
+    - {name: "Google News: Canada business breaking", url: "https://news.google.com/rss/search?q=(%22Bank+of+Canada%22+OR+TSX+OR+%22interest+rate%22+OR+inflation+OR+merger+OR+acquisition)+Canada+when:1h&hl=en-CA&gl=CA&ceid=CA:en"}
+    - {name: "Google News: Canada top stories", url: "https://news.google.com/rss/topics/CAAqIQgKIhtDQkFTRGdvSUwyMHZNREZqY0hsNUVnSmxiaWdBUAE?hl=en-CA&gl=CA&ceid=CA:en"}
+
+sources:
+  - {name: "Bank of Canada", url: "https://www.bankofcanada.ca/content_type/press-releases/feed/"}
+  - {name: "Statistics Canada", url: "https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/rss/dai-quo-eng.xml"}
+  - {name: "Globe and Mail Business", url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/"}
+  - {name: "Canada Newswire", url: "https://www.newswire.ca/rss/news-releases-list.rss"}
+  - {name: "Google News: Canadian economy", url: "https://news.google.com/rss/search?q=(%22Bank+of+Canada%22+OR+%22interest+rate%22+OR+inflation+OR+TSX+OR+jobs+report+OR+housing+market)+Canada+when:1d&hl=en-CA&gl=CA&ceid=CA:en"}
+  - {name: "CBC News", url: "https://www.cbc.ca/webfeed/rss/rss-topstories"}
+  - {name: "CBC Business", url: "https://www.cbc.ca/webfeed/rss/rss-business"}
+  - {name: "CBC Arts", url: "https://www.cbc.ca/webfeed/rss/rss-arts"}
+  - {name: "CBC Technology & Science", url: "https://www.cbc.ca/webfeed/rss/rss-technology"}
+  - {name: "Global News Canada", url: "https://globalnews.ca/canada/feed/"}
+  - {name: "Global News Money", url: "https://globalnews.ca/money/feed/"}
+  - {name: "CBC Politics", url: "https://www.cbc.ca/webfeed/rss/rss-politics"}
+  - {name: "Global News Politics", url: "https://globalnews.ca/politics/feed/"}
+  - {name: "CTV News", url: "https://www.ctvnews.ca/rss/ctvnews-ca-top-stories-public-rss-1.822009"}
+  - {name: "BetaKit", url: "https://betakit.com/feed/"}
+  - {name: "Financial Post", url: "https://financialpost.com/feed"}
+  - {name: "Canadian Geographic", url: "https://canadiangeographic.ca/feed/"}
+  - {name: "Good News Network", url: "https://www.goodnewsnetwork.org/category/news/world/feed/"}
+  - {name: "Google News: Canadian business", url: "https://news.google.com/rss/search?q=Canadian+company+OR+Canadian+startup+when:2d&hl=en-CA&gl=CA&ceid=CA:en"}
+  - {name: "Google News: Canadians", url: "https://news.google.com/rss/search?q=Canadian+wins+OR+award+OR+record+OR+first+when:2d&hl=en-CA&gl=CA&ceid=CA:en"}

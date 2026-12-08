@@ -1,0 +1,68 @@
+name: Instagram agent
+
+on:
+  schedule:
+    - cron: "2,32 * * * *"       # every 30 minutes; the agent checks Toronto time itself
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "tick, draft, publish, whoami"
+        default: "tick"
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: instagram-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    if: github.event_name != 'issue_comment' || (startsWith(github.event.issue.title, 'Drafts for ') && github.event.comment.author_association == 'OWNER')
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y ffmpeg >/dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Apply approval comment
+        if: github.event_name == 'issue_comment'
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: |
+          DAY="${ISSUE_TITLE#Drafts for }"
+          python -m agent.main comment "$DAY"
+          python -m agent.main tick
+
+      - name: Run agent
+        if: github.event_name != 'issue_comment'
+        env:
+          COMMAND: ${{ inputs.command || 'tick' }}
+        run: python -m agent.main "$COMMAND"
+
+      - name: Save state
+        run: |
+          git config user.name "instagram-agent"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue state media
+          git diff --cached --quiet || (git commit -m "agent: update $(date -u +%FT%H:%MZ)" && git push)
+
+      - name: Open approval issue
+        if: hashFiles('review.md') != ''
+        run: |
+          DAY=$(ls queue | grep json | sort | tail -1 | sed 's/.json//')
+          gh issue create --title "Drafts for $DAY" --body-file review.md

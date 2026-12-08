@@ -1,0 +1,76 @@
+# Rotation of evergreen spotlights. One goes out every day, alternating brands and people.
+# "wiki" is the English Wikipedia page title used as the fact source.
+# Add new names anywhere; featured requests from up-and-coming brands can go at the top.
+brands:
+  - {name: "Canada Goose", wiki: "Canada Goose (company)"}
+  - {name: "Loblaw", wiki: "Loblaw Companies"}
+  - {name: "Tim Hortons", wiki: "Tim Hortons"}
+  - {name: "Lululemon", wiki: "Lululemon Athletica"}
+  - {name: "Shopify", wiki: "Shopify"}
+  - {name: "Aritzia", wiki: "Aritzia"}
+  - {name: "Roots", wiki: "Roots Canada"}
+  - {name: "Canadian Tire", wiki: "Canadian Tire"}
+  - {name: "Bombardier", wiki: "Bombardier Inc."}
+  - {name: "Cirque du Soleil", wiki: "Cirque du Soleil"}
+  - {name: "WestJet", wiki: "WestJet"}
+  - {name: "Hudson's Bay", wiki: "Hudson's Bay Company"}
+  - {name: "Couche-Tard (Circle K)", wiki: "Alimentation Couche-Tard"}
+  - {name: "McCain Foods", wiki: "McCain Foods"}
+  - {name: "Arc'teryx", wiki: "Arc'teryx"}
+  - {name: "Dollarama", wiki: "Dollarama"}
+  - {name: "Saputo", wiki: "Saputo Inc."}
+  - {name: "BlackBerry", wiki: "BlackBerry Limited"}
+  - {name: "Cohere", wiki: "Cohere"}
+  - {name: "Wealthsimple", wiki: "Wealthsimple"}
+  - {name: "Lightspeed", wiki: "Lightspeed Commerce"}
+  - {name: "Peace Collective", wiki: "Peace Collective"}
+  - {name: "Mejuri", wiki: "Mejuri"}
+  - {name: "Telus", wiki: "Telus"}
+  - {name: "Rogers", wiki: "Rogers Communications"}
+  - {name: "RBC", wiki: "Royal Bank of Canada"}
+  - {name: "Air Canada", wiki: "Air Canada"}
+  - {name: "Moosehead Breweries", wiki: "Moosehead Brewery"}
+  - {name: "Kicking Horse Coffee", wiki: "Kicking Horse Coffee"}
+  - {name: "Herschel Supply Co.", wiki: "Herschel Supply Company"}
+  - {name: "tentree", wiki: "Tentree"}
+  - {name: "Magna International", wiki: "Magna International"}
+  - {name: "Indigo Books & Music", wiki: "Indigo Books and Music"}
+  - {name: "Sobeys", wiki: "Sobeys"}
+  - {name: "Hootsuite", wiki: "Hootsuite"}
+people:
+  - {name: "Wayne Gretzky", wiki: "Wayne Gretzky"}
+  - {name: "Russell Peters", wiki: "Russell Peters"}
+  - {name: "Drake", wiki: "Drake (musician)"}
+  - {name: "Ryan Reynolds", wiki: "Ryan Reynolds"}
+  - {name: "Celine Dion", wiki: "Celine Dion"}
+  - {name: "Shania Twain", wiki: "Shania Twain"}
+  - {name: "Connor McDavid", wiki: "Connor McDavid"}
+  - {name: "Sidney Crosby", wiki: "Sidney Crosby"}
+  - {name: "Shai Gilgeous-Alexander", wiki: "Shai Gilgeous-Alexander"}
+  - {name: "Michael J. Fox", wiki: "Michael J. Fox"}
+  - {name: "Jim Carrey", wiki: "Jim Carrey"}
+  - {name: "The Weeknd", wiki: "The Weeknd"}
+  - {name: "Lilly Singh", wiki: "Lilly Singh"}
+  - {name: "Chris Hadfield", wiki: "Chris Hadfield"}
+  - {name: "Terry Fox", wiki: "Terry Fox"}
+  - {name: "Margaret Atwood", wiki: "Margaret Atwood"}
+  - {name: "Keanu Reeves", wiki: "Keanu Reeves"}
+  - {name: "Tobi Lütke", wiki: "Tobias Lütke"}
+  - {name: "Penny Oleksiak", wiki: "Penny Oleksiak"}
+  - {name: "Andre De Grasse", wiki: "Andre De Grasse"}
+  - {name: "Simu Liu", wiki: "Simu Liu"}
+  - {name: "Mike Myers", wiki: "Mike Myers"}
+  - {name: "Justin Bieber", wiki: "Justin Bieber"}
+  - {name: "Dragons' Den investor Arlene Dickinson", wiki: "Arlene Dickinson"}
+  - {name: "Seth Rogen", wiki: "Seth Rogen"}
+  - {name: "Rachel McAdams", wiki: "Rachel McAdams"}
+  - {name: "Avril Lavigne", wiki: "Avril Lavigne"}
+  - {name: "Bianca Andreescu", wiki: "Bianca Andreescu"}
+  - {name: "Christine Sinclair", wiki: "Christine Sinclair"}
+  - {name: "Mitch Marner", wiki: "Mitch Marner"}
+  - {name: "Alphonso Davies", wiki: "Alphonso Davies"}
+  - {name: "Catherine O'Hara", wiki: "Catherine O'Hara"}
+  - {name: "Eugene Levy", wiki: "Eugene Levy"}
+  - {name: "Kevin O'Leary", wiki: "Kevin O'Leary"}
+  - {name: "Galen Weston Jr.", wiki: "Galen Weston Jr."}
+  - {name: "Roberta Bondar", wiki: "Roberta Bondar"}
