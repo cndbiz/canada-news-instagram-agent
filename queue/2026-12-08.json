@@ -133,7 +133,8 @@
       "video": "media/2026-12-08/04-reel.mp4",
       "image": "media/2026-12-08/04-reel.jpg",
       "status": "approved",
-      "error": "Instagram POST 17841402312734588/media_publish failed: 400 {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"An internal server error occurred. Please try again later.\",\"error_user_title\":\"Generic Internal Error\",\"fbtrace_id\":\"AylVsSpTl_yznspYr7WMllS\"}}"
+      "error": "Instagram POST 17841402312734588/media_publish failed: 400 {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"An internal server error occurred. Please try again later.\",\"error_user_title\":\"Generic Internal Error\",\"fbtrace_id\":\"AylVsSpTl_yznspYr7WMllS\"}}",
+      "fallback_image": "media/2026-12-08/04-feed.jpg"
     },
     {
       "style": "spotlight",
@@ -212,7 +213,8 @@
       "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia Commons",
       "video": "media/2026-12-08/06-reel.mp4",
       "image": "media/2026-12-08/06-reel.jpg",
-      "status": "approved"
+      "status": "approved",
+      "fallback_image": "media/2026-12-08/06-feed.jpg"
     },
     {
       "category": "DAILY RECAP",
