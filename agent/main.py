@@ -349,6 +349,14 @@ def main(argv: list[str]) -> None:
         (state.QUEUE_DIR / f"{day}.json").unlink(missing_ok=True)
         shutil.rmtree(ROOT / "media" / day, ignore_errors=True)
         draft(cfg, day)
+    elif cmd == "rerender-reels":
+        day = argv[1] if len(argv) > 1 else today
+        q = state.load_queue(day)
+        for p in q["posts"]:
+            if p["format"] == "reel" and p["status"] != "posted":
+                build_media(p, cfg, day, [])
+        state.save_queue(day, q)
+        print("[rerender] reels rebuilt")
     elif cmd == "draft":
         draft(cfg, argv[1] if len(argv) > 1 else today)
     elif cmd == "publish":
