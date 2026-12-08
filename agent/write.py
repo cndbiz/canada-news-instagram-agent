@@ -18,6 +18,7 @@ class Post(BaseModel):
     hook: str = Field(description="Curiosity hook for the image, max 8 words, e.g. 'Ottawa just changed the math on housing'. Specific and true, never clickbait")
     stat_value: str = Field(description="The story's key number if it has one, short, e.g. '2.25%', '$1.2B', '40,000', else empty")
     stat_label: str = Field(description="What the number means, max 8 words, else empty")
+    credit: str = Field(description="Who to credit in the caption. If the story is an official release, decision or data, the institution's name (e.g. 'Statistics Canada', 'Bank of Canada', 'Government of Canada', a company's own announcement: the company). If it is the outlet's own original reporting (investigation, exclusive, interview, leaked document), exactly 'outlet'. If it is general news widely reported everywhere, empty")
     layout: str = Field(description="Best visual: 'stat' for a strong number, 'photo_hero' for a recognisable person/place, 'hook' for a question-driven story, 'split' otherwise")
     photo_queries: list[str] = Field(description="2-3 image searches, most specific first: a named Canadian person, building or place in the story (e.g. 'Pierre Poilievre', 'Bank of Canada building Ottawa', 'Parliament Hill'), then a generic scene")
 
@@ -102,11 +103,12 @@ def _finish(p: Post, stories: list[Story], cfg: dict) -> dict | None:
         if not 0 <= p.story_index < len(stories):
             return None
         s = stories[p.story_index]
+        credit = s.source if p.credit.strip().lower() == "outlet" else p.credit.strip()
         tags = list(dict.fromkeys(core + [t if t.startswith("#") else f"#{t}" for t in p.hashtags]))[:20]
         full_caption = (
             f"{p.caption.strip()}\n\n"
-            f"Source: {s.source}. Summary written by @{cfg['handle']}; read the full story at {s.source}.\n\n"
-            f"{' '.join(tags)}"
+            + (f"Source: {credit}.\n\n" if credit else "")
+            + " ".join(tags)
         )
         return {
             "category": p.category.upper(),
@@ -119,6 +121,7 @@ def _finish(p: Post, stories: list[Story], cfg: dict) -> dict | None:
             "stat_label": p.stat_label.strip(),
             "layout": p.layout.strip(),
             "source": s.source,
+            "credit": credit,
             "link": s.link,
             "story_title": s.title,
         }
@@ -203,6 +206,6 @@ def write_weekly(headlines: list[str], cfg: dict) -> dict | None:
         "category": "WEEK IN CANADA", "name": "Week in Canada", "headline": r.cover_headline,
         "subline": "The stories that mattered this week. Swipe for the essentials.",
         "slides": [s.model_dump() for s in r.slides[:7]],
-        "caption": f"{r.caption.strip()}\n\nSources credited in each original post this week.\n\n{' '.join(tags)}"[:2200],
+        "caption": f"{r.caption.strip()}\n\n{' '.join(tags)}"[:2200],
         "photo_query": "", "source": "This week's coverage", "link": "", "story_title": "week",
     }

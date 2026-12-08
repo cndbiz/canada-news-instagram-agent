@@ -106,7 +106,7 @@ def brief_story(news: list[dict], spots: list[dict], cfg, t):
                                   cfg, folder / f"{n:02d}-1.jpg", kicker="MORNING BRIEF")]
         for i, p in enumerate(news[:3]):
             out.append(render_story_frame("item", p.get("hook") or p["headline"],
-                                          [p["headline"] if p.get("hook") else p["subline"], f"Source: {p['source']}"],
+                                          [p["headline"] if p.get("hook") else p["subline"]],
                                           cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker=p["category"],
                                           footer="Full story on our feed today", photo=load_photo(p)))
         if spots:
@@ -237,7 +237,7 @@ def check_breaking(cfg, day: str) -> None:
     attach_photo(post, cfg, day)
     build_media(post, cfg, day, [])
     t = now(cfg)
-    frame = render_story_frame("item", post["headline"], [post["subline"], f"Source: {post['source']}"], cfg,
+    frame = render_story_frame("item", post["headline"], [post["subline"]], cfg,
                                ROOT / "media" / day / f"{base + 2:02d}-1.jpg", kicker="BREAKING",
                                footer="Details on our feed now", photo=load_photo(post))
     story = {"category": "BREAKING", "headline": f"Breaking (Story): {post['headline']}", "subline": "",
@@ -398,14 +398,20 @@ def main(argv: list[str]) -> None:
         post.update(status="posted", permalink=link, posted_at=now(cfg).isoformat())
         state.save_queue(day, q)
         print(f"[publish-now] #{num}: {link}")
-    elif cmd == "rerender-reels":
+    elif cmd in ("rerender-reels", "rerender"):  # rebuild media (and tidy captions) for unposted posts
         day = argv[1] if len(argv) > 1 else today
         q = state.load_queue(day)
+        recent: list[str] = []
         for p in q["posts"]:
-            if p["format"] == "reel" and p["status"] != "posted":
-                build_media(p, cfg, day, [])
+            if p["status"] == "posted" or p["format"] == "story":
+                continue
+            if cmd == "rerender-reels" and p["format"] != "reel":
+                continue
+            p["caption"] = re.sub(r"Source: ([^\n]*?)\. Summary written by[^\n]*\n\n", r"Source: \1.\n\n", p["caption"])
+            p["caption"] = p["caption"].replace("Source: Wikipedia and public records. ", "")
+            build_media(p, cfg, day, recent)
         state.save_queue(day, q)
-        print("[rerender] reels rebuilt")
+        print("[rerender] media rebuilt")
     elif cmd == "draft":
         draft(cfg, argv[1] if len(argv) > 1 else today)
     elif cmd == "publish":

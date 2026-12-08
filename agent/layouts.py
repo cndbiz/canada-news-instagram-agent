@@ -51,12 +51,8 @@ def _footer(d, cfg, post, credit, dark_bg=True):
     red, dark, light = _colors(cfg)
     fg = light if dark_bg else dark
     d.text((PAD, H - 70), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 34), fill=fg, anchor="lm")
-    src = f"Source: {post['source']}" if post.get("source") else ""
-    small = _font("Inter-Regular.otf", 22)
-    if src:
-        d.text((W - PAD, H - 82), src, font=small, fill=fg, anchor="rm")
-    if credit:
-        d.text((W - PAD, H - 52), credit[:58], font=_font("Inter-Regular.otf", 18), fill=(185, 185, 185) if dark_bg else (110, 110, 110), anchor="rm")
+    if credit:  # photo licence credit only
+        d.text((W - PAD, H - 70), credit[:58], font=_font("Inter-Regular.otf", 18), fill=(185, 185, 185) if dark_bg else (110, 110, 110), anchor="rm")
 
 
 def photo_hero(post, cfg, out: Path, photo):

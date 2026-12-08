@@ -164,10 +164,8 @@ def render_post(post: dict, cfg: dict, out_path: Path, photo: tuple[Image.Image,
     d.text((pad, H - footer_h / 2), f"@{cfg['handle']}", font=hfont, fill=light, anchor="lm")
     sfont = _font("Inter-Regular.otf", 24)
     credit = credit[:48]
-    src = f"Source: {post['source']}"
-    d.text((W - pad, H - footer_h / 2 - (14 if credit else 0)), src, font=sfont, fill=light, anchor="rm")
-    if credit:
-        d.text((W - pad, H - footer_h / 2 + 20), credit, font=_font("Inter-Regular.otf", 18), fill=(190, 190, 190), anchor="rm")
+    if credit:  # photo licence credit only; the news source is credited in the caption when needed
+        d.text((W - pad, H - footer_h / 2), credit, font=_font("Inter-Regular.otf", 18), fill=(190, 190, 190), anchor="rm")
 
     logo = b.get("logo")
     if logo and (ROOT / logo).exists():
@@ -228,7 +226,6 @@ def render_spotlight(post: dict, cfg: dict, out_path: Path) -> Path:
     footer_h = 130
     d.rectangle([0, H - footer_h, W, H], fill=red)
     d.text((pad, H - footer_h / 2), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 36), fill=light, anchor="lm")
-    d.text((W - pad, H - footer_h / 2), "Source: Wikipedia", font=_font("Inter-Regular.otf", 24), fill=light, anchor="rm")
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "JPEG", quality=92)

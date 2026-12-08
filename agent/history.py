@@ -80,7 +80,7 @@ def write_history(topic: dict, cfg: dict) -> dict | None:
         return None
     tags = list(dict.fromkeys(cfg["content"]["hashtags_core"] + ["#CanadianHistory"]
                               + [t if t.startswith("#") else f"#{t}" for t in hp.hashtags]))[:20]
-    caption = f"{hp.caption.strip()}\n\nSource: Wikipedia and public records.\n\n{' '.join(tags)}"
+    caption = f"{hp.caption.strip()}\n\n{' '.join(tags)}"
     return {
         "style": "spotlight",          # same carousel look as spotlights
         "kind": "history",

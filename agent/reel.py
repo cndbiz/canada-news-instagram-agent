@@ -61,7 +61,7 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
     head_layers = [_text_layer(l, head_font, light) for l in head_lines]
     sub_layers = [_text_layer(l, sub_font, (215, 215, 215)) for l in sub_lines]
     cat_layer = _text_layer(post["category"], _font("Inter-Bold.otf", 40), light)
-    src_layer = _text_layer(f"Source: {post['source']}  |  Full story in caption", _font("Inter-Regular.otf", 32), (200, 200, 200))
+    src_layer = _text_layer("Full story in the caption", _font("Inter-Regular.otf", 32), (200, 200, 200))
     credit_layer = _text_layer(photo[1][:70], _font("Inter-Regular.otf", 22), (190, 190, 190)) if photo else None
     handle_layer = _text_layer(f"@{cfg['handle']}", _font("Inter-Bold.otf", 44), light)
 

@@ -120,7 +120,7 @@ def write_spotlight(subject: dict, cfg: dict, news_context: str = "") -> dict | 
         return None
     tags = list(dict.fromkeys(cfg["content"]["hashtags_core"] + ["#CanadianIcons"]
                               + [t if t.startswith("#") else f"#{t}" for t in sp.hashtags]))[:20]
-    caption = (f"{sp.caption.strip()}\n\nSource: Wikipedia and public records. "
+    caption = (f"{sp.caption.strip()}\n\n"
                f"Know a Canadian brand or person we should feature? Tell us in the comments.\n\n{' '.join(tags)}")
     return {
         "style": "spotlight",
