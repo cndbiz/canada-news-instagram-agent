@@ -51,7 +51,8 @@ content:
     - "PEOPLE SPOTLIGHT"
     - "CANADIAN HISTORY"
   max_story_age_hours: 48
-  hashtags_core: ["#Canada", "#CanadaNews", "#Canadian"]
+  hashtags_core: ["#Canada"]
+  hashtags_max: 5                   # Instagram allows at most 5 hashtags per post (since Dec 2025)
   avoid: "graphic violence, unverified rumours, celebrity gossip, stories with no real Canadian angle"
 
 claude:

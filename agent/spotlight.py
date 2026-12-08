@@ -25,7 +25,7 @@ class Spotlight(BaseModel):
     facts: list[str] = Field(description="Exactly 3 short facts for the image, max 70 characters each")
     slides: list[Slide] = Field(description="3 or 4 carousel slides telling the story in order (origin, rise, milestones, today)")
     caption: str = Field(description="Caption body without hashtags or source line")
-    hashtags: list[str] = Field(description="10 to 15 hashtags, each starting with #")
+    hashtags: list[str] = Field(description="4 hashtags, each starting with #, most specific and relevant first (Instagram allows only 5 per post)")
 
 
 SYSTEM = """You write the daily spotlight for @{handle}, an Instagram page about Canada and Canadians. \
@@ -119,7 +119,7 @@ def write_spotlight(subject: dict, cfg: dict, news_context: str = "") -> dict | 
     if response.stop_reason == "refusal" or sp is None or not sp.usable:
         return None
     tags = list(dict.fromkeys(cfg["content"]["hashtags_core"] + ["#CanadianIcons"]
-                              + [t if t.startswith("#") else f"#{t}" for t in sp.hashtags]))[:20]
+                              + [t if t.startswith("#") else f"#{t}" for t in sp.hashtags]))[:cfg["content"].get("hashtags_max", 5)]
     caption = (f"{sp.caption.strip()}\n\n"
                f"Know a Canadian brand or person we should feature? Tell us in the comments.\n\n{' '.join(tags)}")
     return {

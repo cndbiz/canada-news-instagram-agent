@@ -18,7 +18,7 @@ class HistoryPost(BaseModel):
     facts: list[str] = Field(description="Exactly 3 short facts for the image, max 70 characters each")
     slides: list[Slide] = Field(description="3 or 4 slides: what happened, why it mattered, the debate, what it means today")
     caption: str = Field(description="Caption body without hashtags or source line")
-    hashtags: list[str] = Field(description="10 to 15 hashtags, each starting with #")
+    hashtags: list[str] = Field(description="4 hashtags, each starting with #, most specific and relevant first (Instagram allows only 5 per post)")
     photo_queries: list[str] = Field(description="2 image searches for a historical photo, e.g. 'Komagata Maru 1914'")
 
 
@@ -79,7 +79,7 @@ def write_history(topic: dict, cfg: dict) -> dict | None:
     if response.stop_reason == "refusal" or hp is None or not hp.usable:
         return None
     tags = list(dict.fromkeys(cfg["content"]["hashtags_core"] + ["#CanadianHistory"]
-                              + [t if t.startswith("#") else f"#{t}" for t in hp.hashtags]))[:20]
+                              + [t if t.startswith("#") else f"#{t}" for t in hp.hashtags]))[:cfg["content"].get("hashtags_max", 5)]
     caption = f"{hp.caption.strip()}\n\n{' '.join(tags)}"
     return {
         "style": "spotlight",          # same carousel look as spotlights

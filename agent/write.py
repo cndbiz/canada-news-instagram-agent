@@ -14,7 +14,7 @@ class Post(BaseModel):
     overlay_headline: str = Field(description="Image headline, original wording, max 70 characters")
     overlay_subline: str = Field(description="One supporting line for the image, max 110 characters")
     caption: str = Field(description="Instagram caption body without hashtags or source line")
-    hashtags: list[str] = Field(description="10 to 15 hashtags, each starting with #")
+    hashtags: list[str] = Field(description="4 hashtags, each starting with #, most specific and relevant first (Instagram allows only 5 per post)")
     hook: str = Field(description="Curiosity hook for the image, max 8 words, e.g. 'Ottawa just changed the math on housing'. Specific and true, never clickbait")
     stat_value: str = Field(description="The story's key number if it has one, short, e.g. '2.25%', '$1.2B', '40,000', else empty")
     stat_label: str = Field(description="What the number means, max 8 words, else empty")
@@ -104,7 +104,7 @@ def _finish(p: Post, stories: list[Story], cfg: dict) -> dict | None:
             return None
         s = stories[p.story_index]
         credit = s.source if p.credit.strip().lower() == "outlet" else p.credit.strip()
-        tags = list(dict.fromkeys(core + [t if t.startswith("#") else f"#{t}" for t in p.hashtags]))[:20]
+        tags = list(dict.fromkeys(core + [t if t.startswith("#") else f"#{t}" for t in p.hashtags]))[:cfg["content"].get("hashtags_max", 5)]
         full_caption = (
             f"{p.caption.strip()}\n\n"
             + (f"Source: {credit}.\n\n" if credit else "")
@@ -201,7 +201,7 @@ def write_weekly(headlines: list[str], cfg: dict) -> dict | None:
     if response.stop_reason == "refusal" or r is None:
         return None
     tags = list(dict.fromkeys(cfg["content"]["hashtags_core"] + ["#WeekInReview", "#CanadianBusiness"]
-                              + [t if t.startswith("#") else f"#{t}" for t in r.hashtags]))[:20]
+                              + [t if t.startswith("#") else f"#{t}" for t in r.hashtags]))[:cfg["content"].get("hashtags_max", 5)]
     return {
         "category": "WEEK IN CANADA", "name": "Week in Canada", "headline": r.cover_headline,
         "subline": "The stories that mattered this week. Swipe for the essentials.",
