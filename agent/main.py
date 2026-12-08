@@ -101,18 +101,14 @@ def build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
 
 def brief_story(news: list[dict], spots: list[dict], cfg, t):
     def frames(folder, n):
-        date = t.strftime("%a %b %-d")
-        out = [render_story_frame("cover", "Your Canada Morning Brief", [date + ". What to know before 9."],
-                                  cfg, folder / f"{n:02d}-1.jpg", kicker="MORNING BRIEF")]
+        date = t.strftime("%A, %B %-d")
+        out = [render_story_frame("cover", "Morning Brief", [date],
+                                  cfg, folder / f"{n:02d}-1.jpg", kicker="CANADA NEWS")]
         for i, p in enumerate(news[:3]):
             out.append(render_story_frame("item", p.get("hook") or p["headline"],
                                           [p["headline"] if p.get("hook") else p["subline"]],
                                           cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker=p["category"],
                                           footer="Full story on our feed today", photo=load_photo(p)))
-        if spots:
-            out.append(render_story_frame("list", "Also today", [_label(s) for s in spots]
-                                          + ["Turn on post notifications so you never miss a brief"],
-                                          cfg, folder / f"{n:02d}-{len(out) + 1}.jpg", kicker="COMING UP"))
         return out
     return {"category": "MORNING BRIEF", "headline": "Morning Brief (Story)", "subline": "", "caption": "",
             "source": "", "link": "", "story_title": "brief", "frames_fn": frames}
