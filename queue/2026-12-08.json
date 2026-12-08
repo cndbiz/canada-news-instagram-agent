@@ -100,12 +100,13 @@
         "media/2026-12-08/03-5.jpg",
         "media/2026-12-08/03-6.jpg"
       ],
-      "status": "approved",
-      "posted_at": "2026-12-08T10:10:47.435947-05:00",
+      "status": "posted",
+      "posted_at": "2026-12-08T11:24:33.373158-05:00",
       "subject_kind": "person",
       "photo_file": "media/2026-12-08/03-photo.jpg",
       "photo_credit": "Photo: Robert Trick Johnston / CC BY 2.0 / Wikimedia Commons",
-      "old_permalink": "https://www.instagram.com/p/DgsS2bYmZYI/"
+      "old_permalink": "https://www.instagram.com/p/DgsS2bYmZYI/",
+      "permalink": "https://www.instagram.com/p/DgsbSdhjrvw/"
     },
     {
       "category": "ECONOMY",
