@@ -18,8 +18,9 @@ from .config import ROOT, env, load_config
 from .host import public_url
 from .publish import Instagram, publish_carousel, publish_reel, publish_story
 from .reel import render_reel
-from .render import (fetch_photo, render_cta, render_post, render_slide, render_spotlight,
-                     render_story_frame)
+from . import layouts
+from .render import render_cta, render_slide, render_spotlight, render_story_frame
+from .visuals import find_photo
 from .write import pick_and_write, write_breaking, write_weekly
 
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
@@ -40,34 +41,61 @@ def todays_slots(cfg, t):
 
 # ---------------------------------------------------------------- building media
 
-def build_media(post: dict, cfg: dict, day: str) -> None:
+def attach_photo(post: dict, cfg: dict, day: str) -> None:
+    """Find a free-licence photo once per post and keep it on disk for every render that needs it."""
+    if post.get("format") == "story" or post.get("photo_file") is not None:
+        return
+    hit = find_photo(post.get("photo_queries", []), post.get("wiki", ""))
+    if not hit:
+        post["photo_file"] = ""
+        return
+    path = ROOT / "media" / day / f"{post['number']:02d}-photo.jpg"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    img = hit[0]
+    img.thumbnail((1600, 1600))
+    img.save(path, "JPEG", quality=88)
+    post.update(photo_file=path.relative_to(ROOT).as_posix(), photo_credit=hit[1])
+
+
+def load_photo(post: dict):
+    from PIL import Image
+    f = post.get("photo_file")
+    if f and (ROOT / f).exists():
+        return Image.open(ROOT / f).convert("RGB"), post.get("photo_credit", "")
+    return None
+
+
+def build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
     """Render images / video for a post according to its format."""
     folder = ROOT / "media" / day
     n, fmt = post["number"], post["format"]
-    pexels = os.environ.get("PEXELS_API_KEY") if cfg["images"].get("pexels_photos") else None
-    photo = fetch_photo(post["photo_query"], pexels) if pexels and post.get("photo_query") else None
+    photo = load_photo(post)
     rel = lambda p: p.relative_to(ROOT).as_posix()
 
     if fmt == "reel":
         video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo)
         post.update(video=rel(video), image=rel(video.with_suffix(".jpg")))
-    elif fmt == "carousel":
-        if post.get("style") == "spotlight":
-            cover = render_spotlight(post, cfg, folder / f"{n:02d}-1.jpg")
-        else:
-            cover = render_post(post, cfg, folder / f"{n:02d}-1.jpg", photo)
-        slides = post.get("slides") or []
-        imgs = [cover] + [render_slide(s, i + 2, len(slides) + 2, post, cfg, folder / f"{n:02d}-{i + 2}.jpg")
-                          for i, s in enumerate(slides)]
-        imgs.append(render_cta(post, cfg, folder / f"{n:02d}-{len(imgs) + 1}.jpg"))
-        post.update(image=rel(cover), images=[rel(p) for p in imgs])
     elif fmt == "story":
         post["images"] = [rel(p) for p in post.pop("frames_fn")(folder, n)]
         post["image"] = post["images"][0]
     else:
-        out = (render_spotlight(post, cfg, folder / f"{n:02d}.jpg") if post.get("style") == "spotlight"
-               else render_post(post, cfg, folder / f"{n:02d}.jpg", photo))
-        post["image"] = rel(out)
+        if post.get("style") == "spotlight":
+            layout = "spotlight_hero" if photo else "spotlight_card"
+            cover = (layouts.spotlight_hero(post, cfg, folder / f"{n:02d}-1.jpg", photo) if photo
+                     else render_spotlight(post, cfg, folder / f"{n:02d}-1.jpg"))
+        else:
+            layout = layouts.choose(post, photo, recent)
+            cover = layouts.LAYOUTS[layout](post, cfg, folder / f"{n:02d}-1.jpg", photo)
+        post["layout"] = layout
+        recent.append(layout)
+        if fmt == "carousel":
+            slides = post.get("slides") or []
+            imgs = [cover] + [render_slide(s, i + 2, len(slides) + 2, post, cfg, folder / f"{n:02d}-{i + 2}.jpg")
+                              for i, s in enumerate(slides)]
+            imgs.append(render_cta(post, cfg, folder / f"{n:02d}-{len(imgs) + 1}.jpg"))
+            post.update(image=rel(cover), images=[rel(p) for p in imgs])
+        else:
+            post["image"] = rel(cover)
 
 
 def brief_story(news: list[dict], spots: list[dict], cfg, t):
@@ -76,9 +104,10 @@ def brief_story(news: list[dict], spots: list[dict], cfg, t):
         out = [render_story_frame("cover", "Your Canada Morning Brief", [date + ". What to know before 9."],
                                   cfg, folder / f"{n:02d}-1.jpg", kicker="MORNING BRIEF")]
         for i, p in enumerate(news[:3]):
-            out.append(render_story_frame("item", p["headline"], [p["subline"], f"Source: {p['source']}"],
+            out.append(render_story_frame("item", p.get("hook") or p["headline"],
+                                          [p["headline"] if p.get("hook") else p["subline"], f"Source: {p['source']}"],
                                           cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker=p["category"],
-                                          footer="Full story on our feed today"))
+                                          footer="Full story on our feed today", photo=load_photo(p)))
         if spots:
             out.append(render_story_frame("list", "Also today", [f"Spotlight: {s['name']}" for s in spots]
                                           + ["Turn on post notifications so you never miss a brief"],
@@ -145,7 +174,10 @@ def draft(cfg, day: str) -> dict:
     approved = not cfg["approval"]["required"]
     for i, post in enumerate(posts, 1):
         post["number"] = i
-        build_media(post, cfg, day)
+        attach_photo(post, cfg, day)
+    recent: list[str] = []
+    for post in posts:
+        build_media(post, cfg, day, recent)
         post["status"] = "approved" if approved else "pending"
     queue = {"day": day, "posts": posts}
     state.save_queue(day, queue)
@@ -190,11 +222,12 @@ def check_breaking(cfg, day: str) -> None:
     approved = not cfg["approval"]["required"]
     base = len(queue["posts"])
     post.update(slot="breaking", format="single", number=base + 1, status="approved" if approved else "pending")
-    build_media(post, cfg, day)
+    attach_photo(post, cfg, day)
+    build_media(post, cfg, day, [])
     t = now(cfg)
     frame = render_story_frame("item", post["headline"], [post["subline"], f"Source: {post['source']}"], cfg,
                                ROOT / "media" / day / f"{base + 2:02d}-1.jpg", kicker="BREAKING",
-                               footer="Details on our feed now")
+                               footer="Details on our feed now", photo=load_photo(post))
     story = {"category": "BREAKING", "headline": f"Breaking (Story): {post['headline']}", "subline": "",
              "caption": "", "source": post["source"], "link": "", "story_title": "breaking-story",
              "slot": "breaking", "format": "story", "number": base + 2, "status": post["status"],
@@ -307,6 +340,15 @@ def main(argv: list[str]) -> None:
     today = t.strftime("%Y-%m-%d")
     if cmd == "tick":
         tick(cfg)
+    elif cmd == "redraft":  # throw away a day's unposted drafts and build them again
+        import shutil
+        day = argv[1] if len(argv) > 1 else today
+        q = state.load_queue(day)
+        if q and any(p["status"] == "posted" for p in q["posts"]):
+            raise SystemExit("Some posts for this day are already published; not redrafting")
+        (state.QUEUE_DIR / f"{day}.json").unlink(missing_ok=True)
+        shutil.rmtree(ROOT / "media" / day, ignore_errors=True)
+        draft(cfg, day)
     elif cmd == "draft":
         draft(cfg, argv[1] if len(argv) > 1 else today)
     elif cmd == "publish":

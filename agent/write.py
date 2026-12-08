@@ -15,7 +15,11 @@ class Post(BaseModel):
     overlay_subline: str = Field(description="One supporting line for the image, max 110 characters")
     caption: str = Field(description="Instagram caption body without hashtags or source line")
     hashtags: list[str] = Field(description="10 to 15 hashtags, each starting with #")
-    photo_query: str = Field(description="2 to 4 word generic stock-photo search, e.g. 'Toronto skyline night'")
+    hook: str = Field(description="Curiosity hook for the image, max 8 words, e.g. 'Ottawa just changed the math on housing'. Specific and true, never clickbait")
+    stat_value: str = Field(description="The story's key number if it has one, short, e.g. '2.25%', '$1.2B', '40,000', else empty")
+    stat_label: str = Field(description="What the number means, max 8 words, else empty")
+    layout: str = Field(description="Best visual: 'stat' for a strong number, 'photo_hero' for a recognisable person/place, 'hook' for a question-driven story, 'split' otherwise")
+    photo_queries: list[str] = Field(description="2-3 image searches, most specific first: a named Canadian person, building or place in the story (e.g. 'Pierre Poilievre', 'Bank of Canada building Ottawa', 'Parliament Hill'), then a generic scene")
 
 
 class Selection(BaseModel):
@@ -44,7 +48,10 @@ Writing:
 - Politics and controversy: strictly neutral and non-partisan. Report what happened and who said what; \
 no opinions, no loaded words, no taking sides. Attribute claims ("the government says", "critics argue").
 - Categories allowed: {categories}.
-- Caption: a one-line hook, then 2 to 3 short sentences on what happened and why it matters to Canadians, \
+- Hooks: the first caption line and the image hook must make people stop scrolling: create curiosity, \
+name the stakes for Canadians, or lead with the surprising number. Specific and accurate; no clickbait, no ALL CAPS, \
+no "you won't believe".
+- Caption: the hook line, then 2 to 3 short sentences on what happened and why it matters to Canadians, \
 then a question that invites comments (for politics, ask for views without leading). \
 Do not include hashtags or the source in the caption; they are added later.
 - Hashtags: specific and relevant (place, party, industry, person), mixed with broad Canadian news tags. No banned or spammy tags."""
@@ -103,7 +110,11 @@ def _finish(p: Post, stories: list[Story], cfg: dict) -> dict | None:
             "headline": p.overlay_headline.strip(),
             "subline": p.overlay_subline.strip(),
             "caption": full_caption[:2200],
-            "photo_query": p.photo_query,
+            "photo_queries": p.photo_queries[:3],
+            "hook": p.hook.strip(),
+            "stat_value": p.stat_value.strip(),
+            "stat_label": p.stat_label.strip(),
+            "layout": p.layout.strip(),
             "source": s.source,
             "link": s.link,
             "story_title": s.title,

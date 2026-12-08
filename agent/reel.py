@@ -58,13 +58,17 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
     handle_layer = _text_layer(f"@{cfg['handle']}", _font("Inter-Bold.otf", 44), light)
 
     text_top = 1000 if photo_img else 560
+    hook_text = post.get("hook", "")
+    intro = 1.6 if hook_text else 0.0
+    hook_f = _font("InterDisplay-Black.otf", 110)
+    hook_layers = [_text_layer(l, hook_f, light) for l in _wrap(probe, hook_text, hook_f, W - 2 * pad)[:5]]
     sub_top = text_top + len(head_lines) * line_h + 70
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     audio = cfg.get("reels", {}).get("audio")
     if audio and (ROOT / audio).exists():
-        cmd += ["-i", str(ROOT / audio), "-af", f"afade=t=out:st={seconds - 1}:d=1"]
+        cmd += ["-i", str(ROOT / audio), "-af", f"afade=t=out:st={seconds + 1}:d=1"]
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
     cmd += ["-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high", "-preset", "medium",
@@ -72,9 +76,22 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
+    frames += int(intro * FPS)
     for f in range(frames):
-        t = f / FPS
+        t_abs = f / FPS
+        t = t_abs - intro
         frame = base.copy()
+        if t < 0:  # hook intro: big curiosity line on brand red, then cut to the story
+            frame = Image.new("RGBA", (W, H), red + (255,))
+            leaf = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            draw_leaf(ImageDraw.Draw(leaf), W / 2, H / 2, 1300 + 120 * t_abs, light + (30,))
+            frame.alpha_composite(leaf)
+            total = len(hook_layers) * 125
+            for i, layer in enumerate(hook_layers):
+                p = _ease((t_abs - i * 0.12) / 0.35)
+                _paste_fade(frame, layer, ((W - layer.width) / 2, (H - total) / 2 + i * 125 + 30 * (1 - p)), p)
+            proc.stdin.write(frame.convert("RGB").tobytes())
+            continue
         if photo_img:
             z = 1 + 0.08 * t / seconds
             pw, ph = int(W * z), int(900 * z)

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "tick, draft, publish, whoami"
+        description: "tick, draft, redraft, publish, whoami"
         default: "tick"
   issue_comment:
     types: [created]
@@ -58,7 +58,7 @@ jobs:
         run: |
           git config user.name "instagram-agent"
           git config user.email "actions@users.noreply.github.com"
-          git add queue state media
+          git add -A queue state media
           git diff --cached --quiet || (git commit -m "agent: update $(date -u +%FT%H:%MZ)" && git push)
 
       - name: Open approval issue

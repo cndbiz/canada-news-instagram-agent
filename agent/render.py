@@ -163,10 +163,11 @@ def render_post(post: dict, cfg: dict, out_path: Path, photo: tuple[Image.Image,
     hfont = _font("Inter-Bold.otf", 36)
     d.text((pad, H - footer_h / 2), f"@{cfg['handle']}", font=hfont, fill=light, anchor="lm")
     sfont = _font("Inter-Regular.otf", 24)
+    credit = credit[:48]
     src = f"Source: {post['source']}"
     d.text((W - pad, H - footer_h / 2 - (14 if credit else 0)), src, font=sfont, fill=light, anchor="rm")
     if credit:
-        d.text((W - pad, H - footer_h / 2 + 20), credit, font=sfont, fill=(190, 190, 190), anchor="rm")
+        d.text((W - pad, H - footer_h / 2 + 20), credit, font=_font("Inter-Regular.otf", 18), fill=(190, 190, 190), anchor="rm")
 
     logo = b.get("logo")
     if logo and (ROOT / logo).exists():
@@ -301,7 +302,7 @@ SW, SH = 1080, 1920
 
 
 def render_story_frame(kind: str, title: str, items: list[str], cfg: dict, out_path: Path,
-                       kicker: str = "", footer: str = "") -> Path:
+                       kicker: str = "", footer: str = "", photo=None) -> Path:
     """Static 9:16 Story frame. kind: cover | item | list."""
     b = cfg["brand"]
     red, dark, light = _hex(b["primary"]), _hex(b["dark"]), _hex(b["light"])
@@ -310,12 +311,23 @@ def render_story_frame(kind: str, title: str, items: list[str], cfg: dict, out_p
     wm = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
     draw_leaf(ImageDraw.Draw(wm), SW * 0.7, SH * 0.4, 1150, (light if kind == "cover" else red) + (30,))
     img.alpha_composite(wm)
+    if photo:
+        ph = _cover(photo[0], SW, 900).convert("RGBA")
+        img.alpha_composite(ph, (0, 0))
+        g = Image.linear_gradient("L").resize((SW, 900))
+        fade = Image.new("RGBA", (SW, 900), bg + (0,))
+        fade.putalpha(g)
+        img.alpha_composite(fade, (0, 0))
+        top = Image.new("RGBA", (SW, 300), (0, 0, 0, 90))
+        img.alpha_composite(top, (0, 0))
     d = ImageDraw.Draw(img)
     pad = 90
+    if photo:
+        d.text((SW - pad, 870), photo[1][:70], font=_font("Inter-Regular.otf", 20), fill=(170, 170, 170), anchor="rm")
     # keep text out of the top 250px and bottom 300px (Instagram UI)
     y = 330
     d.text((pad, y), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 40), fill=light)
-    y += 110
+    y = 940 if photo else y + 110
     if kicker:
         kf = _font("Inter-Bold.otf", 40)
         tw = d.textlength(kicker, font=kf)
@@ -340,7 +352,7 @@ def render_story_frame(kind: str, title: str, items: list[str], cfg: dict, out_p
         y += 34 if kind == "list" else 10
         if y > SH - 420:
             break
-    if footer:
+    if footer and y < SH - 400:
         d.text((pad, SH - 380), footer, font=_font("Inter-Bold.otf", 40), fill=light)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(out_path, "JPEG", quality=92)

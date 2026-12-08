@@ -20,6 +20,7 @@ class Slide(BaseModel):
 
 class Spotlight(BaseModel):
     usable: bool = Field(description="False if the reference text is too thin to write accurately")
+    hook: str = Field(description="Curiosity hook, max 7 words, e.g. 'The parka that conquered Hollywood'")
     overlay_headline: str = Field(description="Image headline, max 60 characters, e.g. 'From a Toronto warehouse to a global icon'")
     facts: list[str] = Field(description="Exactly 3 short facts for the image, max 70 characters each")
     slides: list[Slide] = Field(description="3 or 4 carousel slides telling the story in order (origin, rise, milestones, today)")
@@ -126,11 +127,13 @@ def write_spotlight(subject: dict, cfg: dict, news_context: str = "") -> dict | 
         "category": "BRAND SPOTLIGHT" if subject["kind"] == "brand" else "CANADIAN ICON",
         "name": subject["name"],
         "headline": sp.overlay_headline.strip(),
+        "hook": sp.hook.strip(),
+        "wiki": subject.get("wiki", ""),
         "facts": [f.strip() for f in sp.facts[:3]],
         "slides": [s.model_dump() for s in sp.slides[:4]],
         "subline": "",
         "caption": caption[:2200],
-        "photo_query": "",
+        "photo_queries": [],
         "source": "Wikipedia",
         "link": url,
         "story_title": subject["name"],
