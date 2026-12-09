@@ -103,7 +103,9 @@
         "media/2026-12-09/03-5.jpg",
         "media/2026-12-09/03-6.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/Dgu2inaF0on/",
+      "posted_at": "2026-12-09T10:01:06.954219-05:00"
     },
     {
       "category": "ECONOMY",
@@ -309,10 +311,12 @@
       "slot": "breaking",
       "format": "single",
       "number": 9,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-09/09-photo.jpg",
       "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia",
-      "image": "media/2026-12-09/09-1.jpg"
+      "image": "media/2026-12-09/09-1.jpg",
+      "permalink": "https://www.instagram.com/p/Dgu2j8LFxpd/",
+      "posted_at": "2026-12-09T10:01:21.814443-05:00"
     },
     {
       "category": "BREAKING",
@@ -325,11 +329,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 10,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-09/10-1.jpg"
       ],
-      "image": "media/2026-12-09/10-1.jpg"
+      "image": "media/2026-12-09/10-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4048413203164021628",
+      "posted_at": "2026-12-09T10:01:32.611678-05:00"
     }
   ]
 }
