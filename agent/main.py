@@ -151,15 +151,17 @@ def draft(cfg, day: str) -> dict:
     if state.load_queue(day):
         print(f"[draft] queue for {day} already exists")
         return state.load_queue(day)
-    t = now(cfg)
+    # plan for the day being drafted (it can be drafted the evening before)
+    t = datetime.strptime(day, "%Y-%m-%d").replace(hour=cfg["schedule"]["draft_hour"], tzinfo=ZoneInfo(cfg["timezone"]))
     slots = sorted(todays_slots(cfg, t), key=slot_minutes)
     feed_news = [s for s in slots if s["kind"] == "news"]
     feed_spot = [s for s in slots if s["kind"] == "spotlight"]
     feed_hist = [s for s in slots if s["kind"] == "history"]
 
     stories = collect(cfg["sources"], cfg["content"]["max_story_age_hours"], state.seen_links())
-    spots = make_spotlights(len(feed_spot), cfg, stories)
     news = pick_and_write(stories, len(feed_news), cfg)
+    in_news = " ".join(f"{p['headline']} {p.get('story_title', '')}" for p in news).lower()
+    spots = make_spotlights(len(feed_spot), cfg, stories, avoid=in_news)
     hist = history.make_history(len(feed_hist), cfg) if feed_hist else []
     news_iter, spot_iter, hist_iter = iter(news), iter(spots), iter(hist)
     weekly = write_weekly(week_headlines(cfg, t), cfg) if any(s["kind"] == "weekly" for s in slots) else None
@@ -200,11 +202,14 @@ def draft(cfg, day: str) -> dict:
     return queue
 
 
-def make_spotlights(count: int, cfg: dict, stories) -> list[dict]:
+def make_spotlights(count: int, cfg: dict, stories, avoid: str = "") -> list[dict]:
     out = []
-    for subject in spotlight.next_subjects(count + 4):
+    for subject in spotlight.next_subjects(count + 6):
         if len(out) >= count:
             break
+        if subject["name"].split("(")[0].strip().lower() in avoid:
+            print(f"[spotlight] {subject['name']} is in today's news; saving for another day")
+            continue
         key = subject["name"].split("(")[0].split()[-1].lower()
         context = "\n".join(f"- {s.title} ({s.source})" for s in stories if key in s.title.lower())[:1500]
         hit = None
