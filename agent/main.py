@@ -159,7 +159,7 @@ def draft(cfg, day: str) -> dict:
     feed_hist = [s for s in slots if s["kind"] == "history"]
 
     stories = collect(cfg["sources"], cfg["content"]["max_story_age_hours"], state.seen_links())
-    news = pick_and_write(stories, len(feed_news), cfg)
+    news = pick_and_write(stories, len(feed_news), cfg, t.strftime("%A, %B %-d, %Y"))
     in_news = " ".join(f"{p['headline']} {p.get('story_title', '')}" for p in news).lower()
     spots = make_spotlights(len(feed_spot), cfg, stories, avoid=in_news)
     hist = history.make_history(len(feed_hist), cfg) if feed_hist else []

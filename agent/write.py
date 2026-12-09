@@ -61,7 +61,7 @@ Do not include hashtags or the source in the caption; they are added later.
 - Hashtags: specific and relevant (place, party, industry, person), mixed with broad Canadian news tags. No banned or spammy tags."""
 
 
-def pick_and_write(stories: list[Story], n: int, cfg: dict) -> list[dict]:
+def pick_and_write(stories: list[Story], n: int, cfg: dict, post_day: str = "") -> list[dict]:
     if not stories:
         return []
     listing = "\n".join(
@@ -83,7 +83,9 @@ def pick_and_write(stories: list[Story], n: int, cfg: dict) -> list[dict]:
         system=system,
         messages=[{
             "role": "user",
-            "content": f"Here are today's candidate stories:\n\n{listing}\n\n"
+            "content": (f"These posts go out on {post_day}. Write any relative dates (today, tomorrow) "
+                        f"from that day, or use the actual date.\n\n" if post_day else "")
+                       + f"Here are today's candidate stories:\n\n{listing}\n\n"
                        f"Pick the {n} best stories for the page and write a post for each. "
                        f"If fewer than {n} truly fit, return fewer.",
         }],
