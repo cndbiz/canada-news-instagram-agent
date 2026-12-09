@@ -218,8 +218,11 @@
       "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia Commons",
       "video": "media/2026-12-08/06-reel.mp4",
       "image": "media/2026-12-08/06-reel.jpg",
-      "status": "approved",
-      "fallback_image": "media/2026-12-08/06-feed.jpg"
+      "status": "posted",
+      "fallback_image": "media/2026-12-08/06-feed.jpg",
+      "posted_as": "image (Reel rejected)",
+      "permalink": "https://www.instagram.com/p/DgtVFGwlrKV/",
+      "posted_at": "2026-12-08T19:49:32.206123-05:00"
     },
     {
       "category": "DAILY RECAP",
