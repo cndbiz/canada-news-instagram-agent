@@ -224,6 +224,25 @@ def make_spotlights(count: int, cfg: dict, stories) -> list[dict]:
 
 # ---------------------------------------------------------------- breaking news
 
+def log_followers(cfg, day: str) -> None:
+    """Once a day: record follower count in state/followers.csv for the growth tracker."""
+    path = ROOT / "state" / "followers.csv"
+    if path.exists() and day in path.read_text():
+        return
+    try:
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        info = ig._get(env("IG_USER_ID"), fields="followers_count,media_count")
+    except Exception as exc:
+        print(f"[followers] failed: {exc}")
+        return
+    new = not path.exists()
+    with path.open("a") as f:
+        if new:
+            f.write("date,followers,posts\n")
+        f.write(f"{day},{info.get('followers_count', '')},{info.get('media_count', '')}\n")
+    print(f"[followers] {day}: {info.get('followers_count')}")
+
+
 def make_stock_post(cfg, day: str, t) -> None:
     """Written after the close so it uses today's numbers; once per weekday."""
     queue = state.load_queue(day) or {"day": day, "posts": []}
@@ -391,6 +410,8 @@ def tick(cfg) -> None:
     if 6 <= t.hour < 23 and (last is None or (t - last).total_seconds() >= 55 * 60):
         last_file.write_text(t.isoformat())  # hourly: each check is one Claude call
         check_breaking(cfg, day)
+    if t.hour >= 22:
+        log_followers(cfg, day)
     scfg = cfg.get("stocks", {})
     if scfg.get("enabled") and t.weekday() < 5 and 16 * 60 + 20 <= t.hour * 60 + t.minute < 19 * 60:
         make_stock_post(cfg, day, t)
@@ -441,6 +462,8 @@ def main(argv: list[str]) -> None:
             post.update(format="carousel", number=2)
             build_media(post, cfg, "preview", [])
             print(json.dumps({k: post[k] for k in ("stock_mode", "headline", "stat_value", "slides", "caption", "images")}, indent=1))
+    elif cmd == "followers":
+        log_followers(cfg, today)
     elif cmd == "reel-test":  # reel-test <day> <n>: publish that post's video as a Reel, no image fallback
         day, num = argv[1], int(argv[2])
         q = state.load_queue(day)
