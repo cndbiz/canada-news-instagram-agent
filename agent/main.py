@@ -419,7 +419,8 @@ def main(argv: list[str]) -> None:
         q = state.load_queue(day)
         p = next(x for x in q["posts"] if x["number"] == num)
         ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
-        link = publish_reel(ig, env("IG_USER_ID"), ROOT / p["video"], p["caption"],
+        caption = p["headline"] if "short" in argv[3:] else p["caption"]
+        link = publish_reel(ig, env("IG_USER_ID"), ROOT / p["video"], caption,
                             cover_url=public_url(ROOT / p["image"], cfg), video_url=public_url(ROOT / p["video"], cfg))
         p["reel_permalink"] = link
         state.save_queue(day, q)
