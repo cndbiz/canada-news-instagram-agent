@@ -13,7 +13,7 @@ import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from . import history, spotlight, state
+from . import history, spotlight, state, stocks
 from .collect import collect
 from .config import ROOT, env, load_config
 from .host import public_url
@@ -224,6 +224,23 @@ def make_spotlights(count: int, cfg: dict, stories) -> list[dict]:
 
 # ---------------------------------------------------------------- breaking news
 
+def make_stock_post(cfg, day: str, t) -> None:
+    """Written after the close so it uses today's numbers; once per weekday."""
+    queue = state.load_queue(day) or {"day": day, "posts": []}
+    if any(p.get("story_title", "").startswith("stocks-") or p.get("stocks_tried") for p in queue["posts"]):
+        return
+    headlines = [s.title for s in collect(cfg["sources"], 30, set())]
+    post = stocks.write_stock_post(cfg, headlines, t.weekday())
+    if not post:
+        return
+    post.update(number=len(queue["posts"]) + 1, slot=cfg["stocks"].get("time", "16:30"), format="carousel",
+                status="approved")
+    build_media(post, cfg, day, [])
+    queue["posts"].append(post)
+    state.save_queue(day, queue)
+    print(f"[stocks] {post['stock_mode']}: {post['headline']}")
+
+
 def check_breaking(cfg, day: str) -> None:
     bcfg = cfg.get("breaking", {})
     if not bcfg.get("enabled"):
@@ -374,6 +391,9 @@ def tick(cfg) -> None:
     if 6 <= t.hour < 23 and (last is None or (t - last).total_seconds() >= 55 * 60):
         last_file.write_text(t.isoformat())  # hourly: each check is one Claude call
         check_breaking(cfg, day)
+    scfg = cfg.get("stocks", {})
+    if scfg.get("enabled") and t.weekday() < 5 and 16 * 60 + 20 <= t.hour * 60 + t.minute < 19 * 60:
+        make_stock_post(cfg, day, t)
     publish_due(cfg, day, t)
     if t.weekday() == 0 and t.hour == cfg["schedule"]["draft_hour"] and t.minute < 30 \
             and os.environ.get("IG_ACCESS_TOKEN"):
@@ -414,6 +434,13 @@ def main(argv: list[str]) -> None:
         p.update(status="approved", old_permalink=p.pop("permalink", ""), slot="breaking")
         state.save_queue(day, q)
         print(f"[redo] #{num} rebuilt: {p.get('photo_credit')} layout={p.get('layout')}")
+    elif cmd == "preview-stocks":  # write + render today's stocks post to media/preview (not queued)
+        headlines = [s.title for s in collect(cfg["sources"], 30, set())]
+        post = stocks.write_stock_post(cfg, headlines, int(argv[1]) if len(argv) > 1 else t.weekday())
+        if post:
+            post.update(format="carousel", number=2)
+            build_media(post, cfg, "preview", [])
+            print(json.dumps({k: post[k] for k in ("stock_mode", "headline", "stat_value", "slides", "caption", "images")}, indent=1))
     elif cmd == "reel-test":  # reel-test <day> <n>: publish that post's video as a Reel, no image fallback
         day, num = argv[1], int(argv[2])
         q = state.load_queue(day)

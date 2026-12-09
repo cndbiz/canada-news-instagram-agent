@@ -11,11 +11,15 @@ schedule:
     - {time: "07:30", kind: news,      format: single}     # lead story of the morning
     - {time: "10:00", kind: spotlight, format: carousel}   # Canadian brand spotlight (alternates with people)
     - {time: "12:30", kind: news,      format: reel}       # business / economy Reel for the lunch scroll
-    - {time: "17:00", kind: spotlight, format: carousel}   # famous Canadian spotlight
+    - {time: "18:00", kind: spotlight, format: carousel}   # famous Canadian spotlight
     - {time: "19:30", kind: news,      format: reel}       # evening news Reel
     - {time: "21:00", kind: recap,     format: story}      # Today in Canada recap Story
     - {time: "11:30", kind: weekly,    format: carousel, days: [fri]}   # Week in Canada for professionals
     - {time: "14:30", kind: history,   format: carousel, days: [mon, wed, sat]}  # thought-provoking Canadian history
+
+stocks:
+  enabled: true                     # weekdays after the close: top movers (Mon/Wed/Fri), stock in focus (Tue/Thu),
+  time: "16:30"                     # or a big swing (any stock moving 7%+) instead. Written at ~4:20 PM with that day's closes.
 
 reels:
   seconds: 9

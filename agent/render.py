@@ -285,6 +285,8 @@ def render_cta(post: dict, cfg: dict, out_path: Path) -> Path:
     d = ImageDraw.Draw(img)
     if post["category"] == "CANADIAN HISTORY":
         lines, sub = ["Where do", "you stand?"], "Share your view in the comments."
+    elif post["category"] == "MARKETS":
+        lines, sub = ["Which move", "surprised you?"], "Market data, not financial advice."
     else:
         who = "brand" if post["category"] == "BRAND SPOTLIGHT" else "Canadian"
         lines, sub = ["Who should we", "feature next?"], f"Name a {who} in the comments."
