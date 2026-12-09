@@ -341,6 +341,59 @@
       "image": "media/2026-12-09/10-1.jpg",
       "permalink": "https://www.instagram.com/stories/canadianbusiness/4048413203164021628",
       "posted_at": "2026-12-09T10:01:32.611678-05:00"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "movers",
+      "headline": "Celestica leads a green day on the TSX",
+      "hook": "A big bounce with a bigger backstory",
+      "subline": "",
+      "stat_value": "+6.2%",
+      "stat_label": "Celestica today, TSX's top gainer",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "TSX +0.7%",
+          "body": "The S&P/TSX Composite closed at 35,679.24, up +0.7% on the day. It's up +0.8% on the week but down -1.4% over the past month."
+        },
+        {
+          "title": "Celestica +6.2%",
+          "body": "Celestica led all gainers, closing at $289.53. It's still down -11.6% this week and -37.1% over three months. No company news explained the move."
+        },
+        {
+          "title": "Air Canada +6.1%",
+          "body": "Air Canada closed at $24.71 and is up +10.1% on the week. No company news explained the move."
+        },
+        {
+          "title": "Gold names climb",
+          "body": "Wheaton Precious Metals rose +4.1% to $205.42, Kinross +3.6% to $28.92 and Agnico Eagle +3.4% to $264.91. No company news explained the moves."
+        },
+        {
+          "title": "BlackBerry -3.3% leads decliners",
+          "body": "BlackBerry fell to $15.32 but is up +43.5% over three months. OpenText -2.5%, goeasy -2.5%, Lightspeed -1.0%. CIBC -1.4% amid news it raised its prime lending rate."
+        }
+      ],
+      "caption": "Celestica and gold miners powered a green day on the TSX. 📈 The index rose +0.7%. Celestica jumped +6.2% but remains down -37.1% over three months. CIBC slipped -1.4% amid news it raised its prime lending rate and expects higher profits. Which move surprised you most today? Market data, not financial advice.\n\n#TSX #CanadianBusiness #StockMarket #Investing",
+      "photo_queries": [],
+      "photo_file": "",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-09",
+      "name": "TSX movers",
+      "number": 11,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "image": "media/2026-12-09/11-1.jpg",
+      "images": [
+        "media/2026-12-09/11-1.jpg",
+        "media/2026-12-09/11-2.jpg",
+        "media/2026-12-09/11-3.jpg",
+        "media/2026-12-09/11-4.jpg",
+        "media/2026-12-09/11-5.jpg",
+        "media/2026-12-09/11-6.jpg",
+        "media/2026-12-09/11-7.jpg"
+      ]
     }
   ]
 }
