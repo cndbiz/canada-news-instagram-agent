@@ -1,0 +1,233 @@
+{
+  "day": "2026-12-09",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:00",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-09/01-1.jpg",
+        "media/2026-12-09/01-2.jpg",
+        "media/2026-12-09/01-3.jpg",
+        "media/2026-12-09/01-4.jpg"
+      ],
+      "image": "media/2026-12-09/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Canada's rental vacancy rate climbs to levels last seen in the 1990s",
+      "subline": "CMHC says the market has softened, but many low-income renters still aren't seeing relief",
+      "caption": "More empty rentals than Canada has seen in decades, so why does rent still feel out of reach?\n\nA new CMHC report shows the national rental vacancy rate has risen to levels not seen since the 1990s. That points to a softer market for tenants. But CMHC's deputy chief economist says affordability has yet to improve for many low-income renters.\n\nAre you seeing any change in rents where you live?\n\nSource: CMHC.\n\n#Canada #CanadianHousing #RentCanada #CMHC #CanadaNews",
+      "photo_queries": [
+        "Toronto apartment buildings",
+        "Vancouver rental apartments",
+        "For rent sign apartment Canada"
+      ],
+      "hook": "Vacancies are up. Why isn't rent down?",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Globe and Mail Business",
+      "credit": "CMHC",
+      "link": "https://www.theglobeandmail.com/investing/personal-finance/article-canadas-rental-vacancy-rate-reaches-1990s-levels-cmhc-report-shows/",
+      "story_title": "Canada’s rental vacancy rate reaches 1990s levels, CMHC report shows",
+      "slot": "07:30",
+      "format": "single",
+      "number": 2,
+      "photo_file": "media/2026-12-09/02-photo.jpg",
+      "photo_credit": "Photo: Chris Woodrich / CC BY-SA 4.0 / Wikimedia",
+      "image": "media/2026-12-09/02-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Drake",
+      "headline": "From Degrassi actor to chart-topping rapper",
+      "hook": "From Degrassi to global superstar",
+      "wiki": "Drake (musician)",
+      "facts": [
+        "Played Jimmy Brooks on CTV's Degrassi: The Next Generation",
+        "Views led the Billboard 200 for 13 weeks",
+        "One Dance: first song past 1 billion Spotify streams"
+      ],
+      "slides": [
+        {
+          "title": "Canada met him on TV first",
+          "body": "Aubrey Drake Graham was born October 24, 1986. Canadians first knew him as Jimmy Brooks on CTV's teen drama Degrassi: The Next Generation, which ran from 2001 to 2008."
+        },
+        {
+          "title": "Built on mixtapes",
+          "body": "He launched his music career independently with three mixtapes: Room for Improvement (2006), Comeback Season (2007) and So Far Gone (2009). Then he signed with Young Money Entertainment."
+        },
+        {
+          "title": "Album after album at the top",
+          "body": "Debut album Thank Me Later (2010) opened at No. 1 on the Billboard 200. Take Care (2011) made Rolling Stone's 500 Greatest Albums list. Views (2016) held the top spot for 13 weeks."
+        },
+        {
+          "title": "Shaping the global sound",
+          "body": "One Dance became the first song to pass 1 billion Spotify streams. Scorpion's singles spent 29 weeks atop the Hot 100. He is credited with bringing R&B sensibilities into hip-hop."
+        }
+      ],
+      "subline": "",
+      "caption": "Before the charts, Canada knew him as Jimmy Brooks. 🇨🇦\n\nDrake went from Degrassi: The Next Generation to independent mixtapes to Young Money Entertainment. His debut, Thank Me Later, opened at No. 1 on the Billboard 200. Views held that top spot for 13 weeks, and One Dance became the first song to pass 1 billion Spotify streams. Today he is considered one of the greatest rappers of all time. 🎤\n\nWhich Drake album is your all-time favourite: Take Care, Views, Scorpion or another?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadianIcons #Drake #Degrassi #CanadianHipHop",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Drake_%28musician%29",
+      "story_title": "Drake",
+      "subject_kind": "person",
+      "slot": "10:00",
+      "format": "carousel",
+      "number": 3,
+      "photo_file": "media/2026-12-09/03-photo.jpg",
+      "photo_credit": "Photo: GabboT / CC BY-SA 2.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-09/03-1.jpg",
+      "images": [
+        "media/2026-12-09/03-1.jpg",
+        "media/2026-12-09/03-2.jpg",
+        "media/2026-12-09/03-3.jpg",
+        "media/2026-12-09/03-4.jpg",
+        "media/2026-12-09/03-5.jpg",
+        "media/2026-12-09/03-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADIAN BRANDS",
+      "headline": "Lululemon exits footwear, cuts jobs and lowers its forecast again",
+      "subline": "New CEO Heidi O'Neill plans a 'reset' next year and doesn't expect growth to return until 2028",
+      "caption": "One of Canada's best-known brands is hitting the reset button.\n\nLululemon says it will drop its footwear line and cut jobs as it trims its financial forecast once again. New CEO Heidi O'Neill says the company will reset next year and doesn't expect to return to growth until 2028. The move shows how hard the Vancouver-born apparel maker is working to win shoppers back from rivals.\n\nCan Lululemon get its edge back, or has the competition caught up?\n\nSource: Lululemon.\n\n#Canada #Lululemon #CanadianBrands #RetailNews #CanadianBusiness",
+      "photo_queries": [
+        "Lululemon store Vancouver",
+        "Lululemon storefront",
+        "Athletic apparel retail store"
+      ],
+      "hook": "Lululemon is hitting reset until 2028",
+      "stat_value": "2028",
+      "stat_label": "When Lululemon expects growth to return",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Lululemon",
+      "link": "https://www.theglobeandmail.com/business/article-lululemon-cut-footwear-line-jobs-third-quarter-results/",
+      "story_title": "Lululemon to cut footwear line, jobs as it reduces financial forecast again",
+      "slot": "12:30",
+      "format": "reel",
+      "number": 4,
+      "photo_file": "media/2026-12-09/04-photo.jpg",
+      "photo_credit": "Photo: Ajay Suresh from New York, NY, USA / CC BY 2.0 / Wikimedia",
+      "video": "media/2026-12-09/04-reel.mp4",
+      "image": "media/2026-12-09/04-reel.jpg",
+      "fallback_image": "media/2026-12-09/04-feed.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Lululemon",
+      "headline": "How a Vancouver yoga brand went worldwide",
+      "hook": "From yoga pants to global giant",
+      "wiki": "Lululemon Athletica",
+      "facts": [
+        "Founded in 1998 as a yoga wear retailer",
+        "Headquartered in Vancouver, British Columbia",
+        "811 stores as of fiscal year 2025"
+      ],
+      "slides": [
+        {
+          "title": "Born in Vancouver",
+          "body": "Lululemon started in 1998 with one focus: yoga pants and yoga wear. Vancouver, British Columbia, is still home base for the company."
+        },
+        {
+          "title": "Beyond the yoga mat",
+          "body": "The brand grew past yoga. It now sells sportswear, lifestyle clothing, accessories and personal care products, plus online sales through its website."
+        },
+        {
+          "title": "A global footprint",
+          "body": "Lululemon reached 811 stores as of fiscal year 2025. It operates as a Canadian-American company, incorporated in Delaware as Lululemon Athletica Inc."
+        },
+        {
+          "title": "Today: a strategy shift",
+          "body": "Recent reports say Lululemon has lowered its revenue forecast again and plans to exit footwear, with job cuts. Is it a smart refocus or a setback? The next chapter is still being written."
+        }
+      ],
+      "subline": "",
+      "caption": "From one yoga niche to a worldwide brand 🧘\n\nLululemon began in Vancouver in 1998 selling yoga pants and yoga wear. It grew into sportswear, lifestyle clothing, accessories and personal care. The company counted 811 stores as of fiscal year 2025, plus online sales. Now it is reportedly exiting footwear and trimming its forecast.\n\nWhat's your go-to Lululemon piece, and do you think dropping shoes is the right call?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadianIcons #Lululemon #VancouverBusiness #CanadianBrands",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Lululemon_Athletica",
+      "story_title": "Lululemon",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "18:00",
+      "format": "carousel",
+      "number": 5,
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-09/05-1.jpg",
+      "images": [
+        "media/2026-12-09/05-1.jpg",
+        "media/2026-12-09/05-2.jpg",
+        "media/2026-12-09/05-3.jpg",
+        "media/2026-12-09/05-4.jpg",
+        "media/2026-12-09/05-5.jpg",
+        "media/2026-12-09/05-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "First Nations chiefs push back on Carney's major projects plan",
+      "subline": "Chiefs describe the government's approach as autocratic as Ottawa pushes to advance big projects",
+      "caption": "Ottawa wants major projects built. Some First Nations chiefs say they're being sidelined.\n\nFirst Nations chiefs say Prime Minister Mark Carney is taking an autocratic approach in his government's push on major projects. The government has made building large projects a priority, while the chiefs argue their voices must be part of how decisions are made. The outcome could shape how fast and how fairly big projects move forward across Canada.\n\nWhere do you think the balance should be between speed and consultation?\n\n#Canada #FirstNations #MarkCarney #CanadianPolitics #CanadaNews",
+      "photo_queries": [
+        "Mark Carney",
+        "Parliament Hill Ottawa",
+        "First Nations chiefs assembly"
+      ],
+      "hook": "Major projects push meets First Nations pushback",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Yahoo News Canada",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uV284RDdNbG1wS29RVzBGNUhsM0FLT2hlaXdycHIyTFdMZm5rUHpWMmRjbDc5NFFtQ3lVcUx5VVMzOFhxSHljUFJnQ3plM2hGQUhKQTZVREI4cHlkQld3ZVljUTRNc3RWN0ZKcWdQSHB6LUVtMGZGQjlpMA?oc=5",
+      "story_title": "First Nations chiefs say Carney is taking autocratic approach to major projects push - Yahoo News Canada",
+      "slot": "19:30",
+      "format": "reel",
+      "number": 6,
+      "photo_file": "media/2026-12-09/06-photo.jpg",
+      "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia",
+      "video": "media/2026-12-09/06-reel.mp4",
+      "image": "media/2026-12-09/06-reel.jpg",
+      "fallback_image": "media/2026-12-09/06-feed.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:00",
+      "format": "story",
+      "number": 7,
+      "images": [
+        "media/2026-12-09/07-1.jpg",
+        "media/2026-12-09/07-2.jpg"
+      ],
+      "image": "media/2026-12-09/07-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
