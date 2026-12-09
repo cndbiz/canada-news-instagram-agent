@@ -247,7 +247,9 @@
         "media/2026-12-09/06-5.jpg",
         "media/2026-12-09/06-6.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/DgvvOILl1xr/",
+      "posted_at": "2026-12-09T18:16:28.649261-05:00"
     },
     {
       "category": "CANADIAN BRANDS",
@@ -383,7 +385,7 @@
       "number": 11,
       "slot": "16:30",
       "format": "carousel",
-      "status": "approved",
+      "status": "posted",
       "image": "media/2026-12-09/11-1.jpg",
       "images": [
         "media/2026-12-09/11-1.jpg",
@@ -393,7 +395,9 @@
         "media/2026-12-09/11-5.jpg",
         "media/2026-12-09/11-6.jpg",
         "media/2026-12-09/11-7.jpg"
-      ]
+      ],
+      "permalink": "https://www.instagram.com/p/DgvvV5ZFxeP/",
+      "posted_at": "2026-12-09T18:17:34.274576-05:00"
     }
   ]
 }
