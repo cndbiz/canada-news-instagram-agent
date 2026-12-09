@@ -414,6 +414,16 @@ def main(argv: list[str]) -> None:
         p.update(status="approved", old_permalink=p.pop("permalink", ""), slot="breaking")
         state.save_queue(day, q)
         print(f"[redo] #{num} rebuilt: {p.get('photo_credit')} layout={p.get('layout')}")
+    elif cmd == "reel-test":  # reel-test <day> <n>: publish that post's video as a Reel, no image fallback
+        day, num = argv[1], int(argv[2])
+        q = state.load_queue(day)
+        p = next(x for x in q["posts"] if x["number"] == num)
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        link = publish_reel(ig, env("IG_USER_ID"), ROOT / p["video"], p["caption"],
+                            cover_url=public_url(ROOT / p["image"], cfg), video_url=public_url(ROOT / p["video"], cfg))
+        p["reel_permalink"] = link
+        state.save_queue(day, q)
+        print(f"[reel-test] REEL POSTED: {link}")
     elif cmd == "reel-variants":  # reel-variants <day> <n>: try re-encodes until Instagram accepts one
         import subprocess
         from .publish import _publish_reel_once
