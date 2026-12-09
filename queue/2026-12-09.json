@@ -132,7 +132,10 @@
       "video": "media/2026-12-09/04-reel.mp4",
       "image": "media/2026-12-09/04-reel.jpg",
       "fallback_image": "media/2026-12-09/04-feed.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "image (Reel rejected)",
+      "permalink": "https://www.instagram.com/p/DgvLVr_IO2l/",
+      "posted_at": "2026-12-09T13:02:50.093267-05:00"
     },
     {
       "style": "spotlight",
