@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from .config import ROOT
-from .render import _cover, _font, _hex, _wrap, draw_leaf
+from .render import _cover, _font, _hex, _wrap, draw_leaf, label
 
 W, H, FPS = 1080, 1920, 30
 
@@ -60,7 +60,7 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
         sub_lines = []
     head_layers = [_text_layer(l, head_font, light) for l in head_lines]
     sub_layers = [_text_layer(l, sub_font, (215, 215, 215)) for l in sub_lines]
-    cat_layer = _text_layer(post["category"], _font("Inter-Bold.otf", 40), light)
+    cat_layer = _text_layer(label(post) or " ", _font("Inter-Bold.otf", 40), light)
     src_layer = _text_layer("Full story in the caption", _font("Inter-Regular.otf", 32), (200, 200, 200))
     credit_layer = _text_layer(photo[1][:70], _font("Inter-Regular.otf", 22), (190, 190, 190)) if photo else None
     handle_layer = _text_layer(f"@{cfg['handle']}", _font("Inter-Bold.otf", 44), light)
@@ -115,7 +115,7 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
         d = ImageDraw.Draw(frame)
 
         # Category band slides in from the left
-        bw = int((W * 0.62) * _ease(t / 0.5))
+        bw = int((W * (0.62 if label(post) else 0.18)) * _ease(t / 0.5))  # short brand accent when no label
         band_y = text_top - 150
         if bw > 0:
             d.rectangle([0, band_y, bw, band_y + 90], fill=red)

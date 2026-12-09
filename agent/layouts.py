@@ -10,7 +10,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from .render import H, W, _cover, _font, _hex, _wrap, draw_leaf, render_post
+from .render import H, W, _cover, _font, _hex, _wrap, draw_leaf, label, render_post
 
 PAD = 80
 
@@ -21,6 +21,8 @@ def _colors(cfg):
 
 
 def _pill(d, xy, text, bg, fg, size=30):
+    if not text:
+        return xy[1]
     f = _font("Inter-Bold.otf", size)
     w = d.textlength(text, font=f)
     x, y = xy
@@ -61,7 +63,7 @@ def photo_hero(post, cfg, out: Path, photo):
     img.alpha_composite(_gradient(W, H, 0, 245, (10, 10, 10)))
     img.alpha_composite(_gradient(W, 260, 150, 0, (10, 10, 10)), (0, 0))
     d = ImageDraw.Draw(img)
-    _pill(d, (PAD, 70), post["category"], red, light)
+    _pill(d, (PAD, 70), label(post), red, light)
     draw_leaf(d, W - PAD - 26, 100, 56, light)
 
     head_f, lines, lh = _fit(d, post["headline"], "InterDisplay-Black.otf", W - 2 * PAD, 420, 104, 56, max_lines=5)
@@ -95,7 +97,7 @@ def stat(post, cfg, out: Path, photo):
     draw_leaf(ImageDraw.Draw(wm), W * 0.78, H * 0.30, 700, red + (45,))
     img.alpha_composite(wm)
     d = ImageDraw.Draw(img)
-    _pill(d, (PAD, 70), post["category"], red, light)
+    _pill(d, (PAD, 70), label(post), red, light)
 
     if post.get("hook"):
         d.text((PAD, 230), post["hook"].upper(), font=_font("Inter-Bold.otf", 36), fill=(210, 210, 210))
@@ -135,7 +137,7 @@ def hook(post, cfg, out: Path, photo):
         ImageDraw.Draw(ring).ellipse([0, 0, size + 23, size + 23], fill=red + (255,))
         img.alpha_composite(ring, (W - PAD - size - 12, 78))
         img.paste(circle, (W - PAD - size, 90), mask)
-    _pill(d, (PAD, y), post["category"], dark, light)
+    _pill(d, (PAD, y), label(post), dark, light)
     text = post.get("hook") or post["headline"]
     top = 560 if photo else 260
     q_f, lines, lh = _fit(d, text, "InterDisplay-Black.otf", W - 2 * PAD, 420, 112, 60, lh=1.08, max_lines=5)
@@ -226,7 +228,7 @@ def spotlight_hero(post, cfg, out: Path, photo):
     img = _cover(photo[0], W, H).convert("RGBA")
     img.alpha_composite(_gradient(W, H, 0, 250, (10, 10, 10)))
     d = ImageDraw.Draw(img)
-    _pill(d, (PAD, 70), post["category"], red, light)
+    _pill(d, (PAD, 70), label(post), red, light)
     name_f, name_lines, nlh = _fit(d, post["name"].upper(), "InterDisplay-Black.otf", W - 2 * PAD, 300, 150, 70, lh=1.0, max_lines=2)
     head_f = _font("InterDisplay-Bold.otf", 48)
     head_lines = _wrap(d, post["headline"], head_f, W - 2 * PAD)[:2]

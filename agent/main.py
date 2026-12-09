@@ -111,11 +111,11 @@ def brief_story(news: list[dict], spots: list[dict], cfg, t):
     def frames(folder, n):
         date = t.strftime("%A, %B %-d")
         out = [render_story_frame("cover", "Morning Brief", [date],
-                                  cfg, folder / f"{n:02d}-1.jpg", kicker="CANADA NEWS")]
+                                  cfg, folder / f"{n:02d}-1.jpg", kicker="")]
         for i, p in enumerate(news[:3]):
             out.append(render_story_frame("item", p.get("hook") or p["headline"],
                                           [p["headline"] if p.get("hook") else p["subline"]],
-                                          cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker=p["category"],
+                                          cfg, folder / f"{n:02d}-{i + 2}.jpg", kicker="",
                                           footer="Full story on our feed today", photo=load_photo(p)))
         return out
     return {"category": "MORNING BRIEF", "headline": "Morning Brief (Story)", "subline": "", "caption": "",
@@ -130,9 +130,9 @@ def recap_story(feed: list[dict], cfg, t):
     def frames(folder, n):
         heads = [_label(p) if p.get("style") == "spotlight" else p["headline"] for p in feed]
         return [render_story_frame("cover", "Today in Canada", [t.strftime("%A, %B %-d")], cfg,
-                                   folder / f"{n:02d}-1.jpg", kicker="DAILY RECAP"),
+                                   folder / f"{n:02d}-1.jpg", kicker=""),
                 render_story_frame("list", "The day's stories", heads[:6], cfg, folder / f"{n:02d}-2.jpg",
-                                   kicker="CATCH UP", footer="Tap our profile for the full posts")]
+                                   kicker="", footer="Tap our profile for the full posts")]
     return {"category": "DAILY RECAP", "headline": "Evening recap (Story)", "subline": "", "caption": "",
             "source": "", "link": "", "story_title": "recap", "frames_fn": frames}
 

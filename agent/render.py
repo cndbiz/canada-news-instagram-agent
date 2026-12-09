@@ -115,7 +115,7 @@ def render_post(post: dict, cfg: dict, out_path: Path, photo: tuple[Image.Image,
     d.rectangle([0, 0, W, band_h], fill=red)
     draw_leaf(d, pad + 28, band_h / 2, 62, light)
     cat_font = _font("Inter-Bold.otf", 34)
-    d.text((pad + 80, band_h / 2), post["category"], font=cat_font, fill=light, anchor="lm")
+    d.text((pad + 80, band_h / 2), label(post), font=cat_font, fill=light, anchor="lm")
 
     y = band_h
     credit = ""
@@ -178,6 +178,11 @@ def render_post(post: dict, cfg: dict, out_path: Path, photo: tuple[Image.Image,
     return out_path
 
 
+def label(post: dict) -> str:
+    """On-image label. Topic categories are not shown; only breaking news is flagged."""
+    return "BREAKING" if post.get("category") == "BREAKING" or post.get("slot") == "breaking" else ""
+
+
 def render_spotlight(post: dict, cfg: dict, out_path: Path) -> Path:
     """Dark evergreen card: name, headline, three facts. No photos or logos of the subject."""
     b = cfg["brand"]
@@ -192,7 +197,7 @@ def render_spotlight(post: dict, cfg: dict, out_path: Path) -> Path:
     band_h = 120
     d.rectangle([0, 0, W, band_h], fill=red)
     draw_leaf(d, pad + 28, band_h / 2, 62, light)
-    d.text((pad + 80, band_h / 2), post["category"], font=_font("Inter-Bold.otf", 34), fill=light, anchor="lm")
+    d.text((pad + 80, band_h / 2), label(post), font=_font("Inter-Bold.otf", 34), fill=light, anchor="lm")
 
     y = band_h + 110
     # Name, as large as fits on up to 2 lines
