@@ -287,6 +287,49 @@
       ],
       "image": "media/2026-12-09/08-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Bank of Canada raises key interest rate to 2.75%",
+      "subline": "A second straight hike, up from 2.5%, as the central bank says inflation is still too high",
+      "caption": "Borrowing in Canada just got more expensive again. 📈\n\nThe Bank of Canada raised its key interest rate by 25 basis points to 2.75% today, up from 2.5%. It's the bank's second hike in a row, and markets widely expected it. The bank says the economy has held up well, but inflation remains too high and cost pressures are still elevated.\n\nFor Canadians with variable-rate mortgages, lines of credit or renewals coming up, payments could climb. Supporters of the move say it's needed to bring prices under control. Critics worry it adds strain on households already squeezed by living costs.\n\nWhere do you stand: the right call to fight inflation, or too much pressure on borrowers?\n\nSource: Bank of Canada.\n\n#Canada #BankOfCanada #InterestRates #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Tiff Macklem",
+        "Canadian house for sale sign"
+      ],
+      "hook": "Your borrowing costs just went up again",
+      "stat_value": "2.75%",
+      "stat_label": "Bank of Canada's new key interest rate",
+      "layout": "breaking",
+      "source": "The Lethbridge Herald",
+      "credit": "Bank of Canada",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmNTUE1IeXFXWFlxNUQzUm5mZzY2YWhQWTdnVlA5aG1mVGxkYVltdV9IdkJVeVc0R2VtVXpPUlVMZWc1MHhHeHlJVHQ2eURTc1k4bHhLRXhYZjVNc1EzX3Y1Yk1xdEdubF9vbnFIa013R1RRVElicTVNdkhtc1VmV2hPWDhnbjdiX0Qta3VidExSME5NT1AtYzN0azNyRGdVYUU1aTFWVUR4TkFhXy1VeU95UlYwbGNudzF4bw?oc=5",
+      "story_title": "CP NewsAlert: Bank of Canada raises key interest rate to 2.75% - The Lethbridge Herald",
+      "slot": "breaking",
+      "format": "single",
+      "number": 9,
+      "status": "approved",
+      "photo_file": "media/2026-12-09/09-photo.jpg",
+      "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia",
+      "image": "media/2026-12-09/09-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Bank of Canada raises key interest rate to 2.75%",
+      "subline": "",
+      "caption": "",
+      "source": "The Lethbridge Herald",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 10,
+      "status": "approved",
+      "images": [
+        "media/2026-12-09/10-1.jpg"
+      ],
+      "image": "media/2026-12-09/10-1.jpg"
     }
   ]
 }
