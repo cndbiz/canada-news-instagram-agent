@@ -1,0 +1,327 @@
+{
+  "day": "2026-12-10",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:55",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-10/01-1.jpg",
+        "media/2026-12-10/01-2.jpg",
+        "media/2026-12-10/01-3.jpg",
+        "media/2026-12-10/01-4.jpg"
+      ],
+      "image": "media/2026-12-10/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "kind": "history",
+      "category": "CANADIAN HISTORY",
+      "name": "The October Crisis",
+      "headline": "1970: The October Crisis and the War Measures Act",
+      "hook": "Canada once suspended civil liberties in peacetime",
+      "wiki": "October Crisis",
+      "facts": [
+        "FLQ members kidnapped James Cross and Pierre Laporte",
+        "First peacetime use of the War Measures Act in Canada",
+        "Police arrested and detained 497 people"
+      ],
+      "slides": [
+        {
+          "title": "Two kidnappings in Montreal",
+          "body": "In October 1970, FLQ members kidnapped British diplomat James Cross and Quebec Labour Minister Pierre Laporte. Negotiations later secured Cross's release. Laporte was killed by his kidnappers."
+        },
+        {
+          "title": "An unprecedented response",
+          "body": "Pierre Trudeau invoked the War Measures Act, the first time in peacetime. Police gained sweeping powers and arrested and detained 497 people. Troops were deployed across Quebec at the province's request."
+        },
+        {
+          "title": "Security or overreach?",
+          "body": "Supporters, including Premier Robert Bourassa and Mayor Jean Drapeau, backed the move as a response to violent kidnappings. Critics point to the limits it put on civil liberties. The debate continues."
+        },
+        {
+          "title": "Why it still matters",
+          "body": "The main crisis ended on December 28, 1970, but its effects reached later governments. Should a government ever suspend civil liberties to confront a threat? And who decides where the line is?"
+        }
+      ],
+      "subline": "",
+      "caption": "In 1970, soldiers were deployed across Quebec, and 497 people were arrested and detained. The FLQ had kidnapped diplomat James Cross and minister Pierre Laporte. Cross was released after negotiations, but Laporte was killed. Pierre Trudeau invoked the War Measures Act, the first time in peacetime, with support from Quebec's premier and Montreal's mayor. Some see a necessary response to violence, while others see a costly limit on civil liberties. How do you think governments should balance security and freedom in a crisis?\n\n#Canada #CanadianHistory #OctoberCrisis #WarMeasuresAct #Quebec",
+      "photo_queries": [
+        "October Crisis 1970 soldiers Montreal",
+        "War Measures Act 1970 Quebec army"
+      ],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/October_Crisis",
+      "story_title": "The October Crisis",
+      "slot": "08:06",
+      "format": "carousel",
+      "number": 2,
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-10/02-1.jpg",
+      "images": [
+        "media/2026-12-10/02-1.jpg",
+        "media/2026-12-10/02-2.jpg",
+        "media/2026-12-10/02-3.jpg",
+        "media/2026-12-10/02-4.jpg",
+        "media/2026-12-10/02-5.jpg",
+        "media/2026-12-10/02-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Bank of Canada raises rates for a second straight time",
+      "subline": "The central bank points to a hot economy, while housing markets across the country feel the squeeze",
+      "caption": "Borrowing in Canada just got more expensive, again.\n\nThe Bank of Canada has delivered its second consecutive interest rate hike this week, pointing to a hot economy. Reports note the bank conceded that housing has been left behind. Local markets from the Okanagan to Calgary and Saskatchewan are already weighing the impact on buyers and sellers.\n\nIs this the right move to cool the economy, or too much pressure on households? Tell us where you stand. 👇\n\nSource: Bank of Canada.\n\n#Canada #BankofCanada #InterestRates #CanadianHousing #CanadaEconomy",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Tiff Macklem",
+        "Canadian suburban houses"
+      ],
+      "hook": "Your mortgage math just changed again",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Telegraph-Journal",
+      "credit": "Bank of Canada",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDlzSTgwN3pFdVhzdS1DZnZGRXQwUU1PSklUOC1CVVBmbDN2N3ZWbHNNTVlhd2RHYkExYnV2YndnLTcwZ203TEwxMVdiNlZ6RmdHcHMyTWw1Q3dRWWhkcGdEN2dEbGs4QWhadlkzTXM4V0E3eS1teHRZSVZBendLOTVWRi01YVluNUpZV2xEQl80NlRCU2c?oc=5",
+      "story_title": "UPDATE: Bank of Canada delivers second consecutive rate hike - Telegraph-Journal",
+      "slot": "09:14",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-10/03-photo.jpg",
+      "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia",
+      "fallback_image": "media/2026-12-10/03-feed.jpg",
+      "video": "media/2026-12-10/03-reel.mp4",
+      "image": "media/2026-12-10/03-reel.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Lululemon",
+      "headline": "From Vancouver yoga wear to 811 stores worldwide",
+      "hook": "The yoga pants that built an empire",
+      "wiki": "Lululemon Athletica",
+      "facts": [
+        "Founded in 1998 in Vancouver, British Columbia",
+        "Started out selling yoga pants and yoga wear",
+        "811 stores as of fiscal year 2025, plus online sales"
+      ],
+      "slides": [
+        {
+          "title": "Born in Vancouver, 1998",
+          "body": "Lululemon began in 1998 as a retailer focused on one thing: yoga pants and other yoga wear. Vancouver is still home base for its headquarters."
+        },
+        {
+          "title": "Beyond the yoga mat",
+          "body": "The brand grew past yoga. Its shelves now carry sportswear, lifestyle apparel, shoes, accessories and even personal care products."
+        },
+        {
+          "title": "A global footprint",
+          "body": "By fiscal year 2025, Lululemon ran 811 stores and sold online through its website. It is a Canadian-American company, incorporated in Delaware as Lululemon Athletica Inc."
+        },
+        {
+          "title": "What comes next?",
+          "body": "A new CEO has laid out a roadmap to overhaul the business. Some investors are bracing for a long turnaround. Will the plan deliver, or will it take time to pay off?"
+        }
+      ],
+      "subline": "",
+      "caption": "From Vancouver yoga studios to a global brand. 🧘\n\n- Founded in 1998 as a yoga wear retailer\n- Now sells sportswear, shoes, accessories and personal care\n- 811 stores as of fiscal 2025, plus online sales\n- A new CEO is steering an overhaul as investors watch closely\n\nWhat's your go-to Lululemon piece, and do you think the brand's best days are ahead?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@lululemon\n\n#Canada #CanadianIcons #Lululemon #VancouverBusiness #CanadianBrands",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Lululemon_Athletica",
+      "story_title": "Lululemon",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "10:37",
+      "format": "carousel",
+      "number": 4,
+      "tags": [
+        "lululemon"
+      ],
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-10/04-1.jpg",
+      "images": [
+        "media/2026-12-10/04-1.jpg",
+        "media/2026-12-10/04-2.jpg",
+        "media/2026-12-10/04-3.jpg",
+        "media/2026-12-10/04-4.jpg",
+        "media/2026-12-10/04-5.jpg",
+        "media/2026-12-10/04-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Siemens buys Manitoba Hydro's software arm for $665M",
+      "subline": "Premier Kinew says the money will go toward grid modernization and lowering power demand",
+      "caption": "A Crown utility in Manitoba just landed a $665-million deal. ⚡\n\nGermany's Siemens is buying Manitoba Hydro's power system modelling software business. The software's value has grown sharply as countries demand more of the grid studies it can produce. Premier Wab Kinew says the proceeds will help modernize the grid and reduce power demand.\n\nShould public utilities sell assets like this, or hold on to them? What do you think?\n\n@siemens\n\nSource: Manitoba Hydro.\n\n#Canada #ManitobaHydro #Siemens #Manitoba #CanadianBusiness",
+      "photo_queries": [
+        "Manitoba Hydro Place Winnipeg",
+        "Wab Kinew",
+        "power transmission lines Manitoba"
+      ],
+      "hook": "Manitoba Hydro just sold its software for $665M",
+      "stat_value": "$665M",
+      "stat_label": "Siemens deal for Manitoba Hydro software",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Manitoba Hydro",
+      "link": "https://www.theglobeandmail.com/canada/article-manitoba-hydro-inks-665m-deal-with-siemens/",
+      "story_title": "Manitoba Hydro inks $665-million deal with Siemens to sell software operation",
+      "slot": "12:52",
+      "format": "reel",
+      "number": 5,
+      "tags": [
+        "siemens"
+      ],
+      "photo_file": "media/2026-12-10/05-photo.jpg",
+      "photo_credit": "Photo: McCIrishman / CC BY 4.0 / Wikimedia",
+      "fallback_image": "media/2026-12-10/05-feed.jpg",
+      "video": "media/2026-12-10/05-reel.mp4",
+      "image": "media/2026-12-10/05-reel.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Rubio signals no Canada-U.S. trade deal until 2027",
+      "subline": "Trade tensions have escalated since talks broke down in August, with the G20 summit set for next week",
+      "caption": "A Canada-U.S. trade deal may not arrive this year after all.\n\nU.S. Secretary of State Marco Rubio suggests an agreement is unlikely before early 2027. The trade war has escalated quickly since talks broke down in August. Some had wondered if a deal could be announced at next week's G20 summit.\n\nShould Ottawa keep pushing for a quick deal, or take more time to get better terms? Share your view.\n\n#Canada #CanadaUSTrade #Tariffs #CdnPoli #CanadaNews",
+      "photo_queries": [
+        "Marco Rubio",
+        "Mark Carney",
+        "Canada US border crossing"
+      ],
+      "hook": "The trade deal clock just moved to 2027",
+      "stat_value": "2027",
+      "stat_label": "Earliest expected Canada-U.S. trade deal",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12186237/canada-us-trade-deal-not-yet-marco-rubio/",
+      "story_title": "Canada-U.S. trade deal unlikely until early 2027, Rubio suggests",
+      "slot": "14:56",
+      "format": "reel",
+      "number": 6,
+      "photo_file": "media/2026-12-10/06-photo.jpg",
+      "photo_credit": "Photo: U.S. Department of State / Public domain / Wikimedia",
+      "fallback_image": "media/2026-12-10/06-feed.jpg",
+      "video": "media/2026-12-10/06-reel.mp4",
+      "image": "media/2026-12-10/06-reel.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Celine Dion",
+      "headline": "From Charlemagne, Quebec to the world's biggest stages",
+      "hook": "The Quebec voice that conquered the world",
+      "wiki": "Celine Dion",
+      "facts": [
+        "Over 200 million records sold worldwide",
+        "Won Eurovision 1988 representing Switzerland",
+        "Best-selling Canadian recording artist"
+      ],
+      "slides": [
+        {
+          "title": "Born in Charlemagne, Quebec",
+          "body": "Céline Dion was born in 1968 into a large family in Charlemagne, Quebec. She was discovered by René Angélil, who became her manager and later her husband."
+        },
+        {
+          "title": "Teen star to Eurovision winner",
+          "body": "She became a teen star at home with eight French-language albums in the 1980s. In 1988 she won Eurovision for Switzerland with \"Ne partez pas sans moi.\""
+        },
+        {
+          "title": "Going global in English",
+          "body": "Twelve English-language albums followed, including The Colour of My Love, Falling into You and Let's Talk About Love. She also sang film themes like Disney's \"Beauty and the Beast.\""
+        },
+        {
+          "title": "Queen of Power Ballads",
+          "body": "With over 200 million records sold, she is the best-selling Canadian recording artist and the best-selling French-language artist. A true Canadian icon."
+        }
+      ],
+      "subline": "",
+      "caption": "From a small Quebec town to one of the best-selling artists of all time 🎤\n\nCéline Dion started as a teen star singing in French in the 1980s.\nShe won Eurovision in 1988, opening the door to global fame.\nAlbums like Falling into You and Let's Talk About Love made her a worldwide name.\nToday she is the best-selling Canadian recording artist, with over 200 million records sold.\n\nWhat's your all-time favourite Céline Dion song? 🇨🇦\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@celinedion\n\n#Canada #CanadianIcons #CelineDion #Quebec #CanadianMusic",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Celine_Dion",
+      "story_title": "Celine Dion",
+      "subject_kind": "person",
+      "slot": "19:02",
+      "format": "carousel",
+      "number": 7,
+      "tags": [
+        "celinedion"
+      ],
+      "photo_file": "media/2026-12-10/07-photo.jpg",
+      "photo_credit": "Photo: Dionheart / CC0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-10/07-1.jpg",
+      "images": [
+        "media/2026-12-10/07-1.jpg",
+        "media/2026-12-10/07-2.jpg",
+        "media/2026-12-10/07-3.jpg",
+        "media/2026-12-10/07-4.jpg",
+        "media/2026-12-10/07-5.jpg",
+        "media/2026-12-10/07-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Fewer Canadians are giving to charity than in 20 years",
+      "subline": "The share of tax filers who donate has hit a new low, a Fraser Institute study finds",
+      "caption": "Canadian generosity just hit a 20-year low.\n\nA new Fraser Institute study finds the share of tax filers donating to charity has fallen again. It is now at its lowest point over a recent 20-year period. The findings land in the middle of the holiday giving season, when many charities rely on donations most.\n\nWhy do you think fewer Canadians are donating? Tell us in the comments. 💬\n\nSource: Fraser Institute.\n\n#Canada #CharityCanada #GivingSeason #FraserInstitute #CanadaNews",
+      "photo_queries": [
+        "Canadian food bank donations",
+        "charity donation box Canada"
+      ],
+      "hook": "Canadians are giving less than in 20 years",
+      "stat_value": "20-year low",
+      "stat_label": "Share of Canadians donating to charity",
+      "layout": "stat",
+      "source": "Canada Newswire",
+      "credit": "Fraser Institute",
+      "link": "https://www.newswire.ca/news-releases/canadian-generosity-continues-to-decline-hitting-lowest-point-in-20-years-881752433.html",
+      "story_title": "Canadian generosity continues to decline, hitting lowest point in 20 years",
+      "slot": "21:07",
+      "format": "reel",
+      "number": 8,
+      "photo_file": "media/2026-12-10/08-photo.jpg",
+      "photo_credit": "Photo: Mack Male from Edmonton, AB, Canada / CC BY-SA 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-10/08-feed.jpg",
+      "video": "media/2026-12-10/08-reel.mp4",
+      "image": "media/2026-12-10/08-reel.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:27",
+      "format": "story",
+      "number": 9,
+      "images": [
+        "media/2026-12-10/09-1.jpg",
+        "media/2026-12-10/09-2.jpg"
+      ],
+      "image": "media/2026-12-10/09-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
