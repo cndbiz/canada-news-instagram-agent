@@ -467,6 +467,19 @@ def main(argv: list[str]) -> None:
             post.update(format="carousel", number=2)
             build_media(post, cfg, "preview", [])
             print(json.dumps({k: post[k] for k in ("stock_mode", "headline", "stat_value", "slides", "caption", "images")}, indent=1))
+    elif cmd == "token-info":  # type, expiry and permissions of IG_ACCESS_TOKEN (never prints the token)
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        tok = env("IG_ACCESS_TOKEN")
+        try:
+            d = ig._get("debug_token", input_token=tok).get("data", {})
+            print("[token-info]", {k: d.get(k) for k in ("type", "app_id", "application", "expires_at",
+                                                           "data_access_expires_at", "is_valid", "scopes")})
+        except Exception as exc:
+            print("[token-info] debug_token failed:", str(exc)[:300])
+        try:
+            print("[token-info] me:", ig._get("me", fields="id,name"))
+        except Exception as exc:
+            print("[token-info] me failed:", str(exc)[:300])
     elif cmd == "followers":
         log_followers(cfg, today)
     elif cmd == "reel-test":  # reel-test <day> <n>: publish that post's video as a Reel, no image fallback
