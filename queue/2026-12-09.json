@@ -277,7 +277,10 @@
       "video": "media/2026-12-09/07-reel.mp4",
       "image": "media/2026-12-09/07-reel.jpg",
       "fallback_image": "media/2026-12-09/07-feed.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "image (Reel rejected)",
+      "permalink": "https://www.instagram.com/p/DgwFfuGlUPa/",
+      "posted_at": "2026-12-09T21:31:01.869857-05:00"
     },
     {
       "category": "DAILY RECAP",
@@ -295,7 +298,9 @@
         "media/2026-12-09/08-2.jpg"
       ],
       "image": "media/2026-12-09/08-1.jpg",
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4048760327646862948, https://www.instagram.com/stories/canadianbusiness/4048760444231704409",
+      "posted_at": "2026-12-09T21:31:31.303967-05:00"
     },
     {
       "category": "INTEREST RATES",
