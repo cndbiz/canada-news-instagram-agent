@@ -50,11 +50,20 @@ def create_reel(profile_id: str, video_url: str, caption: str, draft: bool = Fal
         "platform_options": {"instagram": {"is_reels": True}},
     }
     body["is_draft" if draft else "publish_now"] = True
-    return _req("POST", "/posts", json=body)["data"]
+    return _one(_req("POST", "/posts", json=body)["data"])
+
+
+def _one(data):
+    """POST /posts answers with one post per profile (a list); GET answers with one."""
+    return data[0] if isinstance(data, list) else data
 
 
 def get_post(post_id: str) -> dict:
-    return _req("GET", f"/posts/{post_id}")["data"]
+    return _one(_req("GET", f"/posts/{post_id}")["data"])
+
+
+def list_posts(**params) -> list:
+    return _req("GET", "/posts", params=params).get("data", [])
 
 
 def delete_post(post_id: str) -> None:

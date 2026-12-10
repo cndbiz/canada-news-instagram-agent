@@ -516,6 +516,11 @@ def main(argv: list[str]) -> None:
         from . import onlypult
         day, num = argv[1], int(argv[2])
         p = next(x for x in state.load_queue(day)["posts"] if x["number"] == num)
+        # Remove only the earlier test draft of this same reel (same caption), never other drafts.
+        for old in onlypult.list_posts(status="draft", profile_id=cfg["onlypult"]["profile_id"]):
+            if (old.get("content") or "").strip() == p["caption"].strip():
+                print("[onlypult] removing earlier test draft of this reel", old.get("id"))
+                onlypult.delete_post(old["id"])
         d = onlypult.create_reel(cfg["onlypult"]["profile_id"], public_url(ROOT / p["video"], cfg), p["caption"], draft=True)
         print("[onlypult] draft created:", {k: d.get(k) for k in ("id", "status", "is_reels", "media", "error", "error_code")})
         time.sleep(30)
