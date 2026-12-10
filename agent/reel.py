@@ -2,7 +2,7 @@
 import subprocess
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance
 
 from .config import ROOT
 from .render import _cover, _font, _hex, _wrap, draw_leaf, label
@@ -32,7 +32,21 @@ def _paste_fade(frame, layer, xy, alpha):
     frame.alpha_composite(layer, (int(xy[0]), int(xy[1])))
 
 
-def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
+def grid_cover(feed_path: Path) -> Image.Image:
+    """9:16 Reel cover built from the post's 4:5 feed design.
+
+    The profile grid shows the middle 3:4 of a Reel (y 240-1680), so the feed design sits there
+    whole and the grid tile matches the page's image posts. Above and below: the same design,
+    blurred and darkened, so the full-screen cover still looks finished.
+    """
+    feed = Image.open(feed_path).convert("RGB").resize((W, 1350))
+    bg = _cover(feed, W, H).filter(ImageFilter.GaussianBlur(40))
+    bg = ImageEnhance.Brightness(bg).enhance(0.45)
+    bg.paste(feed, (0, (H - 1350) // 2))
+    return bg
+
+
+def render_reel(post: dict, cfg: dict, out_path: Path, photo=None, cover: Image.Image | None = None) -> Path:
     b = cfg["brand"]
     red, dark, light = _hex(b["primary"]), _hex(b["dark"]), _hex(b["light"])
     seconds = cfg.get("reels", {}).get("seconds", 9)
@@ -83,6 +97,14 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
 
+    # Instagram takes the Reel's first frame as its cover (Onlypult has no cover upload),
+    # so open on the grid cover for a moment, then fade into the hook.
+    hold, fade = (0.7, 0.3) if cover is not None else (0.0, 0.0)
+    if cover is not None:
+        cover_rgba = cover.convert("RGBA")
+        for f in range(int(hold * FPS)):
+            proc.stdin.write(cover.convert("RGB").tobytes())
+
     frames += int(intro * FPS)
     for f in range(frames):
         t_abs = f / FPS
@@ -97,6 +119,8 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
             for i, layer in enumerate(hook_layers):
                 p = _ease((t_abs - i * 0.12) / 0.35)
                 _paste_fade(frame, layer, ((W - layer.width) / 2, (H - total) / 2 + i * 125 + 30 * (1 - p)), p)
+            if cover is not None and t_abs < fade:  # cross-fade out of the cover
+                frame = Image.blend(cover_rgba, frame.convert("RGBA"), t_abs / fade)
             proc.stdin.write(frame.convert("RGB").tobytes())
             continue
         if photo_img:
@@ -142,12 +166,13 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None) -> Path:
         _paste_fade(frame, handle_layer, (pad, H - 140), 1)
         _paste_fade(frame, src_layer, (pad, H - 300), _ease((t - start - 1.2) / 0.6))
 
+        if cover is not None and t_abs < fade:  # cross-fade out of the cover
+            frame = Image.blend(cover_rgba, frame.convert("RGBA"), t_abs / fade)
         proc.stdin.write(frame.convert("RGB").tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed to build the Reel")
 
     # Cover image for the grid
-    cover = out_path.with_suffix(".jpg")
-    frame.convert("RGB").save(cover, "JPEG", quality=90)
+    (cover if cover is not None else frame).convert("RGB").save(out_path.with_suffix(".jpg"), "JPEG", quality=90)
     return out_path

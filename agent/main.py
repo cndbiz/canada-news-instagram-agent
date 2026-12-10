@@ -79,12 +79,13 @@ def build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
     rel = lambda p: p.relative_to(ROOT).as_posix()
 
     if fmt == "reel":
-        video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo)
-        post.update(video=rel(video), image=rel(video.with_suffix(".jpg")))
-        # 4:5 feed image of the same story, posted instead if Instagram rejects the Reel
+        # 4:5 feed design of the same story: the Reel's cover (so the grid matches) and its fallback image
         layout = layouts.choose(post, photo, recent)
         feed = layouts.LAYOUTS[layout](post, cfg, folder / f"{n:02d}-feed.jpg", photo)
         post["fallback_image"] = rel(feed)
+        from .reel import grid_cover
+        video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo, cover=grid_cover(feed))
+        post.update(video=rel(video), image=rel(video.with_suffix(".jpg")))
     elif fmt == "story":
         post["images"] = [rel(p) for p in post.pop("frames_fn")(folder, n)]
         post["image"] = post["images"][0]
