@@ -40,8 +40,15 @@ class Instagram:
             return {"user_id": info["id"], "username": info.get("username"), "name": info.get("name")}
         return self._get("me", fields="user_id,username,account_type")
 
-    def publish_image(self, user_id: str, image_url: str, caption: str) -> str:
-        container = self._post(f"{user_id}/media", image_url=image_url, caption=caption)["id"]
+    def publish_image(self, user_id: str, image_url: str, caption: str, tags: list[str] | None = None) -> str:
+        extra = {"user_tags": user_tags(tags)} if tags else {}
+        try:
+            container = self._post(f"{user_id}/media", image_url=image_url, caption=caption, **extra)["id"]
+        except RuntimeError as exc:
+            if not extra:
+                raise
+            print("[publish] photo tags refused, posting without them:", str(exc)[:200])
+            container = self._post(f"{user_id}/media", image_url=image_url, caption=caption)["id"]
         for _ in range(30):
             status = self._get(container, fields="status_code").get("status_code")
             if status == "FINISHED":
@@ -81,9 +88,25 @@ def _finish(ig: "Instagram", user_id: str, container: str) -> str:
         return media_id  # stories have no permalink
 
 
-def publish_carousel(ig: "Instagram", user_id: str, image_urls: list[str], caption: str) -> str:
+def user_tags(tags: list[str]) -> str:
+    """Photo tags spread along the lower part of the image (handles were verified when drafting)."""
+    import json
+    n = len(tags)
+    return json.dumps([{"username": h, "x": round((i + 1) / (n + 1), 2), "y": 0.85} for i, h in enumerate(tags)])
+
+
+def publish_carousel(ig: "Instagram", user_id: str, image_urls: list[str], caption: str,
+                     tags: list[str] | None = None) -> str:
     children = []
-    for url in image_urls[:10]:
+    for i, url in enumerate(image_urls[:10]):
+        if i == 0 and tags:  # tag the subject on the cover slide
+            try:
+                cid = ig._post(f"{user_id}/media", image_url=url, is_carousel_item="true", user_tags=user_tags(tags))["id"]
+                _wait(ig, cid)
+                children.append(cid)
+                continue
+            except RuntimeError as exc:
+                print("[publish] photo tags refused, cover without them:", str(exc)[:200])
         cid = ig._post(f"{user_id}/media", image_url=url, is_carousel_item="true")["id"]
         _wait(ig, cid)
         children.append(cid)

@@ -194,6 +194,14 @@ def draft(cfg, day: str) -> dict:
     approved = not cfg["approval"]["required"]
     for i, post in enumerate(posts, 1):
         post["number"] = i
+    if cfg.get("tagging", {}).get("enabled", True):
+        from . import tags
+        try:
+            ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+            tags.tag_posts(posts, cfg, ig, env("IG_USER_ID", required=False) or cfg["instagram"]["user_id"])
+        except Exception as exc:
+            print("[tags] skipped:", str(exc)[:200])
+    for post in posts:
         attach_photo(post, cfg, day)
     recent: list[str] = []
     for post in posts:
@@ -360,7 +368,7 @@ def publish(cfg, post: dict) -> str:
     url = lambda rel: public_url(ROOT / rel, cfg)
     fmt = post["format"]
     if fmt == "carousel":
-        return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"])
+        return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"], tags=post.get("tags"))
     if fmt == "reel" and os.environ.get("ONLYPULT_API_KEY") and cfg.get("onlypult", {}).get("profile_id"):
         # Instagram's API rejects this page's Reels (error 2207085); Onlypult's connection accepts them.
         from . import onlypult
@@ -386,7 +394,7 @@ def publish(cfg, post: dict) -> str:
             return ig.publish_image(uid, url(post["fallback_image"]), post["caption"])
     if fmt == "story":
         return ", ".join(publish_story(ig, uid, url(i)) for i in post["images"])
-    return ig.publish_image(uid, url(post["image"]), post["caption"])
+    return ig.publish_image(uid, url(post["image"]), post["caption"], tags=post.get("tags"))
 
 
 def _latest_reel_link(ig, uid) -> str:
@@ -533,6 +541,19 @@ def main(argv: list[str]) -> None:
         if "keep" not in argv[3:]:
             onlypult.delete_post(d["id"])
             print("[onlypult] draft deleted")
+    elif cmd == "tags-test":  # tags-test <day> | tags-test @h1,@h2 : show verified tags, change nothing
+        from . import tags
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        uid = env("IG_USER_ID", required=False) or cfg["instagram"]["user_id"]
+        if argv[1].startswith("@"):
+            for h in argv[1].split(","):
+                print("[tags-test]", h, tags.lookup(ig, uid, h))
+        else:
+            posts = [dict(p) for p in state.load_queue(argv[1])["posts"]]
+            tags.tag_posts(posts, cfg, ig, uid)
+            for p in posts:
+                if p.get("tags"):
+                    print(f"[tags-test] #{p['number']} {p.get('headline')}: {p['tags']}\n{p['caption'][:600]}\n")
     elif cmd == "onlypult-probe":
         from . import onlypult
         onlypult.probe()
