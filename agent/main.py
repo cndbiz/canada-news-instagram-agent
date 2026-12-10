@@ -582,6 +582,17 @@ def main(argv: list[str]) -> None:
         attach_photo(post, cfg, "preview")
         build_media(post, cfg, "preview", [])
         print(json.dumps({k: post[k] for k in ("name", "hook", "headline", "images", "caption")}, indent=2))
+    elif cmd == "onlypult-now":  # onlypult-now <day> <n>: send that post's video live as a Reel via Onlypult (no fallback)
+        from . import onlypult
+        day, num = argv[1], int(argv[2])
+        q = state.load_queue(day)
+        p = next(x for x in q["posts"] if x["number"] == num)
+        pid = onlypult.publish_reel(cfg["onlypult"]["profile_id"], ROOT / p["video"], p["caption"])
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        link = _latest_reel_link(ig, env("IG_USER_ID")) or f"onlypult:{pid}"
+        p["reel_permalink"] = link
+        state.save_queue(day, q)
+        print(f"[onlypult-now] #{num}: {link}")
     elif cmd == "publish-now":  # publish one approved post immediately: publish-now <day> <number>
         day, num = argv[1], int(argv[2])
         q = state.load_queue(day)
