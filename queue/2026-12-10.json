@@ -331,6 +331,49 @@
       ],
       "image": "media/2026-12-10/09-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "TSX drops nearly 600 points as U.S. markets also slide",
+      "subline": "Canada's main stock index is sharply lower today, with Wall Street selling off too",
+      "caption": "Canada's main stock index just had a rough day 📉\n\nThe S&P/TSX composite index fell nearly 600 points today. U.S. stock markets also sank, so the selling reached beyond Canada. The TSX holds a large share of many Canadians' RRSPs, TFSAs and pension savings, so a drop this size shows up in a lot of portfolios.\n\nDo you watch your investments on days like this, or do you tune out the daily swings?\n\n#Canada #TSX #StockMarket #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Toronto Stock Exchange",
+        "Bay Street Toronto financial district",
+        "stock market trading screen red"
+      ],
+      "hook": "Canada's main stock index just took a hit",
+      "stat_value": "~600",
+      "stat_label": "Points lost by the S&P/TSX composite",
+      "layout": "breaking",
+      "source": "BNN Bloomberg",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbkN5cm9SM1hPUVR2Wk9oMG9FOExmcTlnVDZIOTkyU2RuWk5hNFNVUFB4ZnlMVnRJVzUtUTFkTzV4RElEWElvdFpxbzJNMGV3elBERUlOa0d6N3RQaTdyRHNnbzNteHQ0dlNIX2NGS1lEREwxdE1OZlAzSEpnbWVKSHlTZzNUQTA2N2N3N1IyYzlWUUR5ZDN0U3BpMU03b0RETnpZajloNHhNekxLRUdiYXlOQQ?oc=5",
+      "story_title": "S&P/TSX composite down nearly 600 points, U.S. stock markets also sink - BNN Bloomberg",
+      "slot": "breaking",
+      "format": "single",
+      "number": 10,
+      "status": "approved",
+      "photo_file": "media/2026-12-10/10-photo.jpg",
+      "photo_credit": "Photo: – Wladyslaw [Disk.] / CC BY-SA 3.0 / Wikimedia",
+      "image": "media/2026-12-10/10-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): TSX drops nearly 600 points as U.S. markets also slide",
+      "subline": "",
+      "caption": "",
+      "source": "BNN Bloomberg",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 11,
+      "status": "approved",
+      "images": [
+        "media/2026-12-10/11-1.jpg"
+      ],
+      "image": "media/2026-12-10/11-1.jpg"
     }
   ]
 }
