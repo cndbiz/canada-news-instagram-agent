@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -356,6 +357,19 @@ def publish(cfg, post: dict) -> str:
     fmt = post["format"]
     if fmt == "carousel":
         return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"])
+    if fmt == "reel" and os.environ.get("ONLYPULT_API_KEY") and cfg.get("onlypult", {}).get("profile_id"):
+        # Instagram's API rejects this page's Reels (error 2207085); Onlypult's connection accepts them.
+        from . import onlypult
+        try:
+            pid = onlypult.publish_reel(cfg["onlypult"]["profile_id"], url(post["video"]), post["caption"])
+            post["posted_as"] = f"Reel via Onlypult ({pid})"
+            return _latest_reel_link(ig, uid) or f"onlypult:{pid}"
+        except Exception as exc:
+            if not post.get("fallback_image"):
+                raise
+            print(f"[publish] Onlypult Reel #{post['number']} failed, posting it as an image: {str(exc)[:300]}")
+            post["posted_as"] = "image (Onlypult Reel failed)"
+            return ig.publish_image(uid, url(post["fallback_image"]), post["caption"])
     if fmt == "reel":
         try:
             return publish_reel(ig, uid, ROOT / post["video"], post["caption"], cover_url=url(post["image"]),
@@ -371,10 +385,25 @@ def publish(cfg, post: dict) -> str:
     return ig.publish_image(uid, url(post["image"]), post["caption"])
 
 
+def _latest_reel_link(ig, uid) -> str:
+    """Permalink of the newest Reel on the page, if it is from the last 15 minutes."""
+    try:
+        items = ig._get(f"{uid}/media", fields="permalink,media_product_type,timestamp", limit=5).get("data", [])
+        for m in items:
+            if m.get("media_product_type") == "REELS":
+                ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+                if (datetime.now(ts.tzinfo) - ts).total_seconds() < 900:
+                    return m.get("permalink", "")
+    except Exception as exc:
+        print("[publish] could not look up the Reel link:", str(exc)[:200])
+    return ""
+
+
 def _uploaded(post: dict, cfg) -> bool:
     """Instagram fetches media from the public repo, so files made in this run must be pushed first."""
     import requests
-    files = (post.get("images") or [post["image"]]) + ([post["fallback_image"]] if post.get("fallback_image") else [])
+    files = (post.get("images") or [post["image"]]) + ([post["fallback_image"]] if post.get("fallback_image") else []) \
+        + ([post["video"]] if post.get("video") else [])
     try:
         return all(requests.head(public_url(ROOT / f, cfg), timeout=15).status_code == 200 for f in files)
     except Exception:
@@ -483,6 +512,18 @@ def main(argv: list[str]) -> None:
     elif cmd == "onlypult-spec":  # save the public API spec into the repo for reference
         import requests
         (ROOT / "state" / "onlypult-openapi.yaml").write_text(requests.get("https://onlypult.com/dev/openapi.yaml", timeout=30).text)
+    elif cmd == "onlypult-draft-test":  # onlypult-draft-test <day> <n>: create that reel as an Onlypult DRAFT, then delete it
+        from . import onlypult
+        day, num = argv[1], int(argv[2])
+        p = next(x for x in state.load_queue(day)["posts"] if x["number"] == num)
+        d = onlypult.create_reel(cfg["onlypult"]["profile_id"], public_url(ROOT / p["video"], cfg), p["caption"], draft=True)
+        print("[onlypult] draft created:", {k: d.get(k) for k in ("id", "status", "is_reels", "media", "error", "error_code")})
+        time.sleep(30)
+        g = onlypult.get_post(d["id"])
+        print("[onlypult] draft after 30s:", {k: g.get(k) for k in ("id", "status", "is_reels", "media", "error", "error_code")})
+        if "keep" not in argv[3:]:
+            onlypult.delete_post(d["id"])
+            print("[onlypult] draft deleted")
     elif cmd == "onlypult-probe":
         from . import onlypult
         onlypult.probe()

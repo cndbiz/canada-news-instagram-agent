@@ -1,6 +1,7 @@
 """Onlypult Public API: used to publish Reels when Instagram's own API rejects them."""
 import os
 import re
+import time
 
 import requests
 
@@ -31,3 +32,53 @@ def probe() -> None:
                         break
         except Exception as exc:
             print("[onlypult] spec fetch failed", url, exc)
+
+
+def _req(method: str, path: str, **kw) -> dict:
+    r = requests.request(method, f"{BASE}{path}", headers=_h(), timeout=120, **kw)
+    if r.status_code >= 400:
+        raise RuntimeError(f"Onlypult {method} {path} {r.status_code}: {r.text[:400]}")
+    return r.json() if r.text else {}
+
+
+def create_reel(profile_id: str, video_url: str, caption: str, draft: bool = False) -> dict:
+    """Create an Instagram Reel on Onlypult from a public video URL; publishes now unless draft."""
+    body = {
+        "profile_ids": [str(profile_id)],
+        "content": caption,
+        "media_urls": [video_url],
+        "platform_options": {"instagram": {"is_reels": True}},
+    }
+    body["is_draft" if draft else "publish_now"] = True
+    return _req("POST", "/posts", json=body)["data"]
+
+
+def get_post(post_id: str) -> dict:
+    return _req("GET", f"/posts/{post_id}")["data"]
+
+
+def delete_post(post_id: str) -> None:
+    requests.delete(f"{BASE}/posts/{post_id}", headers=_h(), timeout=60)
+
+
+def publish_reel(profile_id: str, video_url: str, caption: str, wait_s: int = 600) -> str:
+    """Publish a Reel through Onlypult and wait for the outcome. Returns the Onlypult post id.
+
+    Raises RuntimeError if Onlypult reports the post failed. If it is still in progress when
+    the wait ends, it returns anyway: Onlypult keeps going, and posting a fallback would duplicate it.
+    """
+    post = create_reel(profile_id, video_url, caption)
+    pid = post["id"]
+    print(f"[onlypult] created post {pid} status={post.get('status')}")
+    deadline = time.time() + wait_s
+    while time.time() < deadline:
+        time.sleep(20)
+        post = get_post(pid)
+        status = post.get("status")
+        if status == "published":
+            print(f"[onlypult] {pid} published")
+            return pid
+        if status == "failed":
+            raise RuntimeError(f"Onlypult post {pid} failed: {post.get('error_code')} {post.get('error')}")
+    print(f"[onlypult] {pid} still {post.get('status')} after {wait_s}s; leaving it to Onlypult")
+    return pid

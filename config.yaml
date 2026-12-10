@@ -67,6 +67,10 @@ instagram:
   api_version: "v24.0"
   user_id: "17841402312734588"       # @canadianbusiness Instagram account ID (from the Meta app)
 
+onlypult:
+  # Reels go through Onlypult (Instagram's own API rejects this page's Reels). Needs the ONLYPULT_API_KEY secret.
+  profile_id: "1419832"              # Onlypult profile for @canadianbusiness (instagram_business)
+
 images:
   # Where Instagram downloads images from (it needs a public https URL).
   # github_raw: images are committed to this repo, which must be public.
