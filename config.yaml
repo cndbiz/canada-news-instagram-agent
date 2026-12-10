@@ -4,7 +4,18 @@ timezone: "America/Toronto"
 
 schedule:
   draft_hour: 5                     # local hour to collect news and make drafts
-  # Daily plan. kind: news | spotlight | history | brief | recap | weekly.  format: single | carousel | reel | story
+  # Varied plan (person, 2026-12-10): a different mix, order and timing every day so the grid
+  # never looks pre-planned, weighted to Reels for reach. Counts are drawn per day (count: weight).
+  # Remove this block to go back to the fixed slots below.
+  varied:
+    reels: {3: 0.25, 4: 0.45, 5: 0.30}        # news Reels
+    singles: {0: 0.35, 1: 0.45, 2: 0.20}      # news single images
+    spotlights: {0: 0.15, 1: 0.50, 2: 0.35}   # brand / famous Canadian carousels
+    history_chance: 0.45                       # a history carousel on about 3 days a week
+    first: "07:45"
+    last: "22:10"
+    min_gap_minutes: 75
+  # Fixed daily plan (used only without 'varied'). kind: news | spotlight | history | brief | recap | weekly.  format: single | carousel | reel | story
   # Optional days: [mon, tue, ...] limits a slot to those days.
   slots:
     - {time: "07:00", kind: brief,     format: story}      # Morning Brief Story: top 3 + what's coming

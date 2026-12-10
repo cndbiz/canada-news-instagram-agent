@@ -38,6 +38,9 @@ def slot_minutes(slot) -> int:
 
 
 def todays_slots(cfg, t):
+    if cfg["schedule"].get("varied"):
+        from .planner import plan_day
+        return plan_day(cfg, t)
     return [s for s in cfg["schedule"]["slots"] if DAYS[t.weekday()] in s.get("days", DAYS)]
 
 
