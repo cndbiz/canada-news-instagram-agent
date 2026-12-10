@@ -23,6 +23,7 @@ FAN = re.compile(r"fan|daily|updates|unofficial|archive|tribute|parody|news|love
 class Subject(BaseModel):
     post: int = Field(description="The post number")
     name: str = Field(description="Exact name of the brand, company or famous person")
+    wikipedia: str = Field(description="Exact English Wikipedia article title for this subject, or empty if none")
     handles: list[str] = Field(description="1 to 3 likely official Instagram usernames, most likely first, without @")
 
 
@@ -52,6 +53,8 @@ def lookup(ig, uid: str, handle: str) -> dict | None:
         hit = {"username": info.get("username", handle), "name": info.get("name") or "",
                "followers": info.get("followers_count") or 0}
     except RuntimeError as exc:
+        if "(#10)" in str(exc) or "permission" in str(exc).lower():
+            return {"username": handle, "unavailable": True}  # app can't use business_discovery; not cached
         print(f"[tags] @{handle}: not found or not a business/creator account ({str(exc)[:120]})")
         hit = {"username": handle, "name": "", "followers": 0, "missing": True}
     hit["checked"] = date.today().isoformat()
@@ -76,14 +79,57 @@ def matches(name: str, hit: dict) -> bool:
     return len(words) >= 2 and all(_norm(w) in ig_name + ig_user for w in words[:1] + words[-1:])
 
 
-def verify(ig, uid: str, name: str, handles: list[str]) -> str:
-    for h in handles[:3]:
-        hit = lookup(ig, uid, h)
-        if matches(name, hit):
-            return hit["username"]
-        if hit and not hit.get("missing"):
-            print(f"[tags] @{h} rejected for {name}: name {hit.get('name')!r}, {hit.get('followers')} followers")
-    return ""
+def wikidata_handles(wiki_title: str) -> tuple[str, list[str]]:
+    """(Wikidata label, official Instagram usernames) recorded for a Wikipedia article (property P2003)."""
+    import requests
+    from .visuals import UA
+    if not wiki_title:
+        return "", []
+    r = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=20, params={
+        "action": "query", "prop": "pageprops", "titles": wiki_title, "redirects": 1, "format": "json"}).json()
+    page = next(iter(r.get("query", {}).get("pages", {}).values()), {})
+    qid = page.get("pageprops", {}).get("wikibase_item")
+    if not qid or "disambiguation" in page.get("pageprops", {}):
+        return "", []
+    e = requests.get("https://www.wikidata.org/w/api.php", headers=UA, timeout=20, params={
+        "action": "wbgetentities", "ids": qid, "props": "labels|claims", "languages": "en", "format": "json"}).json()
+    ent = e.get("entities", {}).get(qid, {})
+    claims = [c for c in ent.get("claims", {}).get("P2003", []) if c.get("rank") != "deprecated"
+              and not c.get("qualifiers", {}).get("P582")]  # skip accounts with an end date
+    claims.sort(key=lambda c: c.get("rank") != "preferred")
+    handles = [c["mainsnak"]["datavalue"]["value"].lower() for c in claims if c["mainsnak"].get("datavalue")]
+    return ent.get("labels", {}).get("en", {}).get("value", page.get("title", "")), handles
+
+
+def verify(ig, uid: str, name: str, handles: list[str], wiki: str = "") -> str:
+    """A handle is used only if Wikidata records it as the subject's official Instagram account.
+
+    If Instagram's own lookup is available it must also agree; if the app lacks that permission,
+    Wikidata alone decides (it is curated and cited).
+    """
+    try:
+        label, official = wikidata_handles(wiki)
+    except Exception as exc:
+        print(f"[tags] Wikidata lookup failed for {name}: {str(exc)[:120]}")
+        return ""
+    if not official:
+        print(f"[tags] {name}: no official Instagram account on record; not tagging")
+        return ""
+    if label and not (matches_name(name, label)):
+        print(f"[tags] {name}: Wikipedia page is about {label!r}; not tagging")
+        return ""
+    ordered = [h for h in (x.lower().lstrip("@") for x in handles) if h in official] + official
+    handle = ordered[0]
+    hit = lookup(ig, uid, handle)
+    if hit and not hit.get("missing") and not hit.get("unavailable") and not matches(name, hit):
+        print(f"[tags] {name}: Instagram disagrees about @{handle}; not tagging")
+        return ""
+    return handle
+
+
+def matches_name(a: str, b: str) -> bool:
+    a, b = _norm(a.split("(")[0]), _norm(b.split("(")[0])
+    return bool(a and b) and (a in b or b in a)
 
 
 def suggest(posts: list[dict], cfg: dict) -> list[Subject]:
@@ -118,7 +164,7 @@ def tag_posts(posts: list[dict], cfg: dict, ig, uid: str) -> None:
         p = by_num.get(s.post)
         if not p:
             continue
-        handle = verify(ig, uid, s.name, s.handles)
+        handle = verify(ig, uid, s.name, s.handles, s.wikipedia)
         if handle and handle not in p.setdefault("tags", []) and handle != cfg["handle"]:
             p["tags"].append(handle)
             print(f"[tags] #{p['number']} {s.name} -> @{handle}")
