@@ -28,6 +28,7 @@ jobs:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      ONLYPULT_API_KEY: ${{ secrets.ONLYPULT_API_KEY }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

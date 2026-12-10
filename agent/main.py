@@ -480,6 +480,9 @@ def main(argv: list[str]) -> None:
             print("[token-info] me:", ig._get("me", fields="id,name"))
         except Exception as exc:
             print("[token-info] me failed:", str(exc)[:300])
+    elif cmd == "onlypult-probe":
+        from . import onlypult
+        onlypult.probe()
     elif cmd == "followers":
         log_followers(cfg, today)
     elif cmd == "reel-test":  # reel-test <day> <n>: publish that post's video as a Reel, no image fallback
