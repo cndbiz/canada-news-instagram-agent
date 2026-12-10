@@ -361,7 +361,7 @@ def publish(cfg, post: dict) -> str:
         # Instagram's API rejects this page's Reels (error 2207085); Onlypult's connection accepts them.
         from . import onlypult
         try:
-            pid = onlypult.publish_reel(cfg["onlypult"]["profile_id"], url(post["video"]), post["caption"])
+            pid = onlypult.publish_reel(cfg["onlypult"]["profile_id"], ROOT / post["video"], post["caption"])
             post["posted_as"] = f"Reel via Onlypult ({pid})"
             return _latest_reel_link(ig, uid) or f"onlypult:{pid}"
         except Exception as exc:
@@ -521,7 +521,7 @@ def main(argv: list[str]) -> None:
             if (old.get("content") or "").strip() == p["caption"].strip():
                 print("[onlypult] removing earlier test draft of this reel", old.get("id"))
                 onlypult.delete_post(old["id"])
-        d = onlypult.create_reel(cfg["onlypult"]["profile_id"], public_url(ROOT / p["video"], cfg), p["caption"], draft=True)
+        d = onlypult.create_reel(cfg["onlypult"]["profile_id"], ROOT / p["video"], p["caption"], draft=True)
         print("[onlypult] draft created:", {k: d.get(k) for k in ("id", "status", "is_reels", "media", "error", "error_code")})
         time.sleep(30)
         g = onlypult.get_post(d["id"])
