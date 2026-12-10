@@ -200,7 +200,10 @@
       "fallback_image": "media/2026-12-10/05-feed.jpg",
       "video": "media/2026-12-10/05-reel.mp4",
       "image": "media/2026-12-10/05-reel.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "Reel via Onlypult (6b1af68bde01781b18022862)",
+      "permalink": "https://www.instagram.com/reel/Dgx2txYhxVd/",
+      "posted_at": "2026-12-10T14:01:09.911669-05:00"
     },
     {
       "category": "POLITICS",
@@ -353,10 +356,12 @@
       "slot": "breaking",
       "format": "single",
       "number": 10,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-10/10-photo.jpg",
       "photo_credit": "Photo: – Wladyslaw [Disk.] / CC BY-SA 3.0 / Wikimedia",
-      "image": "media/2026-12-10/10-1.jpg"
+      "image": "media/2026-12-10/10-1.jpg",
+      "permalink": "https://www.instagram.com/p/Dgx21AFlhKq/",
+      "posted_at": "2026-12-10T14:01:25.640876-05:00"
     },
     {
       "category": "BREAKING",
@@ -369,11 +374,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 11,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-10/11-1.jpg"
       ],
-      "image": "media/2026-12-10/11-1.jpg"
+      "image": "media/2026-12-10/11-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4049258807062615127",
+      "posted_at": "2026-12-10T14:01:34.775532-05:00"
     }
   ]
 }
