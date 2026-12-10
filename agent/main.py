@@ -480,6 +480,9 @@ def main(argv: list[str]) -> None:
             print("[token-info] me:", ig._get("me", fields="id,name"))
         except Exception as exc:
             print("[token-info] me failed:", str(exc)[:300])
+    elif cmd == "onlypult-spec":  # save the public API spec into the repo for reference
+        import requests
+        (ROOT / "state" / "onlypult-openapi.yaml").write_text(requests.get("https://onlypult.com/dev/openapi.yaml", timeout=30).text)
     elif cmd == "onlypult-probe":
         from . import onlypult
         onlypult.probe()
