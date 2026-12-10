@@ -77,7 +77,9 @@
         "media/2026-12-10/02-5.jpg",
         "media/2026-12-10/02-6.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/DgxWqShmo-B/",
+      "posted_at": "2026-12-10T09:20:21.022349-05:00"
     },
     {
       "category": "INTEREST RATES",
@@ -105,7 +107,10 @@
       "fallback_image": "media/2026-12-10/03-feed.jpg",
       "video": "media/2026-12-10/03-reel.mp4",
       "image": "media/2026-12-10/03-reel.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "Reel via Onlypult (6b1ab52ec898fa9b45001b43)",
+      "permalink": "https://www.instagram.com/reel/DgxW20sBN_q/",
+      "posted_at": "2026-12-10T09:22:34.902833-05:00"
     },
     {
       "style": "spotlight",
