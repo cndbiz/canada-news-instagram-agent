@@ -384,6 +384,59 @@
       "image": "media/2026-12-10/11-1.jpg",
       "permalink": "https://www.instagram.com/stories/canadianbusiness/4049258807062615127",
       "posted_at": "2026-12-10T14:01:34.775532-05:00"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "focus",
+      "headline": "Canopy Growth has lost half its value in three months",
+      "hook": "Canada's best-known cannabis stock keeps sliding",
+      "subline": "",
+      "stat_value": "-51.2%",
+      "stat_label": "Canopy Growth, past three months",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "Down -51.2% in three months",
+          "body": "Canopy Growth closed at $0.63 on Dec. 10. Its three-month high was $1.38. Today's close matches its three-month low."
+        },
+        {
+          "title": "The slide is speeding up",
+          "body": "The stock fell -28.4% over the past month and -8.7% over the past week. It dropped another -3.1% today."
+        },
+        {
+          "title": "A rough day for the whole TSX",
+          "body": "The S&P/TSX Composite fell -2.3% today and -4.3% over the month. Canopy fell harder than the index over every period."
+        },
+        {
+          "title": "What explained it?",
+          "body": "No company news in today's headlines explained the move. The numbers show the drop. They don't show the cause."
+        },
+        {
+          "title": "Market or company?",
+          "body": "The TSX is down -4.3% this month. Canopy is down -28.4%. Is this a broad sell-off, a company story, or both? The data alone doesn't settle it."
+        }
+      ],
+      "caption": "Canopy Growth has fallen -51.2% in three months. 📉 The stock closed at $0.63, its lowest level in that span, down from a high of $1.38. No company headline explained the move, even as the TSX dropped -2.3% today. Is this a sign of the broader market mood, or something specific to Canopy? Market data, not financial advice.\n\n#TSX #CanopyGrowth #CanadianBusiness #StockMarket",
+      "photo_queries": [],
+      "photo_file": "",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-10",
+      "name": "Canopy Growth",
+      "number": 12,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "image": "media/2026-12-10/12-1.jpg",
+      "images": [
+        "media/2026-12-10/12-1.jpg",
+        "media/2026-12-10/12-2.jpg",
+        "media/2026-12-10/12-3.jpg",
+        "media/2026-12-10/12-4.jpg",
+        "media/2026-12-10/12-5.jpg",
+        "media/2026-12-10/12-6.jpg",
+        "media/2026-12-10/12-7.jpg"
+      ]
     }
   ]
 }
