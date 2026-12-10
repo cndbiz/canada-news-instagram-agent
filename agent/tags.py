@@ -128,8 +128,9 @@ def verify(ig, uid: str, name: str, handles: list[str], wiki: str = "") -> str:
 
 
 def matches_name(a: str, b: str) -> bool:
+    initials = "".join(w[0] for w in re.split(r"\W+", b.split("(")[0].lower()) if w and w not in ("of", "the", "and", "de", "du"))
     a, b = _norm(a.split("(")[0]), _norm(b.split("(")[0])
-    return bool(a and b) and (a in b or b in a)
+    return bool(a and b) and (a in b or b in a or a == initials)  # CIBC = Canadian Imperial Bank of Commerce
 
 
 def suggest(posts: list[dict], cfg: dict) -> list[Subject]:
