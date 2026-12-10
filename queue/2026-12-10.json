@@ -231,7 +231,10 @@
       "fallback_image": "media/2026-12-10/06-feed.jpg",
       "video": "media/2026-12-10/06-reel.mp4",
       "image": "media/2026-12-10/06-reel.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "Reel via Onlypult (6b1b0c85e7201375130b96e2)",
+      "permalink": "https://www.instagram.com/reel/DgyBdjGxDbk/",
+      "posted_at": "2026-12-10T15:34:52.619989-05:00"
     },
     {
       "style": "spotlight",
