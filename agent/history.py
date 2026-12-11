@@ -81,9 +81,18 @@ def page_text(url: str) -> str:
 
 
 def write_history(topic: dict, cfg: dict) -> dict | None:
+    text, url = "", ""
     if topic.get("url"):  # a dated special: reference page given in config
         text, url = page_text(topic["url"]), topic["url"]
-    else:
+        if len(text) < 300:
+            text = ""
+            topic = {**topic, "source": ""}  # only credit a page we actually used
+    if topic.get("wikis"):  # several Wikipedia articles combined
+        for w in topic["wikis"]:
+            t_, u_ = wiki_summary(w)
+            text += f"\n\n## {w}\n{t_[:2500]}"
+            url = url or u_
+    elif not text:
         text, url = wiki_summary(topic["wiki"])
     if len(text) < 300:
         print(f"[history] not enough reference text for {topic['name']}")

@@ -38,6 +38,7 @@ special_days:
         name: "The history of Christmas in Canada"
         url: "https://www.thecanadianencyclopedia.ca/en/article/christmas-in-canada"
         source: "The Canadian Encyclopedia"
+        wikis: ["Huron Carol", "Réveillon", "Mummering", "Friedrich Adolf Riedesel", "Santa Claus Parade (Toronto)", "Tourtière"]
         angle: "Surprising origins and traditions of Christmas in Canada over the centuries; a festive Christmas Eve post, warm, curious, not political"
   "12-25":
     - time: "08:30"

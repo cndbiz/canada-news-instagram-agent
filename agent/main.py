@@ -706,6 +706,9 @@ def main(argv: list[str]) -> None:
             for s_ in (cfg.get("special_days") or {}).get(td.strftime("%m-%d"), []):
                 n += 1
                 post = history.write_history(s_["topic"], cfg) if s_["kind"] == "history" else make_greeting(s_, cfg, td)
+                if not post:
+                    print(f"[preview-special] {d} {s_['kind']}: could not be written")
+                    continue
                 post.update(number=n, format=s_["format"], slot=s_["time"])
                 attach_photo(post, cfg, "preview/special")
                 build_media(post, cfg, "preview/special", [])
