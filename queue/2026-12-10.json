@@ -408,7 +408,7 @@
       "subline": "",
       "stat_value": "-51.2%",
       "stat_label": "Canopy Growth, past three months",
-      "layout": "breaking",
+      "layout": "stat",
       "slides": [
         {
           "title": "Down -51.2% in three months",
@@ -440,7 +440,7 @@
       "number": 12,
       "slot": "16:30",
       "format": "carousel",
-      "status": "posted",
+      "status": "approved",
       "image": "media/2026-12-10/12-1.jpg",
       "images": [
         "media/2026-12-10/12-1.jpg",
@@ -454,6 +454,14 @@
       "posted_at": "2026-12-10T18:28:08.593646-05:00",
       "photo_credit": "Photo: Bob Harvey / CC BY-SA 2.0 / Wikimedia",
       "old_permalink": "",
+      "subjects": [
+        {
+          "name": "Canopy Growth",
+          "kind": "brand",
+          "wiki": "Canopy Growth",
+          "scene": "cannabis greenhouse"
+        }
+      ],
       "photo_file": "media/2026-12-10/12-photo.jpg"
     }
   ]
