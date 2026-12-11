@@ -1,0 +1,400 @@
+{
+  "day": "2026-12-11",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:18",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-11/01-1.jpg",
+        "media/2026-12-11/01-2.jpg",
+        "media/2026-12-11/01-3.jpg",
+        "media/2026-12-11/01-4.jpg"
+      ],
+      "image": "media/2026-12-11/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Stellantis reverses sale of its Brampton Assembly Plant",
+      "subline": "Deal follows talks between the automaker, Unifor, Ontario and Ottawa",
+      "caption": "The Brampton plant is staying with Stellantis after all.\n\nThe sale of the idled Stellantis Brampton Assembly Plant has been reversed. It follows long negotiations between the automaker, Unifor, and the Ontario and federal governments. The union calls it a major step forward for its members. Supporters see a win for Ontario auto jobs. Others will want to see the terms and what taxpayers may be on the hook for.\n\nIs this the right way to protect Canada's auto sector? Tell us where you stand.\n\n@stellantis_official\n\n#Canada #Stellantis #Brampton #Unifor #CanadianAuto",
+      "photo_queries": [
+        "Stellantis Brampton Assembly Plant",
+        "Brampton Ontario",
+        "auto assembly line"
+      ],
+      "hook": "Brampton's auto plant just got pulled off the market",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Canada Newswire",
+      "credit": "",
+      "link": "https://www.newswire.ca/news-releases/brampton-assembly-plant-sale-reversal-major-step-forward-852417552.html",
+      "story_title": "Brampton Assembly Plant sale reversal major step forward",
+      "slot": "08:20",
+      "format": "reel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Stellantis",
+          "kind": "brand",
+          "wiki": "Stellantis",
+          "scene": "car assembly line"
+        }
+      ],
+      "tags": [
+        "stellantis_official"
+      ],
+      "photo_file": "media/2026-12-11/02-photo.jpg",
+      "photo_credit": "Photo: Adrian Pingstone / Public domain / Wikimedia",
+      "fallback_image": "media/2026-12-11/02-feed.jpg",
+      "video": "media/2026-12-11/02-reel.mp4",
+      "image": "media/2026-12-11/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1bde2b821ff3115c0a6482"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Modi visits Canada as Ottawa and New Delhi near a trade deal",
+      "subline": "A deal 16 years in the making, set against lingering security tensions",
+      "caption": "Trade or security: which matters more as Modi lands in Canada?\n\nIndian Prime Minister Narendra Modi is visiting, and Prime Minister Mark Carney says the goal is an enhanced trading relationship. Canadian executives are eyeing India as both sides prepare to finalize an agreement 16 years in the making. Backers point to new markets for exporters. Critics say security concerns between the two countries cannot be set aside.\n\nShould Canada prioritize trade with India, or security concerns first?\n\n#Canada #CanadaIndia #MarkCarney #Modi #CanadianPolitics",
+      "photo_queries": [
+        "Narendra Modi Mark Carney",
+        "Parliament Hill Ottawa",
+        "Canada India flags"
+      ],
+      "hook": "A 16-year trade deal meets a security test",
+      "stat_value": "16 years",
+      "stat_label": "Time Canada-India trade deal has been in the works",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12187657/modi-visit-carney-economy/",
+      "story_title": "Economy versus security: What’s at stake as Modi visits Canada",
+      "slot": "10:06",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-11/03-photo.jpg",
+      "photo_credit": "Photo: Presidencia de la República Mexicana / CC BY 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-11/03-feed.jpg",
+      "video": "media/2026-12-11/03-reel.mp4",
+      "image": "media/2026-12-11/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1bde303c8a07b3ba0c33c2"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Canada moves to create its first foreign spy service",
+      "subline": "First-ever intelligence strategy expands operations abroad, modelled on CIA and MI6",
+      "caption": "Canada is getting into the overseas spy business.\n\nThe Prime Minister says Canada has formed its first foreign intelligence service, often compared to the CIA and MI6. A first-ever national intelligence strategy also widens the mandate to operate abroad. Supporters say Canada needs its own eyes in a tougher world. Others will ask about oversight, cost and civil liberties.\n\nIs a Canadian foreign spy agency overdue, or a step too far?\n\nSource: Government of Canada.\n\n#Canada #CanadianIntelligence #NationalSecurity #Ottawa #CanadaNews",
+      "photo_queries": [
+        "Parliament Hill Ottawa",
+        "CSIS headquarters Ottawa",
+        "intelligence agency"
+      ],
+      "hook": "Canada now has its own overseas spies",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "upi",
+      "credit": "Government of Canada",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWRDNjh4aDd4RUpSbmxSd3RBVE5CNGlwUTl6U19nQmVndGFpSzhLOExzdmJTUEZMTzhwQ0hzUHpEaVhBSmkxRXpoclZXNmNzVHFEM1hvb09tWVVLUVRfbElLY1ZHcTdjVFpKOTVOTUpDNXZybmxyQ0xHVXk1b1lvcVRLcUhNRkhpOTJUcVJjNFEySHRMRU1Nc3g1a9IBoAFBVV95cUxPc3ZyRFZreW5RVzhzdlZINE1FSlBlM2l2QkxHanJEMXMxNUlnRTNrZmVOYXRPWmg5b2piRHBENmtUY0trZDQ1NDdFaXFpMkc4MmdzU2lXY3NXLTZnZ1hEcFRKUEdzNGlWaGNCTGlGZzRRWm80TjNjbFQ1RkZmRWYwVUw4OU41WS1xdjRBbzIza3hVaWZoQnNuMkpWcm1ZNG5k?oc=5",
+      "story_title": "Canada has quietly formed first secret overseas spy service, PM Says - upi",
+      "slot": "11:49",
+      "format": "single",
+      "number": 4,
+      "photo_file": "media/2026-12-11/04-photo.jpg",
+      "photo_credit": "Photo: Saffron Blaze / CC BY-SA 3.0 / Wikimedia",
+      "image": "media/2026-12-11/04-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "WEEK IN CANADA",
+      "name": "Week in Canada",
+      "headline": "Rates up again, trade deal on hold: Week in Canada",
+      "subline": "The stories that mattered this week. Swipe for the essentials.",
+      "slides": [
+        {
+          "title": "Bank of Canada hikes to 2.75%",
+          "body": "A second straight hike, up from 2.5%. The central bank says inflation is still too high and the economy is running hot. Borrowing costs rise for mortgage holders and anyone carrying debt."
+        },
+        {
+          "title": "No U.S. trade deal until 2027?",
+          "body": "Rubio signalled a Canada-U.S. deal may not come before 2027. Tensions have grown since talks broke down in August. Carney says Canada is open to a deal with Brazil or Mercosur."
+        },
+        {
+          "title": "TSX drops nearly 600 points",
+          "body": "Canada's main stock index fell sharply as Wall Street sold off too. Separately, Canopy Growth has lost half its value in three months."
+        },
+        {
+          "title": "Siemens buys Manitoba Hydro unit",
+          "body": "Siemens is buying the utility's software arm for $665M. Premier Kinew says the money will go toward grid modernization and lowering power demand."
+        },
+        {
+          "title": "Lululemon hits reset",
+          "body": "The Vancouver brand is exiting footwear and cutting jobs after another forecast cut. New CEO Heidi O'Neill doesn't expect growth to return until 2028."
+        },
+        {
+          "title": "Housing: two different signals",
+          "body": "CMHC says rental vacancy is at levels not seen since the 1990s, but many low-income renters still can't afford rent. Overdue private mortgages are climbing in Toronto and Hamilton."
+        },
+        {
+          "title": "Charitable giving at a new low",
+          "body": "The share of tax filers who donate has hit a new low, with fewer Canadians giving than in 20 years, a Fraser Institute study finds."
+        }
+      ],
+      "caption": "Two rate hikes in a row, and a U.S. trade deal that may not land until 2027. 📈\n\nThe Bank of Canada lifted its key rate to 2.75%, saying inflation is still too high. The TSX dropped nearly 600 points in one session, and Lululemon is cutting jobs as it resets. Meanwhile, Ottawa is looking to Brazil and Mercosur to lean less on the U.S.\n\nWhich of these stories will have the biggest impact on your business this year?\n\n@lululemon\n\n#Canada #WeekInReview #CanadianBusiness #WeekInCanada #BankOfCanada",
+      "photo_query": "",
+      "source": "This week's coverage",
+      "link": "",
+      "story_title": "week",
+      "slot": "13:18",
+      "format": "carousel",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Lululemon",
+          "kind": "brand",
+          "wiki": "Lululemon",
+          "scene": "yoga apparel store"
+        }
+      ],
+      "tags": [
+        "lululemon"
+      ],
+      "photo_file": "",
+      "layout": "hook",
+      "image": "media/2026-12-11/05-1.jpg",
+      "images": [
+        "media/2026-12-11/05-1.jpg",
+        "media/2026-12-11/05-2.jpg",
+        "media/2026-12-11/05-3.jpg",
+        "media/2026-12-11/05-4.jpg",
+        "media/2026-12-11/05-5.jpg",
+        "media/2026-12-11/05-6.jpg",
+        "media/2026-12-11/05-7.jpg",
+        "media/2026-12-11/05-8.jpg",
+        "media/2026-12-11/05-9.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Quebec's energy drink ban for kids under 16 is now in effect",
+      "subline": "The law honours Zachary Miron, 15, whose death prompted a coroner's warning",
+      "caption": "Quebec just made energy drinks off-limits for anyone under 16.\n\nThe new law honours 15-year-old Zachary Miron, who died after drinking Red Bull. A coroner's report flagged the risks of mixing energy drinks with ADHD medication. Supporters call it a needed health protection. Others question whether bans work better than education and parental choice.\n\nShould the rest of Canada follow Quebec, or leave it to families?\n\n@redbull\n\n#Canada #Quebec #EnergyDrinks #PublicHealth #CanadaNews",
+      "photo_queries": [
+        "Quebec National Assembly",
+        "energy drink cans store shelf"
+      ],
+      "hook": "Quebec draws a line on energy drinks",
+      "stat_value": "16",
+      "stat_label": "Minimum age to buy energy drinks in Quebec",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12188409/energy-drink-ban-takes-effect-que-children/",
+      "story_title": "Quebec’s energy drink ban for children under 16 now in effect",
+      "slot": "15:07",
+      "format": "single",
+      "number": 6,
+      "subjects": [
+        {
+          "name": "Red Bull",
+          "kind": "brand",
+          "wiki": "Red Bull",
+          "scene": "energy drink cans"
+        }
+      ],
+      "tags": [
+        "redbull"
+      ],
+      "photo_file": "media/2026-12-11/06-photo.jpg",
+      "photo_credit": "Photo: Wilfredo Rodríguez (Wilfredor) / Public domain / Wikimedia",
+      "image": "media/2026-12-11/06-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "CANADIAN BRANDS",
+      "headline": "Tim Hortons Holiday Smile Cookie raises $11.7 million",
+      "subline": "Every dollar from Nov. 30 to Dec. 6 went to local charities and the Youth Foundation",
+      "caption": "One cookie, $11.7 million for Canadian communities 🍪\n\nFrom Nov. 30 to Dec. 6, all sales of the Tim Hortons Holiday Smile Cookie went to local charities, community groups and the Tim Hortons Youth Foundation. Guests, restaurant owners, staff and volunteers all helped hit the total. It is a holiday tradition many Canadians now plan around.\n\nDid you grab a Holiday Smile Cookie this year?\n\n@timhortonsus\n\nSource: Tim Hortons.\n\n#Canada #TimHortons #SmileCookie #CanadianBrands #GivingBack",
+      "photo_queries": [
+        "Tim Hortons Holiday Smile Cookie",
+        "Tim Hortons restaurant Canada"
+      ],
+      "hook": "A holiday cookie just raised millions",
+      "stat_value": "$11.7M",
+      "stat_label": "Raised for local charities in one week",
+      "layout": "stat",
+      "source": "Canada Newswire",
+      "credit": "Tim Hortons",
+      "link": "https://www.newswire.ca/news-releases/tim-hortons-r-holiday-smile-cookie-r-campaign-raises-11-7-million-for-local-charities-community-groups-and-tim-hortons-youth-foundation-871758379.html",
+      "story_title": "Tim Hortons® Holiday Smile Cookie® campaign raises $11.7 million for local charities, community groups and Tim Hortons Youth Foundation",
+      "slot": "18:56",
+      "format": "reel",
+      "number": 7,
+      "subjects": [
+        {
+          "name": "Tim Hortons",
+          "kind": "brand",
+          "wiki": "Tim Hortons",
+          "scene": "decorated cookies on tray"
+        }
+      ],
+      "tags": [
+        "timhortonsus"
+      ],
+      "photo_file": "media/2026-12-11/07-photo.jpg",
+      "photo_credit": "Photo: Chris Woodrich / CC BY-SA 4.0 / Wikimedia",
+      "fallback_image": "media/2026-12-11/07-feed.jpg",
+      "video": "media/2026-12-11/07-reel.mp4",
+      "image": "media/2026-12-11/07-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1bde33a6e279c2dd0c1052"
+    },
+    {
+      "style": "spotlight",
+      "kind": "history",
+      "category": "CANADIAN HISTORY",
+      "name": "The Komagata Maru",
+      "headline": "The ship Canada would not let land: Vancouver, 1914",
+      "hook": "Most of 376 British subjects were refused at Vancouver",
+      "wiki": "Komagata Maru incident",
+      "wikis": [],
+      "cta": null,
+      "facts": [
+        "23 May 1914: the Komagata Maru reaches Vancouver",
+        "376 passengers from Punjab, all British subjects",
+        "Most denied entry under the continuous journey rule"
+      ],
+      "slides": [
+        {
+          "title": "A ship arrives in Vancouver",
+          "body": "On 23 May 1914, the Japanese steamship Komagata Maru reached Vancouver carrying 376 passengers from Punjab, British India.",
+          "photo_query": "Komagata Maru Vancouver harbour 1914"
+        },
+        {
+          "title": "Who was on board",
+          "body": "The passengers were 340 Sikhs, 24 Muslims and 12 Hindus. They had their own name for the ship: Guru Nanak Jahaz.",
+          "photo_query": "Komagata Maru passengers on deck 1914"
+        },
+        {
+          "title": "Not who you might expect",
+          "body": "Nearly all came from wealthy landowning village families. Many had served in the army or police in East Asia.",
+          "photo_query": "Gurdit Singh Komagata Maru 1914"
+        },
+        {
+          "title": "British subjects, still refused",
+          "body": "Though all were British subjects, most were denied entry under Canada's continuous journey regulation.",
+          "photo_query": "Continuous journey regulation Canada 1908 document"
+        },
+        {
+          "title": "The debate",
+          "body": "Officials cited suspected links to revolutionaries in India. The passengers saw themselves as emigrants seeking a better future.",
+          "photo_query": "Komagata Maru crowd Vancouver waterfront 1914"
+        },
+        {
+          "title": "The question that remains",
+          "body": "The case still raises a question every immigration system faces: who gets in, and who decides on what grounds?",
+          "photo_query": "Komagata Maru memorial Vancouver Coal Harbour"
+        }
+      ],
+      "subline": "",
+      "caption": "376 British subjects sailed to Vancouver in 1914. Most never set foot in Canada. The Komagata Maru carried Sikh, Muslim and Hindu passengers from Punjab, many from wealthy farming families with military or police experience. Canada refused most of them under its continuous journey regulation. Officials pointed to suspected ties to revolutionaries in India, while the passengers came seeking work and a better future. How should a country weigh security concerns against the rights of people who share its citizenship or status?\n\n#Canada #CanadianHistory #KomagataMaru #VancouverHistory #Immigration",
+      "photo_queries": [
+        "Komagata Maru 1914",
+        "Komagata Maru Vancouver harbour"
+      ],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Komagata_Maru_incident",
+      "story_title": "The Komagata Maru",
+      "slot": "20:08",
+      "format": "carousel",
+      "number": 8,
+      "photo_file": "",
+      "layout": "fact_carousel",
+      "image": "media/2026-12-11/08-1.jpg",
+      "images": [
+        "media/2026-12-11/08-1.jpg",
+        "media/2026-12-11/08-2.jpg",
+        "media/2026-12-11/08-3.jpg",
+        "media/2026-12-11/08-4.jpg",
+        "media/2026-12-11/08-5.jpg",
+        "media/2026-12-11/08-6.jpg",
+        "media/2026-12-11/08-7.jpg",
+        "media/2026-12-11/08-8.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Nova Scotia data centre for Anthropic gets a $1B+ build deal",
+      "subline": "Hypertec will handle engineering, procurement and construction for EverWind's site",
+      "caption": "A billion-dollar AI build is heading to Nova Scotia.\n\nHypertec will develop EverWind's Nova Scotia data centre for AI company Anthropic. The engineering, procurement and construction work is expected to cost more than $1 billion. Supporters see jobs and a foothold in the AI economy for Atlantic Canada. Others raise questions about power demand and who benefits most.\n\nIs this the kind of investment Atlantic Canada should chase?\n\n#Canada #NovaScotia #DataCentre #Anthropic #CanadianBusiness",
+      "photo_queries": [
+        "Nova Scotia landscape",
+        "data centre servers"
+      ],
+      "hook": "Nova Scotia lands a billion-dollar AI build",
+      "stat_value": "$1B+",
+      "stat_label": "Expected cost of the data centre build",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "",
+      "link": "https://www.theglobeandmail.com/business/technology/article-hypertec-everwind-nova-scotia-data-centre-anthropic/",
+      "story_title": "Hypertec to develop EverWind’s Nova Scotia data centre for Anthropic",
+      "slot": "21:18",
+      "format": "reel",
+      "number": 9,
+      "subjects": [
+        {
+          "name": "Anthropic",
+          "kind": "brand",
+          "wiki": "Anthropic",
+          "scene": "data centre server racks"
+        },
+        {
+          "name": "Hypertec",
+          "kind": "brand",
+          "wiki": "",
+          "scene": "data centre construction"
+        }
+      ],
+      "photo_file": "media/2026-12-11/09-photo.jpg",
+      "photo_credit": "Photo: Hiart / CC0 / Wikimedia",
+      "fallback_image": "media/2026-12-11/09-feed.jpg",
+      "video": "media/2026-12-11/09-reel.mp4",
+      "image": "media/2026-12-11/09-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1bde3827f7a77103034752"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:38",
+      "format": "story",
+      "number": 10,
+      "images": [
+        "media/2026-12-11/10-1.jpg",
+        "media/2026-12-11/10-2.jpg"
+      ],
+      "image": "media/2026-12-11/10-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
