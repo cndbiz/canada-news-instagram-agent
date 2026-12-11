@@ -601,9 +601,11 @@ def main(argv: list[str]) -> None:
         p.pop("subjects", None)
         if p.get("style") == "spotlight" and p.get("category") == "CANADIAN ICON":
             p["subject_kind"] = "person"
-        attach_photo(p, cfg, day)
+        if not p.get("stat_value"):  # stat posts find their brand photo in build_media
+            attach_photo(p, cfg, day)
         build_media(p, cfg, day, [])
-        p.update(status="approved", old_permalink=p.pop("permalink", ""), slot="breaking")
+        # its slot time has passed, so the next publish step posts it (keeping the slot avoids the BREAKING look)
+        p.update(status="approved", old_permalink=p.pop("permalink", ""))
         state.save_queue(day, q)
         print(f"[redo] #{num} rebuilt: {p.get('photo_credit')} layout={p.get('layout')}")
     elif cmd == "preview-stocks":  # write + render today's stocks post to media/preview (not queued)

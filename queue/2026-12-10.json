@@ -432,17 +432,15 @@
         }
       ],
       "caption": "Canopy Growth has fallen -51.2% in three months. 📉 The stock closed at $0.63, its lowest level in that span, down from a high of $1.38. No company headline explained the move, even as the TSX dropped -2.3% today. Is this a sign of the broader market mood, or something specific to Canopy? Market data, not financial advice.\n\n#TSX #CanopyGrowth #CanadianBusiness #StockMarket",
-      "photo_queries": [
-        "Canopy Growth"
-      ],
+      "photo_queries": [],
       "source": "",
       "link": "",
       "story_title": "stocks-2026-12-10",
       "name": "Canopy Growth",
       "number": 12,
-      "slot": "breaking",
+      "slot": "16:30",
       "format": "carousel",
-      "status": "approved",
+      "status": "posted",
       "image": "media/2026-12-10/12-1.jpg",
       "images": [
         "media/2026-12-10/12-1.jpg",
@@ -454,18 +452,9 @@
         "media/2026-12-10/12-7.jpg"
       ],
       "posted_at": "2026-12-10T18:28:08.593646-05:00",
-      "wiki": "Canopy Growth",
       "photo_credit": "Photo: Bob Harvey / CC BY-SA 2.0 / Wikimedia",
       "old_permalink": "",
-      "photo_file": "media/2026-12-10/12-photo.jpg",
-      "subjects": [
-        {
-          "name": "Canopy Growth",
-          "kind": "brand",
-          "wiki": "Canopy Growth",
-          "scene": "cannabis greenhouse"
-        }
-      ]
+      "photo_file": "media/2026-12-10/12-photo.jpg"
     }
   ]
 }
