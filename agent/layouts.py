@@ -87,6 +87,9 @@ def photo_hero(post, cfg, out: Path, photo):
 
 
 def stat(post, cfg, out: Path, photo):
+    if photo or post.get("_logo") is not None:  # visual version: photo + brand logo + big number
+        from .covers import stat_card
+        return _save(stat_card(post, cfg, (W, H), (0, H), photo, post.get("_logo")).convert("RGBA"), out)
     red, dark, light = _colors(cfg)
     img = Image.new("RGBA", (W, H), dark + (255,))
     if photo:

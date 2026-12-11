@@ -75,10 +75,20 @@ def load_photo(post: dict):
 
 
 def build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
+    try:
+        _build_media(post, cfg, day, recent)
+    finally:
+        post.pop("_logo", None)  # an image, not saved in the queue
+
+
+def _build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
     """Render images / video for a post according to its format."""
     folder = ROOT / "media" / day
     n, fmt = post["number"], post["format"]
     photo = load_photo(post)
+    if post.get("stat_value") and fmt != "story":  # stat-led posts get a photo and the brand's logo
+        from .covers import ensure_visuals
+        photo, post["_logo"] = ensure_visuals(post, cfg, day)
     rel = lambda p: p.relative_to(ROOT).as_posix()
 
     if fmt == "reel":
@@ -670,7 +680,11 @@ def main(argv: list[str]) -> None:
         if not p.get("subjects"):
             tags.tag_posts([p], cfg, ig, uid)
         photo = load_photo(p)
+        if p.get("stat_value"):
+            from .covers import ensure_visuals
+            photo, p["_logo"] = ensure_visuals(p, cfg, day)
         cover = reel_cover(p, cfg, photo) or grid_cover(ROOT / p["fallback_image"])
+        p.pop("_logo", None)
         render_reel(p, cfg, ROOT / p["video"], photo, cover=cover)
         pid = onlypult.publish_reel(cfg["onlypult"]["profile_id"], ROOT / p["video"], p["caption"])
         p["reel_permalink"] = _latest_reel_link(ig, uid) or f"onlypult:{pid}"

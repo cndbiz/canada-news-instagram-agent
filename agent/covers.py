@@ -132,6 +132,8 @@ def photo_cover(post: dict, cfg: dict, photo) -> Image.Image:
 def reel_cover(post: dict, cfg: dict, photo=None) -> Image.Image | None:
     """Logo cover when the Reel is about a brand with a logo on record, else a photo cover,
     else None (the caller falls back to the feed graphic)."""
+    if post.get("stat_value") and (photo or post.get("_logo") is not None):
+        return stat_card(post, cfg, (W, H), (TOP, BOTTOM), photo, post.get("_logo"))
     subj = (post.get("subjects") or [{}])[0]
     if subj.get("kind") == "brand":
         logo = logo_for(subj.get("wiki", ""))
@@ -140,3 +142,91 @@ def reel_cover(post: dict, cfg: dict, photo=None) -> Image.Image | None:
     if photo:
         return photo_cover(post, cfg, photo)
     return None
+
+
+def ensure_visuals(post: dict, cfg: dict, day: str):
+    """Make sure a stat-led post has its subject (for the logo) and a photo. Returns (photo, logo)."""
+    from .main import attach_photo, load_photo
+    if "subjects" not in post:
+        try:
+            from . import tags
+            post["subjects"] = [{"name": s.name, "kind": s.kind, "wiki": s.wikipedia}
+                                for s in tags.suggest([post], cfg) if s.post == post["number"]][:2]
+        except Exception as exc:
+            print("[cover] subject lookup failed:", str(exc)[:150])
+            post["subjects"] = []
+    subj = next((s for s in post["subjects"] if s.get("kind") == "brand"), None)
+    logo = logo_for(subj["wiki"]) if subj else None
+    if not post.get("photo_file"):
+        if subj and not post.get("photo_queries"):
+            post["photo_queries"] = [subj["name"]]
+            post.setdefault("wiki", subj.get("wiki", ""))
+        post.pop("photo_file", None)
+        attach_photo(post, cfg, day)
+    return load_photo(post), logo
+
+
+def _logo_card(img: Image.Image, logo: Image.Image, x: int, y: int, max_w=430, max_h=120):
+    s = min(max_w / logo.width, max_h / logo.height)
+    lg = logo.resize((max(1, int(logo.width * s)), max(1, int(logo.height * s))), Image.LANCZOS)
+    padx, pady = 34, 26
+    card_bg = (28, 28, 28, 255) if _is_light(logo) else (255, 255, 255, 255)
+    card = Image.new("RGBA", (lg.width + 2 * padx, lg.height + 2 * pady), (0, 0, 0, 0))
+    ImageDraw.Draw(card).rounded_rectangle([0, 0, card.width - 1, card.height - 1], radius=26, fill=card_bg)
+    card.alpha_composite(lg, (padx, pady))
+    img.alpha_composite(card, (x, y))
+
+
+def stat_card(post: dict, cfg: dict, size: tuple[int, int], window: tuple[int, int], photo=None, logo=None) -> Image.Image:
+    """Big statistic with a photo and the brand's logo. Everything sits inside `window` (y range)."""
+    b = cfg["brand"]
+    red, dark = _hex(b["primary"]), _hex(b["dark"])
+    w, h = size
+    y0, y1 = window
+    img = Image.new("RGBA", (w, h), dark + (255,))
+    photo_h = int((y1 - y0) * 0.50)
+    if photo:
+        ph = _cover(photo[0].convert("RGB"), w, photo_h + y0).convert("RGBA")
+        img.alpha_composite(ph, (0, 0))
+        fade = Image.linear_gradient("L").resize((w, 260))
+        shade = Image.new("RGBA", (w, 260), dark + (0,))
+        shade.putalpha(fade)
+        img.alpha_composite(shade, (0, y0 + photo_h - 260))
+    else:  # no photo: a soft leaf behind the logo
+        leaf = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        draw_leaf(ImageDraw.Draw(leaf), w * 0.78, y0 + photo_h * 0.55, 760, red + (60,))
+        img.alpha_composite(leaf)
+    if logo is not None:
+        _logo_card(img, logo, PAD, y0 + 60)
+    d = ImageDraw.Draw(img)
+    y = y0 + photo_h - 40
+    value = post.get("stat_value", "")
+    sz = 300
+    while sz > 110 and d.textlength(value, font=_font("InterDisplay-Black.otf", sz)) > w - 2 * PAD:
+        sz -= 10
+    vf = _font("InterDisplay-Black.otf", sz)
+    d.text((PAD - 6, y), value, font=vf, fill=red)
+    y += int(sz * 1.06)
+    lf = _font("Inter-Bold.otf", 42)
+    for line in _wrap(d, post.get("stat_label", ""), lf, w - 2 * PAD)[:2]:
+        d.text((PAD, y), line, font=lf, fill=(235, 235, 235))
+        y += 54
+    y += 34
+    d.rectangle([PAD, y, PAD + 140, y + 10], fill=red)
+    y += 44
+    room = y1 - 120 - y
+    size_h = 64
+    while True:
+        hf = _font("InterDisplay-Bold.otf", size_h)
+        lines = _wrap(d, post.get("headline", ""), hf, w - 2 * PAD)
+        lh = int(size_h * 1.12)
+        if len(lines) * lh <= room or size_h <= 38:
+            break
+        size_h -= 4
+    for line in lines[: max(1, room // lh)]:
+        d.text((PAD, y), line, font=hf, fill=(255, 255, 255))
+        y += lh
+    d.text((PAD, y1 - 92), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 32), fill=(255, 255, 255))
+    if photo and photo[1]:
+        d.text((PAD, y1 - 48), photo[1][:90], font=_font("Inter-Regular.otf", 19), fill=(170, 170, 170))
+    return img.convert("RGB")
