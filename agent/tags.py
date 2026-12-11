@@ -24,7 +24,7 @@ class Subject(BaseModel):
     post: int = Field(description="The post number")
     name: str = Field(description="Exact name of the brand, company or famous person")
     kind: str = Field(description="'brand' for a brand or company, 'person' for a person")
-    scene: str = Field(description="A short photo search for a real scene that fits this subject's business or field, e.g. 'cannabis greenhouse', 'electrical substation', 'yoga studio'")
+    scene: str = Field(description="A short photo search for a real scene that fits this subject's business or field, e.g. 'cannabis plant close-up', 'electrical substation', 'yoga class'. Generic: never a named place or another company's site or product")
     wikipedia: str = Field(description="Exact English Wikipedia article title for this subject, or empty if none")
     handles: list[str] = Field(description="1 to 3 likely official Instagram usernames, most likely first, without @")
 
