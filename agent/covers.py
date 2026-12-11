@@ -259,3 +259,107 @@ def stat_card(post: dict, cfg: dict, size: tuple[int, int], window: tuple[int, i
     if photo and photo[1]:
         d.text((PAD, y1 - 48), photo[1][:90], font=_font("Inter-Regular.otf", 19), fill=(170, 170, 170))
     return img.convert("RGB")
+
+
+# ---------------------------------------------------------------- history / holiday carousels
+
+FW, FH = 1080, 1350  # feed 4:5
+
+
+def _shade(img, top, height, dark, strength=1.0):
+    g = Image.linear_gradient("L").resize((img.width, height)).point(lambda v: min(255, int(v * strength)))
+    sh = Image.new("RGBA", (img.width, height), dark + (0,))
+    sh.putalpha(g)
+    img.alpha_composite(sh, (0, top))
+
+
+def hook_cover(post: dict, cfg: dict, photo, footer: str = "Swipe  >") -> Image.Image:
+    """4:5 cover: full-bleed photo, the hook in huge type, nothing else to read."""
+    b = cfg["brand"]
+    red, dark = _hex(b["primary"]), _hex(b["dark"])
+    if photo:
+        img = _cover(photo[0].convert("RGB"), FW, FH).convert("RGBA")
+        _shade(img, 380, FH - 380, dark, 1.25)
+    else:
+        img = Image.new("RGBA", (FW, FH), dark + (255,))
+        leaf = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
+        draw_leaf(ImageDraw.Draw(leaf), FW * 0.75, FH * 0.32, 800, red + (70,))
+        img.alpha_composite(leaf)
+    d = ImageDraw.Draw(img)
+    text = post.get("hook") or post.get("headline", "")
+    size = 128
+    while True:
+        f = _font("InterDisplay-Black.otf", size)
+        lines = _wrap(d, text, f, FW - 2 * PAD)
+        lh = int(size * 1.06)
+        if (len(lines) <= 5 and len(lines) * lh <= 640) or size <= 70:
+            break
+        size -= 6
+    y = FH - 190 - len(lines) * lh
+    d.rectangle([PAD, y - 46, PAD + 150, y - 32], fill=red)
+    for line in lines:
+        d.text((PAD, y), line, font=f, fill=(255, 255, 255))
+        y += lh
+    d.text((PAD, FH - 110), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 34), fill=(255, 255, 255))
+    if footer:
+        ff = _font("Inter-Bold.otf", 32)
+        tw = d.textlength(footer, font=ff)
+        d.rounded_rectangle([FW - PAD - tw - 44, FH - 128, FW - PAD, FH - 66], radius=31, fill=red)
+        d.text((FW - PAD - tw - 22, FH - 97), footer, font=ff, fill=(255, 255, 255), anchor="lm")
+    if photo and photo[1]:
+        d.text((PAD, FH - 50), photo[1][:90], font=_font("Inter-Regular.otf", 19), fill=(175, 175, 175))
+    return img.convert("RGB")
+
+
+def fact_slide(slide: dict, idx: int, total: int, cfg: dict, photo) -> Image.Image:
+    """4:5 fact slide: a photo across the top, then the fact."""
+    b = cfg["brand"]
+    red, dark = _hex(b["primary"]), _hex(b["dark"])
+    img = Image.new("RGBA", (FW, FH), dark + (255,))
+    ph_h = 720
+    img.alpha_composite(_cover(photo[0].convert("RGB"), FW, ph_h).convert("RGBA"), (0, 0))
+    _shade(img, ph_h - 220, 220, dark)
+    d = ImageDraw.Draw(img)
+    d.text((PAD, ph_h - 70), f"{idx:02d}", font=_font("InterDisplay-Black.otf", 96), fill=red)
+    y = ph_h + 60
+    tf = _font("InterDisplay-Black.otf", 64)
+    for line in _wrap(d, slide["title"], tf, FW - 2 * PAD)[:2]:
+        d.text((PAD, y), line, font=tf, fill=(255, 255, 255))
+        y += 72
+    y += 24
+    bf = _font("Inter-Regular.otf", 40)
+    for line in _wrap(d, slide["body"], bf, FW - 2 * PAD)[:5]:
+        d.text((PAD, y), line, font=bf, fill=(220, 220, 220))
+        y += 54
+    d.text((PAD, FH - 70), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 30), fill=(255, 255, 255))
+    d.text((FW - PAD, FH - 58), f"{idx}/{total}", font=_font("Inter-Bold.otf", 30), fill=red, anchor="rm")
+    if photo[1]:
+        cf = _font("Inter-Regular.otf", 18)
+        d.text((FW - PAD - d.textlength(photo[1][:80], font=cf), ph_h - 36), photo[1][:80], font=cf, fill=(190, 190, 190))
+    return img.convert("RGB")
+
+
+def build_fact_carousel(post: dict, cfg: dict, folder: Path, photo) -> list[Path]:
+    """Cover with the viral hook, then one photo per fact slide (text slide if no photo is found)."""
+    from .render import render_cta, render_slide
+    from .visuals import commons_search
+    n = post["number"]
+    out = [folder / f"{n:02d}-1.jpg"]
+    folder.mkdir(parents=True, exist_ok=True)
+    hook_cover(post, cfg, photo).save(out[0], "JPEG", quality=92)
+    used = {photo[1]} if photo else set()
+    slides = post.get("slides") or []
+    total = len(slides) + 2
+    for i, s in enumerate(slides):
+        hit = commons_search(s.get("photo_query", ""), min_width=700) if s.get("photo_query") else None
+        if hit and hit[1] in used:
+            hit = None
+        path = folder / f"{n:02d}-{i + 2}.jpg"
+        if hit:
+            used.add(hit[1])
+            fact_slide(s, i + 1, total, cfg, hit).save(path, "JPEG", quality=92)
+        else:
+            render_slide(s, i + 2, total, post, cfg, path)
+        out.append(path)
+    out.append(render_cta(post, cfg, folder / f"{n:02d}-{len(out) + 1}.jpg"))
+    return out

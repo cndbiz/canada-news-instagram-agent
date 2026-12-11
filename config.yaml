@@ -28,6 +28,33 @@ schedule:
     - {time: "11:30", kind: weekly,    format: carousel, days: [fri]}   # Week in Canada for professionals
     - {time: "14:30", kind: history,   format: carousel, days: [mon, wed, sat]}  # thought-provoking Canadian history
 
+# Dated posts that always go out on that day (MM-DD), on top of the day's plan.
+special_days:
+  "12-24":
+    - time: "14:15"
+      kind: history
+      format: carousel
+      topic:
+        name: "The history of Christmas in Canada"
+        url: "https://www.thecanadianencyclopedia.ca/en/article/christmas-in-canada"
+        source: "The Canadian Encyclopedia"
+        angle: "Surprising origins and traditions of Christmas in Canada over the centuries; a festive Christmas Eve post, warm, curious, not political"
+  "12-25":
+    - time: "08:30"
+      kind: greeting
+      format: single
+      occasion: "Christmas Day"
+      title: "Merry Christmas, Canada"
+      photo_queries: ["Christmas lights snow Canada", "Christmas tree snow Ottawa", "Christmas market Quebec City"]
+  "01-01":
+    - time: "09:00"
+      kind: greeting
+      format: single
+      occasion: "New Year's Day"
+      title: "Happy New Year, Canada"
+      note: "Look ahead to the new year with optimism for Canadian business and community."
+      photo_queries: ["New Year fireworks Toronto", "fireworks Parliament Hill Ottawa", "fireworks Vancouver"]
+
 stocks:
   enabled: true                     # weekdays after the close: top movers (Mon/Wed/Fri), stock in focus (Tue/Thu),
   time: "16:30"                     # or a big swing (any stock moving 7%+) instead. Written at ~4:20 PM with that day's closes.

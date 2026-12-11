@@ -11,12 +11,18 @@ from .spotlight import Slide, wiki_summary
 USED_FILE = ROOT / "state" / "history_used.json"
 
 
+class FactSlide(BaseModel):
+    title: str = Field(description="Slide title, max 40 characters")
+    body: str = Field(description="One striking fact, 1 to 2 sentences, max 170 characters")
+    photo_query: str = Field(description="Image search for a real historical photo or artwork that shows this fact, e.g. 'Komagata Maru Vancouver 1914', 'Christmas tree Montreal 1800s'")
+
+
 class HistoryPost(BaseModel):
     usable: bool = Field(description="False if the reference text is too thin to write accurately")
-    hook: str = Field(description="Curiosity hook, max 8 words, e.g. 'Canada once charged $500 to enter'")
+    hook: str = Field(description="Viral cover hook, max 9 words: a surprising, specific claim from the reference that makes people stop and swipe, e.g. 'Canada once charged Chinese immigrants $500 to enter'. True, never clickbait")
     overlay_headline: str = Field(description="Image headline, max 60 characters")
     facts: list[str] = Field(description="Exactly 3 short facts for the image, max 70 characters each")
-    slides: list[Slide] = Field(description="3 or 4 slides: what happened, why it mattered, the debate, what it means today")
+    slides: list[FactSlide] = Field(description="5 or 6 fact slides, each one surprising fact with its own photo, ordered as a story: what happened, the surprising details, the debate, what it means today")
     caption: str = Field(description="Caption body without hashtags or source line")
     hashtags: list[str] = Field(description="4 hashtags, each starting with #, most specific and relevant first (Instagram allows only 5 per post)")
     photo_queries: list[str] = Field(description="2 image searches for a historical photo, e.g. 'Komagata Maru 1914'")
@@ -35,7 +41,7 @@ Rules:
 - Present the competing views fairly and attribute them ("supporters argued", "critics say", \
 "historians still debate"). Never take a side, never call one side right, never use loaded words.
 - Treat tragedies and harm to people with respect: no sensational language.
-- Slide 3 sets out the debate; the last slide links it to Canada today where the reference supports it.
+- Slides are a swipeable run of facts, one per slide, each with its own photo. One slide sets out the debate; the last links it to Canada today where the reference supports it.
 - Caption: a one-line hook, 3 to 4 short sentences, then an open-ended question that invites \
 people to share their view without leading them. No hashtags or source line; they are added later.
 - Set usable=false if the reference text is missing or too thin."""
@@ -58,8 +64,27 @@ def mark_used(name: str) -> None:
     USED_FILE.write_text(json.dumps(used, indent=2, ensure_ascii=False) + "\n")
 
 
+def page_text(url: str) -> str:
+    """Main text of a reference web page (e.g. The Canadian Encyclopedia), tags stripped."""
+    import html as h
+    import re
+    import requests
+    from .visuals import UA
+    try:
+        raw = requests.get(url, headers=UA, timeout=30).text
+    except Exception as exc:
+        print(f"[history] could not fetch {url}: {exc}")
+        return ""
+    raw = re.sub(r"(?is)<(script|style|nav|header|footer|aside)[^>]*>.*?</\1>", " ", raw)
+    paras = [h.unescape(re.sub(r"<[^>]+>", "", p)).strip() for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", raw)]
+    return "\n".join(p for p in paras if len(p) > 60)[:9000]
+
+
 def write_history(topic: dict, cfg: dict) -> dict | None:
-    text, url = wiki_summary(topic["wiki"])
+    if topic.get("url"):  # a dated special: reference page given in config
+        text, url = page_text(topic["url"]), topic["url"]
+    else:
+        text, url = wiki_summary(topic["wiki"])
     if len(text) < 300:
         print(f"[history] not enough reference text for {topic['name']}")
         return None
@@ -72,7 +97,8 @@ def write_history(topic: dict, cfg: dict) -> dict | None:
         output_config={"effort": cfg["claude"].get("effort", "medium")},
         system=SYSTEM.format(handle=cfg["handle"], tone=cfg["brand"]["tone"].strip()),
         messages=[{"role": "user", "content":
-                   f"Topic: {topic['name']}.\n\nReference text (Wikipedia):\n{text}"}],
+                   f"Topic: {topic['name']}.\n" + (f"Angle: {topic['angle']}\n" if topic.get("angle") else "")
+                   + f"\nReference text ({topic.get('source', 'Wikipedia')}):\n{text}"}],
         output_format=HistoryPost,
     )
     hp = response.parsed_output
@@ -80,7 +106,8 @@ def write_history(topic: dict, cfg: dict) -> dict | None:
         return None
     tags = list(dict.fromkeys(cfg["content"]["hashtags_core"] + ["#CanadianHistory"]
                               + [t if t.startswith("#") else f"#{t}" for t in hp.hashtags]))[:cfg["content"].get("hashtags_max", 5)]
-    caption = f"{hp.caption.strip()}\n\n{' '.join(tags)}"
+    credit = f"Source: {topic['source']}.\n\n" if topic.get("source") else ""  # never credit Wikipedia
+    caption = f"{hp.caption.strip()}\n\n{credit}{' '.join(tags)}"
     return {
         "style": "spotlight",          # same carousel look as spotlights
         "kind": "history",
@@ -88,9 +115,9 @@ def write_history(topic: dict, cfg: dict) -> dict | None:
         "name": topic["name"],
         "headline": hp.overlay_headline.strip(),
         "hook": hp.hook.strip(),
-        "wiki": topic["wiki"],
+        "wiki": topic.get("wiki", ""),
         "facts": [f.strip() for f in hp.facts[:3]],
-        "slides": [s.model_dump() for s in hp.slides[:4]],
+        "slides": [s.model_dump() for s in hp.slides[:6]],
         "subline": "",
         "caption": caption[:2200],
         "photo_queries": hp.photo_queries[:3],

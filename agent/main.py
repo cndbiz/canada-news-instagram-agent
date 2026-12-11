@@ -38,10 +38,19 @@ def slot_minutes(slot) -> int:
 
 
 def todays_slots(cfg, t):
+    special = [dict(s) for s in (cfg.get("special_days") or {}).get(t.strftime("%m-%d"), [])]
     if cfg["schedule"].get("varied"):
         from .planner import plan_day
-        return plan_day(cfg, t)
-    return [s for s in cfg["schedule"]["slots"] if DAYS[t.weekday()] in s.get("days", DAYS)]
+        slots = plan_day(cfg, t)
+        if any(s["kind"] == "history" for s in special):  # the dated history post replaces a random one
+            slots = [s for s in slots if s["kind"] != "history"]
+        for g in (x for x in special if x["kind"] == "greeting"):  # the greeting is the day's first feed post
+            earlier = [x for x in slots if x["kind"] not in ("brief", "recap") and slot_minutes(x) < slot_minutes(g)]
+            if earlier:
+                first = min(earlier, key=slot_minutes)
+                first["time"], g["time"] = g["time"], first["time"]
+        return sorted(slots + special, key=slot_minutes)
+    return special + [s for s in cfg["schedule"]["slots"] if DAYS[t.weekday()] in s.get("days", DAYS)]
 
 
 # ---------------------------------------------------------------- building media
@@ -104,6 +113,15 @@ def _build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
     elif fmt == "story":
         post["images"] = [rel(p) for p in post.pop("frames_fn")(folder, n)]
         post["image"] = post["images"][0]
+    elif fmt == "carousel" and post.get("kind") in ("history", "greeting"):
+        from .covers import build_fact_carousel
+        imgs = build_fact_carousel(post, cfg, folder, photo)
+        post.update(layout="fact_carousel", image=rel(imgs[0]), images=[rel(p) for p in imgs])
+    elif fmt == "single" and post.get("kind") == "greeting":
+        from .covers import hook_cover
+        out = folder / f"{n:02d}-1.jpg"
+        hook_cover(post, cfg, photo, footer="").save(out, "JPEG", quality=92)
+        post.update(layout="greeting", image=rel(out))
     else:
         if post.get("style") == "spotlight":
             layout = "spotlight_hero" if photo else "spotlight_card"
@@ -173,7 +191,7 @@ def draft(cfg, day: str) -> dict:
     slots = sorted(todays_slots(cfg, t), key=slot_minutes)
     feed_news = [s for s in slots if s["kind"] == "news"]
     feed_spot = [s for s in slots if s["kind"] == "spotlight"]
-    feed_hist = [s for s in slots if s["kind"] == "history"]
+    feed_hist = [s for s in slots if s["kind"] == "history" and not s.get("topic")]
 
     stories = collect(cfg["sources"], cfg["content"]["max_story_age_hours"], state.seen_links())
     news = pick_and_write(stories, len(feed_news), cfg, t.strftime("%A, %B %-d, %Y"))
@@ -189,8 +207,13 @@ def draft(cfg, day: str) -> dict:
             post = next(news_iter, None)
         elif s["kind"] == "spotlight":
             post = next(spot_iter, None)
+        elif s["kind"] == "history" and s.get("topic"):
+            post = history.write_history(s["topic"], cfg)
         elif s["kind"] == "history":
             post = next(hist_iter, None)
+        elif s["kind"] == "greeting":
+            from .special import make_greeting
+            post = make_greeting(s, cfg, t)
         elif s["kind"] == "weekly":
             post = weekly
         elif s["kind"] == "brief":
@@ -201,6 +224,7 @@ def draft(cfg, day: str) -> dict:
             post = None
         if post:
             post.update(slot=s["time"], format=s["format"])
+            post.pop("topic", None)
             posts.append(post)
 
     approved = not cfg["approval"]["required"]
@@ -672,6 +696,25 @@ def main(argv: list[str]) -> None:
         print("[onlypult] account tz", tz, "scheduled test:", {k: g.get(k) for k in ("id", "status", "publish_at", "is_reels")})
         onlypult.delete_post(d["id"])
         print("[onlypult] test removed")
+    elif cmd == "preview-special":  # preview-special 2026-12-24,2026-12-25: render dated posts into media/preview/special
+        from .special import make_greeting
+        from PIL import Image
+        folder = ROOT / "media" / "preview" / "special"
+        n = 0
+        for d in argv[1].split(","):
+            td = datetime.strptime(d, "%Y-%m-%d").replace(hour=8, tzinfo=ZoneInfo(cfg["timezone"]))
+            for s_ in (cfg.get("special_days") or {}).get(td.strftime("%m-%d"), []):
+                n += 1
+                post = history.write_history(s_["topic"], cfg) if s_["kind"] == "history" else make_greeting(s_, cfg, td)
+                post.update(number=n, format=s_["format"], slot=s_["time"])
+                attach_photo(post, cfg, "preview/special")
+                build_media(post, cfg, "preview/special", [])
+                imgs = [ROOT / i for i in (post.get("images") or [post["image"]])]
+                sheet = Image.new("RGB", (min(len(imgs), 4) * 550, ((len(imgs) + 3) // 4) * 700), "white")
+                for i, f in enumerate(imgs):
+                    sheet.paste(Image.open(f).resize((540, 675)), ((i % 4) * 550, (i // 4) * 700))
+                sheet.save(folder / f"sheet-{n}.jpg", quality=85)
+                print(f"[preview-special] {d} {s_['kind']}: hook={post.get('hook')!r}\n{post['caption']}\n")
     elif cmd == "repost-reel":  # repost-reel <day> <n>: tag, re-render with the visual cover, post via Onlypult now
         from . import onlypult, tags
         from .covers import reel_cover
