@@ -283,7 +283,9 @@ def render_cta(post: dict, cfg: dict, out_path: Path) -> Path:
     draw_leaf(ImageDraw.Draw(wm), W / 2, H * 0.42, 820, light + (28,))
     img.paste(wm, (0, 0), wm)
     d = ImageDraw.Draw(img)
-    if post["category"] == "CANADIAN HISTORY":
+    if post.get("cta"):  # e.g. holiday posts: ["Which tradition", "does your family keep?"], subline
+        lines, sub = post["cta"][:2], post["cta"][2] if len(post["cta"]) > 2 else "Tell us in the comments."
+    elif post["category"] == "CANADIAN HISTORY":
         lines, sub = ["Where do", "you stand?"], "Share your view in the comments."
     elif post["category"] == "MARKETS":
         lines, sub = ["Which move", "surprised you?"], "Market data, not financial advice."

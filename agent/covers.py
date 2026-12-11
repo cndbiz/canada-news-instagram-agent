@@ -9,6 +9,7 @@ from pathlib import Path
 
 import requests
 from PIL import Image, ImageDraw, ImageStat
+from pydantic import BaseModel, Field
 
 from .config import ROOT
 from .render import _cover, _font, _hex, _wrap, draw_leaf
@@ -339,21 +340,71 @@ def fact_slide(slide: dict, idx: int, total: int, cfg: dict, photo) -> Image.Ima
     return img.convert("RGB")
 
 
-def find_slide_photo(query: str, wikis: list[str], used: set):
-    """Commons search with progressively simpler queries, then the lead images of the topic's
-    Wikipedia articles. Skips photos already used in this carousel."""
-    from .visuals import commons_search, wiki_lead_photo
+class Fit(BaseModel):
+    fits: bool = Field(description="True only if the image clearly shows what the text describes (or a fitting, "
+                                   "respectful illustration of it) and nothing misleading, offensive or unrelated")
+
+
+def photo_fits(img: Image.Image, text: str, cfg: dict) -> bool:
+    """Claude looks at a candidate photo and confirms it matches the slide (a search hit alone is not enough:
+    'mummers' once returned a forest and 'Christmas dinner' a painting of slavery in Brazil)."""
+    import base64
+    import anthropic
+    small = img.convert("RGB")
+    small.thumbnail((640, 640))
+    buf = io.BytesIO()
+    small.save(buf, "JPEG", quality=80)
+    try:
+        r = anthropic.Anthropic().beta.messages.parse(
+            model=cfg["claude"]["model"], max_tokens=300,
+            betas=["server-side-fallback-2026-07-01"], fallbacks="default",
+            output_config={"effort": "low"},
+            messages=[{"role": "user", "content": [
+                {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                             "data": base64.b64encode(buf.getvalue()).decode()}},
+                {"type": "text", "text": f"Instagram slide for a Canadian page. Slide text: {text}\n"
+                                         "Does this image fit this slide?"}]}],
+            output_format=Fit,
+        )
+        return bool(r.parsed_output and r.parsed_output.fits)
+    except Exception as exc:
+        print("[cover] photo check failed, skipping photo:", str(exc)[:150])
+        return False
+
+
+def find_slide_photo(query: str, wikis: list[str], used: set, text: str = "", cfg: dict | None = None):
+    """Candidates from Wikimedia Commons (progressively simpler queries), then the lead images of the
+    topic's Wikipedia articles. Each candidate must pass photo_fits(); at most 6 are checked."""
+    from .visuals import _commons_files, _download, wiki_lead_photo
     words = re.sub(r"\b\d{3,4}s?\b", "", query).split()
-    tries = [query, " ".join(words), " ".join(words[:3]), " ".join(words[-2:])]
-    for q in dict.fromkeys(t.strip() for t in tries if t.strip()):
-        hit = commons_search(q, min_width=600)
-        if hit and hit[1] not in used:
-            return hit
-    for w in wikis:
+    tries = [query, " ".join(words), " ".join(words[:3])]
+    checked = 0
+
+    def ok(hit):
+        nonlocal checked
+        if not hit or hit[1] in used or checked >= 6:
+            return False
+        if cfg is None or not text:
+            return True
+        checked += 1
+        return photo_fits(hit[0], text, cfg)
+
+    for w in wikis:  # the topic's own articles first: their lead images are on-topic by design
         hit = wiki_lead_photo(w, min_width=500)
-        if hit and hit[1] not in used:
+        if ok(hit):
             return hit
-    print(f"[cover] no photo for slide query {query!r}")
+    for q in dict.fromkeys(t.strip() for t in tries if t.strip()):
+        try:
+            files = _commons_files({"generator": "search", "gsrsearch": f"{q} filetype:bitmap",
+                                    "gsrnamespace": 6, "gsrlimit": 10}, 600)
+        except Exception:
+            files = []
+        for f in files[:3]:
+            img = _download(f["url"])
+            hit = (img, f["credit"]) if img else None
+            if ok(hit):
+                return hit
+    print(f"[cover] no fitting photo for {query!r}")
     return None
 
 
@@ -364,10 +415,13 @@ def build_fact_carousel(post: dict, cfg: dict, folder: Path, photo) -> list[Path
     out = [folder / f"{n:02d}-1.jpg"]
     folder.mkdir(parents=True, exist_ok=True)
     wikis = post.get("wikis") or ([post["wiki"]] if post.get("wiki") else [])
+    if photo and not photo_fits(photo[0], f"{post.get('name', '')}: {post.get('hook', '')}", cfg):
+        print("[cover] cover photo does not fit, searching again")
+        photo = None
     used = {photo[1]} if photo else set()
     if not photo:
         for q in post.get("photo_queries", []) or [post.get("name", "")]:
-            photo = find_slide_photo(q, wikis, used)
+            photo = find_slide_photo(q, wikis, used, post.get("hook", ""), cfg)
             if photo:
                 used.add(photo[1])
                 break
@@ -375,7 +429,8 @@ def build_fact_carousel(post: dict, cfg: dict, folder: Path, photo) -> list[Path
     slides = post.get("slides") or []
     total = len(slides) + 2
     for i, s in enumerate(slides):
-        hit = find_slide_photo(s.get("photo_query") or post.get("name", ""), wikis, used)
+        hit = find_slide_photo(s.get("photo_query") or post.get("name", ""), wikis, used,
+                               f"{s['title']}. {s['body']}", cfg)
         path = folder / f"{n:02d}-{i + 2}.jpg"
         if hit:
             used.add(hit[1])
