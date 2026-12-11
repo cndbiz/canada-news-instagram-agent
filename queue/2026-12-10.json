@@ -320,7 +320,10 @@
       "fallback_image": "media/2026-12-10/08-feed.jpg",
       "video": "media/2026-12-10/08-reel.mp4",
       "image": "media/2026-12-10/08-reel.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "Reel via Onlypult (6b1b6167c692aae650015ac2)",
+      "permalink": "https://www.instagram.com/reel/Dgyq5DGMaLs/",
+      "posted_at": "2026-12-10T21:37:03.582356-05:00"
     },
     {
       "category": "DAILY RECAP",
@@ -338,7 +341,9 @@
         "media/2026-12-10/09-2.jpg"
       ],
       "image": "media/2026-12-10/09-1.jpg",
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4049488134484839607, https://www.instagram.com/stories/canadianbusiness/4049488217867604102",
+      "posted_at": "2026-12-10T21:37:25.903650-05:00"
     },
     {
       "category": "BREAKING",
