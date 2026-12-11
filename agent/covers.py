@@ -179,9 +179,8 @@ def ensure_visuals(post: dict, cfg: dict, day: str):
         # a photo of the brand itself (file named after it), else a real scene from its field;
         # never a loose keyword search on the brand name (Canopy Growth once returned a forest)
         from .visuals import commons_search, wiki_lead_photo
-        word = max(re.findall(r"[A-Za-z]+", subj["name"]) or [""], key=len)
         hit = (wiki_lead_photo(subj.get("wiki", ""))
-               or commons_search(subj["name"], must_contain=word)
+               or commons_search(subj["name"], must_contain=subj["name"].split("(")[0].strip())
                or (commons_search(subj["scene"]) if subj.get("scene") else None))
         if hit:
             path = ROOT / "media" / day / f"{post['number']:02d}-photo.jpg"
