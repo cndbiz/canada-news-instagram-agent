@@ -125,6 +125,7 @@ def write_history(topic: dict, cfg: dict) -> dict | None:
         "headline": hp.overlay_headline.strip(),
         "hook": hp.hook.strip(),
         "wiki": topic.get("wiki", ""),
+        "wikis": topic.get("wikis", []),
         "facts": [f.strip() for f in hp.facts[:3]],
         "slides": [s.model_dump() for s in hp.slides[:6]],
         "subline": "",

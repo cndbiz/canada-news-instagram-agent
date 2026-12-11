@@ -18,7 +18,7 @@ def make_greeting(spec: dict, cfg: dict, t) -> dict | None:
         output_config={"effort": "low"},
         system=(f"You write holiday greetings for @{cfg['handle']}, a Canadian business and news page for "
                 "professionals and entrepreneurs. Warm, short, inclusive of everyone in Canada, no politics, "
-                "no religion-specific claims beyond the holiday's name, no sales language."),
+                "no religion-specific claims beyond the holiday's name, no sales language. Do not sign off with or name the page or any brand."),
         messages=[{"role": "user", "content": f"Occasion: {spec['occasion']}, {t.strftime('%A, %B %-d, %Y')}. "
                                               f"Greeting on the image: {spec['title']}. {spec.get('note', '')}"}],
         output_format=Greeting,

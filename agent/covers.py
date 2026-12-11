@@ -339,21 +339,43 @@ def fact_slide(slide: dict, idx: int, total: int, cfg: dict, photo) -> Image.Ima
     return img.convert("RGB")
 
 
+def find_slide_photo(query: str, wikis: list[str], used: set):
+    """Commons search with progressively simpler queries, then the lead images of the topic's
+    Wikipedia articles. Skips photos already used in this carousel."""
+    from .visuals import commons_search, wiki_lead_photo
+    words = re.sub(r"\b\d{3,4}s?\b", "", query).split()
+    tries = [query, " ".join(words), " ".join(words[:3]), " ".join(words[-2:])]
+    for q in dict.fromkeys(t.strip() for t in tries if t.strip()):
+        hit = commons_search(q, min_width=600)
+        if hit and hit[1] not in used:
+            return hit
+    for w in wikis:
+        hit = wiki_lead_photo(w, min_width=500)
+        if hit and hit[1] not in used:
+            return hit
+    print(f"[cover] no photo for slide query {query!r}")
+    return None
+
+
 def build_fact_carousel(post: dict, cfg: dict, folder: Path, photo) -> list[Path]:
     """Cover with the viral hook, then one photo per fact slide (text slide if no photo is found)."""
     from .render import render_cta, render_slide
-    from .visuals import commons_search
     n = post["number"]
     out = [folder / f"{n:02d}-1.jpg"]
     folder.mkdir(parents=True, exist_ok=True)
-    hook_cover(post, cfg, photo).save(out[0], "JPEG", quality=92)
+    wikis = post.get("wikis") or ([post["wiki"]] if post.get("wiki") else [])
     used = {photo[1]} if photo else set()
+    if not photo:
+        for q in post.get("photo_queries", []) or [post.get("name", "")]:
+            photo = find_slide_photo(q, wikis, used)
+            if photo:
+                used.add(photo[1])
+                break
+    hook_cover(post, cfg, photo).save(out[0], "JPEG", quality=92)
     slides = post.get("slides") or []
     total = len(slides) + 2
     for i, s in enumerate(slides):
-        hit = commons_search(s.get("photo_query", ""), min_width=700) if s.get("photo_query") else None
-        if hit and hit[1] in used:
-            hit = None
+        hit = find_slide_photo(s.get("photo_query") or post.get("name", ""), wikis, used)
         path = folder / f"{n:02d}-{i + 2}.jpg"
         if hit:
             used.add(hit[1])
