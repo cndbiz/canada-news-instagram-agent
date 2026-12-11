@@ -440,7 +440,7 @@
       "number": 12,
       "slot": "16:30",
       "format": "carousel",
-      "status": "approved",
+      "status": "posted",
       "image": "media/2026-12-10/12-1.jpg",
       "images": [
         "media/2026-12-10/12-1.jpg",
@@ -451,7 +451,7 @@
         "media/2026-12-10/12-6.jpg",
         "media/2026-12-10/12-7.jpg"
       ],
-      "posted_at": "2026-12-10T18:28:08.593646-05:00",
+      "posted_at": "2026-12-10T22:32:40.680903-05:00",
       "photo_credit": "Photo: Daniel Oberhaus / CC BY-SA 4.0 / Wikimedia",
       "old_permalink": "",
       "subjects": [
@@ -462,7 +462,8 @@
           "scene": "cannabis plant leaf"
         }
       ],
-      "photo_file": "media/2026-12-10/12-photo.jpg"
+      "photo_file": "media/2026-12-10/12-photo.jpg",
+      "permalink": "https://www.instagram.com/p/DgyxVUamlJK/"
     }
   ]
 }
