@@ -409,6 +409,67 @@
       ],
       "image": "media/2026-12-11/10-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "swing",
+      "headline": "Shopify jumps as energy drags the TSX lower",
+      "hook": "Shopify soared while oil stocks sank",
+      "subline": "",
+      "stat_value": "+9.7%",
+      "stat_label": "Shopify today, TSX's top gainer",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "Shopify +9.7%",
+          "body": "Shopify closed at $231.45, the TSX's biggest gainer today. No company news in today's headlines explained the move."
+        },
+        {
+          "title": "A strong run",
+          "body": "Shopify is up 14.8% this week and 29.7% over three months. It still sits below its three-month high of $252.53."
+        },
+        {
+          "title": "Energy drags",
+          "body": "Oil names led the decliners. Cenovus fell -7.0% and Imperial Oil -5.8%, both closing at three-month lows. Canadian Natural and Suncor each fell -5.3%. No headline explained it."
+        },
+        {
+          "title": "TSX -0.4%",
+          "body": "The S&P/TSX Composite closed at 34,711.97. The index is down 2.1% this week and 3.9% this month."
+        },
+        {
+          "title": "Other gainers",
+          "body": "Air Canada rose +7.8% to $26.04. BRP gained +4.5%, Gildan +4.4% and Magna +3.8%. No company news explained these moves."
+        }
+      ],
+      "caption": "Shopify soared while oil stocks sank. 📈 Shopify jumped +9.7% to $231.45 as Cenovus, Imperial Oil, Canadian Natural and Suncor all fell more than 5%. The TSX slipped -0.4% and is down 3.9% this month. Some see a market tilting toward tech, others see energy as Canada's backbone. What does today's split tell you about the Canadian market?\n\nMarket data, not financial advice.\n\n#TSX #Shopify #CanadianBusiness #StockMarket",
+      "photo_queries": [],
+      "photo_file": "",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-11",
+      "name": "Shopify",
+      "number": 11,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "Shopify",
+          "kind": "brand",
+          "wiki": "Shopify",
+          "scene": "online store checkout on laptop"
+        }
+      ],
+      "image": "media/2026-12-11/11-1.jpg",
+      "images": [
+        "media/2026-12-11/11-1.jpg",
+        "media/2026-12-11/11-2.jpg",
+        "media/2026-12-11/11-3.jpg",
+        "media/2026-12-11/11-4.jpg",
+        "media/2026-12-11/11-5.jpg",
+        "media/2026-12-11/11-6.jpg",
+        "media/2026-12-11/11-7.jpg"
+      ]
     }
   ]
 }
