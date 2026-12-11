@@ -93,8 +93,11 @@
       "fallback_image": "media/2026-12-11/03-feed.jpg",
       "video": "media/2026-12-11/03-reel.mp4",
       "image": "media/2026-12-11/03-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b1bde303c8a07b3ba0c33c2"
+      "status": "posted",
+      "onlypult_id": "6b1bde303c8a07b3ba0c33c2",
+      "permalink": "https://www.instagram.com/reel/Dg0AuIXMixN/",
+      "posted_at": "2026-12-11T11:17:55.079046-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "CANADA NEWS",
