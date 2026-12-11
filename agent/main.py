@@ -86,8 +86,10 @@ def build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
         layout = layouts.choose(post, photo, recent)
         feed = layouts.LAYOUTS[layout](post, cfg, folder / f"{n:02d}-feed.jpg", photo)
         post["fallback_image"] = rel(feed)
+        from .covers import reel_cover
         from .reel import grid_cover
-        video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo, cover=grid_cover(feed))
+        cover = reel_cover(post, cfg, photo) or grid_cover(feed)
+        video = render_reel(post, cfg, folder / f"{n:02d}-reel.mp4", photo, cover=cover)
         post.update(video=rel(video), image=rel(video.with_suffix(".jpg")))
     elif fmt == "story":
         post["images"] = [rel(p) for p in post.pop("frames_fn")(folder, n)]
@@ -554,6 +556,26 @@ def main(argv: list[str]) -> None:
             for p in posts:
                 if p.get("tags"):
                     print(f"[tags-test] #{p['number']} {p.get('headline')}: {p['tags']}\n{p['caption'][:600]}\n")
+    elif cmd == "preview-covers":  # preview-covers <day>: render new-style covers for that day's Reels into media/preview
+        from . import tags
+        from .covers import reel_cover
+        from PIL import Image
+        posts = [p for p in state.load_queue(argv[1])["posts"] if p["format"] == "reel"]
+        for s in tags.suggest(posts, cfg):
+            p = next((x for x in posts if x["number"] == s.post), None)
+            if p is not None:
+                p.setdefault("subjects", []).append({"name": s.name, "kind": s.kind, "wiki": s.wikipedia})
+        tiles = []
+        for p in posts:
+            print("[preview-covers]", p["number"], p.get("subjects"))
+            c = reel_cover(p, cfg, load_photo(p))
+            if c is not None:
+                tiles.append(c.crop((0, 240, 1080, 1680)).resize((540, 720)))
+        sheet = Image.new("RGB", (len(tiles) * 550, 720), "white")
+        for i, t_ in enumerate(tiles):
+            sheet.paste(t_, (i * 550, 0))
+        (ROOT / "media" / "preview").mkdir(parents=True, exist_ok=True)
+        sheet.save(ROOT / "media" / "preview" / f"covers-{argv[1]}.jpg", quality=88)
     elif cmd == "onlypult-probe":
         from . import onlypult
         onlypult.probe()
