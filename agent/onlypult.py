@@ -60,7 +60,11 @@ def upload_video(profile_id: str, path, wait_s: int = 300) -> str:
     return fid
 
 
-def create_reel(profile_id: str, video, caption: str, draft: bool = False) -> dict:
+def account_tz() -> str:
+    return _req("GET", "/account").get("data", {}).get("timezone") or "UTC"
+
+
+def create_reel(profile_id: str, video, caption: str, draft: bool = False, publish_at: str = "") -> dict:
     """Create an Instagram Reel on Onlypult from a local MP4 (or a public URL); publishes now unless draft."""
     body = {
         "profile_ids": [str(profile_id)],
@@ -71,7 +75,10 @@ def create_reel(profile_id: str, video, caption: str, draft: bool = False) -> di
         body["media_urls"] = [str(video)]
     else:
         body["media_ids"] = [upload_video(profile_id, video)]
-    body["is_draft" if draft else "publish_now"] = True
+    if publish_at and not draft:
+        body["publish_at"] = publish_at  # "Y-m-d H:i" in the Onlypult account's timezone
+    else:
+        body["is_draft" if draft else "publish_now"] = True
     return _one(_req("POST", "/posts", json=body)["data"])
 
 

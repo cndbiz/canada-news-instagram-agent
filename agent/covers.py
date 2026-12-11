@@ -110,10 +110,10 @@ def photo_cover(post: dict, cfg: dict, photo) -> Image.Image:
     red, dark = _hex(b["primary"]), _hex(b["dark"])
     img = _cover(photo[0].convert("RGB"), W, H).convert("RGBA")
     # dark fade behind the text, from the middle of the grid window down
-    grad = Image.linear_gradient("L").resize((W, 900)).point(lambda v: int(v * 0.93))
-    shade = Image.new("RGBA", (W, 900), dark + (0,))
+    grad = Image.linear_gradient("L").resize((W, 1060)).point(lambda v: min(255, int(v * 1.15)))
+    shade = Image.new("RGBA", (W, 1060), dark + (0,))
     shade.putalpha(grad)
-    img.alpha_composite(shade, (0, 860))
+    img.alpha_composite(shade, (0, 700))
     lower = Image.new("RGBA", (W, H - 1760), dark + (240,))
     img.alpha_composite(lower, (0, 1760))
     d = ImageDraw.Draw(img)

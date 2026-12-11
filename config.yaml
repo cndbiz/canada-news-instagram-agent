@@ -80,6 +80,7 @@ instagram:
 
 onlypult:
   # Reels go through Onlypult (Instagram's own API rejects this page's Reels). Needs the ONLYPULT_API_KEY secret.
+  schedule: true                     # schedule each Reel in Onlypult at draft time for its exact minute
   profile_id: "1419832"              # Onlypult profile for @canadianbusiness (instagram_business)
 
 images:

@@ -211,6 +211,7 @@ def draft(cfg, day: str) -> dict:
         post["status"] = "approved" if approved else "pending"
     queue = {"day": day, "posts": posts}
     state.save_queue(day, queue)
+    schedule_reels(cfg, day, queue)
     state.mark_seen([p["link"] for p in posts if p.get("link") and p.get("style") != "spotlight"])
     print(f"[draft] {len(posts)} drafts saved for {day}")
     write_review(queue, cfg, posts)
@@ -357,6 +358,10 @@ def set_status(day: str, numbers: list[str], status: str) -> None:
         raise SystemExit(f"No drafts for {day}")
     for p in queue["posts"]:
         if p["status"] != "posted" and ("all" in numbers or str(p["number"]) in numbers):
+            if status == "skipped":
+                unschedule(p)
+            elif p.get("onlypult_id") and p["status"] == "scheduled":
+                continue  # already scheduled in Onlypult
             p["status"] = status
     state.save_queue(day, queue)
     print(f"[{status}] {day}: " + ", ".join(f"{p['number']}={p['status']}" for p in queue["posts"]))
@@ -371,6 +376,9 @@ def publish(cfg, post: dict) -> str:
     fmt = post["format"]
     if fmt == "carousel":
         return publish_carousel(ig, uid, [url(i) for i in post["images"]], post["caption"], tags=post.get("tags"))
+    if fmt == "reel" and post.get("onlypult_failed") and post.get("fallback_image"):
+        post["posted_as"] = "image (Onlypult Reel failed)"
+        return ig.publish_image(uid, url(post["fallback_image"]), post["caption"], tags=post.get("tags"))
     if fmt == "reel" and os.environ.get("ONLYPULT_API_KEY") and cfg.get("onlypult", {}).get("profile_id"):
         # Instagram's API rejects this page's Reels (error 2207085); Onlypult's connection accepts them.
         from . import onlypult
@@ -424,6 +432,88 @@ def _uploaded(post: dict, cfg) -> bool:
         return False
 
 
+def schedule_reels(cfg, day: str, queue: dict) -> None:
+    """Hand each approved Reel to Onlypult with its exact time, so it goes out on the minute
+    (GitHub's scheduler can run an hour or more late)."""
+    oc = cfg.get("onlypult", {})
+    if not (oc.get("schedule") and oc.get("profile_id") and os.environ.get("ONLYPULT_API_KEY")):
+        return
+    from . import onlypult
+    try:
+        tz = ZoneInfo(onlypult.account_tz())
+    except Exception as exc:
+        print("[onlypult] could not read the account timezone, Reels will post from GitHub:", str(exc)[:200])
+        return
+    t_now = now(cfg)
+    for p in queue["posts"]:
+        if p["format"] != "reel" or p["status"] != "approved" or p.get("onlypult_id") or p["slot"] == "breaking":
+            continue
+        h, m = map(int, p["slot"].split(":"))
+        when = datetime.strptime(day, "%Y-%m-%d").replace(hour=h, minute=m, tzinfo=ZoneInfo(cfg["timezone"]))
+        if when <= t_now + timedelta(minutes=10):
+            continue  # too close: the normal publish step handles it
+        try:
+            d = onlypult.create_reel(oc["profile_id"], ROOT / p["video"], p["caption"],
+                                     publish_at=when.astimezone(tz).strftime("%Y-%m-%d %H:%M"))
+            p.update(onlypult_id=d["id"], status="scheduled")
+            print(f"[onlypult] #{p['number']} scheduled for {p['slot']} ({d['id']})")
+        except Exception as exc:
+            print(f"[onlypult] #{p['number']} not scheduled, will post from GitHub: {str(exc)[:200]}")
+        state.save_queue(day, queue)
+
+
+def unschedule(post: dict) -> None:
+    if post.get("onlypult_id") and post.get("status") == "scheduled":
+        from . import onlypult
+        onlypult.delete_post(post["onlypult_id"])
+        print(f"[onlypult] #{post['number']} removed from the Onlypult schedule")
+        post.pop("onlypult_id")
+
+
+def check_scheduled(cfg, day: str, t) -> None:
+    """Record the outcome of Reels that Onlypult was due to publish; post the image fallback on failure."""
+    queue = state.load_queue(day)
+    if not queue:
+        return
+    from . import onlypult
+    minutes = t.hour * 60 + t.minute
+    for p in queue["posts"]:
+        if p["status"] != "scheduled" or slot_minutes({"time": p["slot"]}) + 3 > minutes:
+            continue
+        try:
+            op = onlypult.get_post(p["onlypult_id"])
+        except Exception as exc:
+            print(f"[onlypult] #{p['number']} status check failed: {str(exc)[:200]}")
+            continue
+        if op.get("status") == "published":
+            ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+            link = _reel_link_near(ig, env("IG_USER_ID"), day, p["slot"], cfg) or f"onlypult:{p['onlypult_id']}"
+            p.update(status="posted", permalink=link, posted_at=t.isoformat(), posted_as="Reel via Onlypult (scheduled)")
+            print(f"[publish] #{p['number']} reel (Onlypult, on schedule): {link}")
+        elif op.get("status") == "failed":
+            print(f"[onlypult] #{p['number']} failed in Onlypult: {op.get('error_code')} {op.get('error')}")
+            p["error"] = f"Onlypult: {op.get('error_code')} {op.get('error')}"[:500]
+            p.update(status="approved", onlypult_failed=True)  # publish_due posts the image fallback
+        elif slot_minutes({"time": p["slot"]}) + 120 < minutes:
+            print(f"[onlypult] #{p['number']} still {op.get('status')} two hours after its time")
+        state.save_queue(day, queue)
+
+
+def _reel_link_near(ig, uid, day, slot, cfg) -> str:
+    try:
+        h, m = map(int, slot.split(":"))
+        when = datetime.strptime(day, "%Y-%m-%d").replace(hour=h, minute=m, tzinfo=ZoneInfo(cfg["timezone"]))
+        items = ig._get(f"{uid}/media", fields="permalink,media_product_type,timestamp", limit=10).get("data", [])
+        best = min((x for x in items if x.get("media_product_type") == "REELS"),
+                   key=lambda x: abs((datetime.strptime(x["timestamp"], "%Y-%m-%dT%H:%M:%S%z") - when).total_seconds()),
+                   default=None)
+        if best and abs((datetime.strptime(best["timestamp"], "%Y-%m-%dT%H:%M:%S%z") - when).total_seconds()) < 1800:
+            return best.get("permalink", "")
+    except Exception as exc:
+        print("[publish] could not look up the Reel link:", str(exc)[:200])
+    return ""
+
+
 def publish_due(cfg, day: str, t) -> None:
     queue = state.load_queue(day)
     if not queue:
@@ -463,6 +553,8 @@ def tick(cfg) -> None:
     scfg = cfg.get("stocks", {})
     if scfg.get("enabled") and t.weekday() < 5 and 16 * 60 + 20 <= t.hour * 60 + t.minute < 19 * 60:
         make_stock_post(cfg, day, t)
+    if os.environ.get("ONLYPULT_API_KEY"):
+        check_scheduled(cfg, day, t)
     publish_due(cfg, day, t)
     if t.weekday() == 0 and t.hour == cfg["schedule"]["draft_hour"] and t.minute < 30 \
             and os.environ.get("IG_ACCESS_TOKEN"):
@@ -556,6 +648,16 @@ def main(argv: list[str]) -> None:
             for p in posts:
                 if p.get("tags"):
                     print(f"[tags-test] #{p['number']} {p.get('headline')}: {p['tags']}\n{p['caption'][:600]}\n")
+    elif cmd == "onlypult-schedule-test":  # schedule a test Reel 2 days out, read it back, then delete it
+        from . import onlypult
+        tz = onlypult.account_tz()
+        p = next(x for x in state.load_queue(argv[1])["posts"] if x["number"] == int(argv[2]))
+        when = (datetime.now(ZoneInfo(tz)) + timedelta(days=2)).strftime("%Y-%m-%d %H:%M")
+        d = onlypult.create_reel(cfg["onlypult"]["profile_id"], ROOT / p["video"], p["caption"], publish_at=when)
+        g = onlypult.get_post(d["id"])
+        print("[onlypult] account tz", tz, "scheduled test:", {k: g.get(k) for k in ("id", "status", "publish_at", "is_reels")})
+        onlypult.delete_post(d["id"])
+        print("[onlypult] test removed")
     elif cmd == "repost-reel":  # repost-reel <day> <n>: tag, re-render with the visual cover, post via Onlypult now
         from . import onlypult, tags
         from .covers import reel_cover
