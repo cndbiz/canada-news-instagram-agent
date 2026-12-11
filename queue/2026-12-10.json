@@ -440,7 +440,7 @@
       "number": 12,
       "slot": "16:30",
       "format": "carousel",
-      "status": "skipped",
+      "status": "approved",
       "image": "media/2026-12-10/12-1.jpg",
       "images": [
         "media/2026-12-10/12-1.jpg",
@@ -453,7 +453,16 @@
       ],
       "posted_at": "2026-12-10T18:28:08.593646-05:00",
       "photo_credit": "Photo: Bob Harvey / CC BY-SA 2.0 / Wikimedia",
-      "old_permalink": ""
+      "old_permalink": "",
+      "subjects": [
+        {
+          "name": "Canopy Growth",
+          "kind": "brand",
+          "wiki": "Canopy Growth",
+          "scene": "cannabis greenhouse"
+        }
+      ],
+      "photo_file": "media/2026-12-10/12-photo.jpg"
     }
   ]
 }
