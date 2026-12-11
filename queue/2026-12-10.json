@@ -203,7 +203,15 @@
       "status": "posted",
       "posted_as": "Reel via Onlypult (6b1af68bde01781b18022862)",
       "permalink": "https://www.instagram.com/reel/Dgx2txYhxVd/",
-      "posted_at": "2026-12-10T14:01:09.911669-05:00"
+      "posted_at": "2026-12-10T14:01:09.911669-05:00",
+      "subjects": [
+        {
+          "name": "Siemens",
+          "kind": "brand",
+          "wiki": "Siemens"
+        }
+      ],
+      "reel_permalink": "https://www.instagram.com/reel/DgyukJpB0t6/"
     },
     {
       "category": "POLITICS",
