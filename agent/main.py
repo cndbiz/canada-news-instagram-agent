@@ -598,6 +598,7 @@ def main(argv: list[str]) -> None:
         q = state.load_queue(day)
         p = next(x for x in q["posts"] if x["number"] == num)
         p.pop("photo_file", None)
+        p.pop("subjects", None)
         if p.get("style") == "spotlight" and p.get("category") == "CANADIAN ICON":
             p["subject_kind"] = "person"
         attach_photo(p, cfg, day)

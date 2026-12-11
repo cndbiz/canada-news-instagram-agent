@@ -24,6 +24,7 @@ class Subject(BaseModel):
     post: int = Field(description="The post number")
     name: str = Field(description="Exact name of the brand, company or famous person")
     kind: str = Field(description="'brand' for a brand or company, 'person' for a person")
+    scene: str = Field(description="A short photo search for a real scene that fits this subject's business or field, e.g. 'cannabis greenhouse', 'electrical substation', 'yoga studio'")
     wikipedia: str = Field(description="Exact English Wikipedia article title for this subject, or empty if none")
     handles: list[str] = Field(description="1 to 3 likely official Instagram usernames, most likely first, without @")
 
@@ -166,7 +167,7 @@ def tag_posts(posts: list[dict], cfg: dict, ig, uid: str) -> None:
         p = by_num.get(s.post)
         if not p:
             continue
-        p.setdefault("subjects", []).append({"name": s.name, "kind": s.kind, "wiki": s.wikipedia})
+        p.setdefault("subjects", []).append({"name": s.name, "kind": s.kind, "wiki": s.wikipedia, "scene": s.scene})
         handle = verify(ig, uid, s.name, s.handles, s.wikipedia)
         if handle and handle not in p.setdefault("tags", []) and handle != cfg["handle"]:
             p["tags"].append(handle)

@@ -4,6 +4,7 @@ The profile grid shows the middle 3:4 of a Reel cover (y 240-1680 of 1080x1920),
 that matters sits inside that window.
 """
 import io
+import re
 from pathlib import Path
 
 import requests
@@ -17,7 +18,20 @@ TOP, BOTTOM = 240, 1680  # visible on the grid
 PAD = 80
 
 
-def logo_for(wiki_title: str) -> Image.Image | None:
+def _commons_logo(name: str) -> str:
+    from .visuals import UA
+    key = re.sub(r"[^a-z0-9]", "", name.split("(")[0].lower())
+    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=20, params={
+        "action": "query", "list": "search", "srnamespace": 6, "srsearch": f'"{name.split("(")[0].strip()}" logo',
+        "srlimit": 15, "format": "json"}).json()
+    for hit in r.get("query", {}).get("search", []):
+        title = hit["title"]
+        if key and key in re.sub(r"[^a-z0-9]", "", title.lower()) and "logo" in title.lower():
+            return title.split(":", 1)[1]
+    return ""
+
+
+def logo_for(wiki_title: str, name: str = "") -> Image.Image | None:
     """The brand's logo from Wikidata (property P154, hosted on Wikimedia Commons)."""
     from .visuals import UA
     if not wiki_title:
@@ -37,9 +51,13 @@ def logo_for(wiki_title: str) -> Image.Image | None:
         claims = [x for x in c.get("claims", {}).get("P154", []) if x.get("rank") != "deprecated"
                   and not x.get("qualifiers", {}).get("P582")]
         claims.sort(key=lambda x: x.get("rank") != "preferred")
-        if not claims:
-            return None
-        fname = claims[0]["mainsnak"]["datavalue"]["value"]
+        if claims:
+            fname = claims[0]["mainsnak"]["datavalue"]["value"]
+        else:  # no logo on Wikidata: a Commons file named "<brand> ... logo"
+            fname = _commons_logo(name or page.get("title", wiki_title))
+            if not fname:
+                print(f"[cover] no logo on record for {wiki_title}")
+                return None
         img = requests.get(f"https://commons.wikimedia.org/wiki/Special:FilePath/{fname}", headers=UA,
                            params={"width": 900}, timeout=30)
         img.raise_for_status()
@@ -150,17 +168,29 @@ def ensure_visuals(post: dict, cfg: dict, day: str):
     if "subjects" not in post:
         try:
             from . import tags
-            post["subjects"] = [{"name": s.name, "kind": s.kind, "wiki": s.wikipedia}
+            post["subjects"] = [{"name": s.name, "kind": s.kind, "wiki": s.wikipedia, "scene": s.scene}
                                 for s in tags.suggest([post], cfg) if s.post == post["number"]][:2]
         except Exception as exc:
             print("[cover] subject lookup failed:", str(exc)[:150])
             post["subjects"] = []
     subj = next((s for s in post["subjects"] if s.get("kind") == "brand"), None)
-    logo = logo_for(subj["wiki"]) if subj else None
-    if not post.get("photo_file"):
-        if subj and not post.get("photo_queries"):
-            post["photo_queries"] = [subj["name"]]
-            post.setdefault("wiki", subj.get("wiki", ""))
+    logo = logo_for(subj["wiki"], subj["name"]) if subj else None
+    if not post.get("photo_file") and subj:
+        # a photo of the brand itself (file named after it), else a real scene from its field;
+        # never a loose keyword search on the brand name (Canopy Growth once returned a forest)
+        from .visuals import commons_search, wiki_lead_photo
+        word = max(re.findall(r"[A-Za-z]+", subj["name"]) or [""], key=len)
+        hit = (wiki_lead_photo(subj.get("wiki", ""))
+               or commons_search(subj["name"], must_contain=word)
+               or (commons_search(subj["scene"]) if subj.get("scene") else None))
+        if hit:
+            path = ROOT / "media" / day / f"{post['number']:02d}-photo.jpg"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            img = hit[0]
+            img.thumbnail((1600, 1600))
+            img.convert("RGB").save(path, "JPEG", quality=88)
+            post.update(photo_file=path.relative_to(ROOT).as_posix(), photo_credit=hit[1])
+    elif not post.get("photo_file"):
         post.pop("photo_file", None)
         attach_photo(post, cfg, day)
     return load_photo(post), logo
