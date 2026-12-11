@@ -556,6 +556,24 @@ def main(argv: list[str]) -> None:
             for p in posts:
                 if p.get("tags"):
                     print(f"[tags-test] #{p['number']} {p.get('headline')}: {p['tags']}\n{p['caption'][:600]}\n")
+    elif cmd == "repost-reel":  # repost-reel <day> <n>: tag, re-render with the visual cover, post via Onlypult now
+        from . import onlypult, tags
+        from .covers import reel_cover
+        from .reel import grid_cover
+        day, num = argv[1], int(argv[2])
+        q = state.load_queue(day)
+        p = next(x for x in q["posts"] if x["number"] == num)
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        uid = env("IG_USER_ID", required=False) or cfg["instagram"]["user_id"]
+        if not p.get("subjects"):
+            tags.tag_posts([p], cfg, ig, uid)
+        photo = load_photo(p)
+        cover = reel_cover(p, cfg, photo) or grid_cover(ROOT / p["fallback_image"])
+        render_reel(p, cfg, ROOT / p["video"], photo, cover=cover)
+        pid = onlypult.publish_reel(cfg["onlypult"]["profile_id"], ROOT / p["video"], p["caption"])
+        p["reel_permalink"] = _latest_reel_link(ig, uid) or f"onlypult:{pid}"
+        state.save_queue(day, q)
+        print(f"[repost-reel] #{num} subjects={p.get('subjects')} tags={p.get('tags')}: {p['reel_permalink']}")
     elif cmd == "preview-covers":  # preview-covers <day>: render new-style covers for that day's Reels into media/preview
         from . import tags
         from .covers import reel_cover
