@@ -369,8 +369,9 @@ def photo_fits(img: Image.Image, text: str, cfg: dict) -> bool:
                 {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                              "data": base64.b64encode(buf.getvalue()).decode()}},
                 {"type": "text", "text": f"Instagram slide for a Canadian page. Slide text: {text}\n"
-                                         "Does this image fit this slide, and is it sharp, well composed and "
-                                         "attractive enough for a professional brand's feed?"}]}],
+                                         "Does this image fit this slide (it may be a related scene, object or "
+                                         "historical image; it need not show every detail), and is it clear "
+                                         "enough to look good on a brand's feed?"}]}],
             output_format=Fit,
         )
         return bool(r.parsed_output and r.parsed_output.fits)
@@ -389,14 +390,15 @@ def find_slide_photo(query: str, wikis: list[str], used: set, text: str = "", cf
 
     def ok(hit):
         nonlocal checked
-        if not hit or hit[1] in used or checked >= 6:
+        if not hit or hit[1] in used or checked >= 8:
             return False
         if cfg is None or not text:
             return True
         checked += 1
         return photo_fits(hit[0], text, cfg)
 
-    for w in wikis:  # the topic's own articles first: their lead images are on-topic by design
+    # the topic's article whose name appears in the slide first (its lead image is on-topic by design)
+    for w in [w for w in wikis if w.split("(")[0].strip().lower() in (text + " " + query).lower()]:
         hit = wiki_lead_photo(w, min_width=500)
         if ok(hit):
             return hit
