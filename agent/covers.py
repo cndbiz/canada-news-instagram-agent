@@ -313,13 +313,19 @@ def hook_cover(post: dict, cfg: dict, photo, footer: str = "Swipe  >") -> Image.
 
 
 def fact_slide(slide: dict, idx: int, total: int, cfg: dict, photo) -> Image.Image:
-    """4:5 fact slide: a photo across the top, then the fact."""
+    """4:5 fact slide: a photo across the top, then the fact (a large leaf if no photo fits)."""
     b = cfg["brand"]
     red, dark = _hex(b["primary"]), _hex(b["dark"])
     img = Image.new("RGBA", (FW, FH), dark + (255,))
     ph_h = 720
-    img.alpha_composite(_cover(photo[0].convert("RGB"), FW, ph_h).convert("RGBA"), (0, 0))
-    _shade(img, ph_h - 220, 220, dark)
+    if photo:
+        img.alpha_composite(_cover(photo[0].convert("RGB"), FW, ph_h).convert("RGBA"), (0, 0))
+        _shade(img, ph_h - 220, 220, dark)
+    else:
+        leaf = Image.new("RGBA", (FW, FH), (0, 0, 0, 0))
+        draw_leaf(ImageDraw.Draw(leaf), FW * 0.5, ph_h * 0.48, 620, red + (90,))
+        img.alpha_composite(leaf)
+        photo = (None, "")
     d = ImageDraw.Draw(img)
     d.text((PAD, ph_h - 70), f"{idx:02d}", font=_font("InterDisplay-Black.otf", 96), fill=red)
     y = ph_h + 60
@@ -363,7 +369,8 @@ def photo_fits(img: Image.Image, text: str, cfg: dict) -> bool:
                 {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
                                              "data": base64.b64encode(buf.getvalue()).decode()}},
                 {"type": "text", "text": f"Instagram slide for a Canadian page. Slide text: {text}\n"
-                                         "Does this image fit this slide?"}]}],
+                                         "Does this image fit this slide, and is it sharp, well composed and "
+                                         "attractive enough for a professional brand's feed?"}]}],
             output_format=Fit,
         )
         return bool(r.parsed_output and r.parsed_output.fits)
@@ -410,7 +417,7 @@ def find_slide_photo(query: str, wikis: list[str], used: set, text: str = "", cf
 
 def build_fact_carousel(post: dict, cfg: dict, folder: Path, photo) -> list[Path]:
     """Cover with the viral hook, then one photo per fact slide (text slide if no photo is found)."""
-    from .render import render_cta, render_slide
+    from .render import render_cta
     n = post["number"]
     out = [folder / f"{n:02d}-1.jpg"]
     folder.mkdir(parents=True, exist_ok=True)
@@ -434,9 +441,7 @@ def build_fact_carousel(post: dict, cfg: dict, folder: Path, photo) -> list[Path
         path = folder / f"{n:02d}-{i + 2}.jpg"
         if hit:
             used.add(hit[1])
-            fact_slide(s, i + 1, total, cfg, hit).save(path, "JPEG", quality=92)
-        else:
-            render_slide(s, i + 2, total, post, cfg, path)
+        fact_slide(s, i + 1, total, cfg, hit).save(path, "JPEG", quality=92)
         out.append(path)
     out.append(render_cta(post, cfg, folder / f"{n:02d}-{len(out) + 1}.jpg"))
     return out

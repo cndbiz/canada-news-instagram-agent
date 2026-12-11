@@ -118,7 +118,13 @@ def _build_media(post: dict, cfg: dict, day: str, recent: list[str]) -> None:
         imgs = build_fact_carousel(post, cfg, folder, photo)
         post.update(layout="fact_carousel", image=rel(imgs[0]), images=[rel(p) for p in imgs])
     elif fmt == "single" and post.get("kind") == "greeting":
-        from .covers import hook_cover
+        from .covers import find_slide_photo, hook_cover
+        # pick a photo that passes the fit-and-quality check, not just the first search hit
+        for q in post.get("photo_queries", []):
+            hit = find_slide_photo(q, [], set(), f"Festive photo for '{post['headline']}'", cfg)
+            if hit:
+                photo = hit
+                break
         out = folder / f"{n:02d}-1.jpg"
         hook_cover(post, cfg, photo, footer="").save(out, "JPEG", quality=92)
         post.update(layout="greeting", image=rel(out))
