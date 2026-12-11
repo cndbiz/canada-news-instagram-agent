@@ -605,7 +605,7 @@ def main(argv: list[str]) -> None:
             attach_photo(p, cfg, day)
         build_media(p, cfg, day, [])
         # its slot time has passed, so the next publish step posts it (keeping the slot avoids the BREAKING look)
-        p.update(status="approved", old_permalink=p.pop("permalink", ""))
+        p.update(status="pending" if "hold" in argv[3:] else "approved", old_permalink=p.pop("permalink", ""))
         state.save_queue(day, q)
         print(f"[redo] #{num} rebuilt: {p.get('photo_credit')} layout={p.get('layout')}")
     elif cmd == "preview-stocks":  # write + render today's stocks post to media/preview (not queued)
