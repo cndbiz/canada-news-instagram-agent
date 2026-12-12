@@ -1,0 +1,202 @@
+{
+  "day": "2026-12-12",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:21",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-12/01-1.jpg",
+        "media/2026-12-12/01-2.jpg",
+        "media/2026-12-12/01-3.jpg",
+        "media/2026-12-12/01-4.jpg"
+      ],
+      "image": "media/2026-12-12/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Modi lands in Canada for first official visit in over a decade",
+      "subline": "Ottawa and New Delhi are pushing a trade deal that could open new markets for Canadian firms",
+      "caption": "India's prime minister is in Canada for the first time in more than ten years, and trade is on the table. 🇨🇦\n\nNarendra Modi opened his trip with a large rally in Toronto, where he praised Prime Minister Mark Carney and pitched closer business ties. He highlighted the proposed India-Canada CEPA trade agreement, linking Bay Street boardrooms to Bengaluru startups. Today, Saturday, December 12, Carney hosts a welcoming ceremony with military honours for Modi on Parliament Hill.\n\nWhy it matters: Both governments frame the visit as a reset of strained relations, and a trade deal could shape opportunities for Canadian exporters, investors and tech companies.\n\nSupporters see a major economic opening, while others will watch how past tensions between the two countries are addressed. Where do you stand on Canada deepening ties with India?\n\n#Canada #CanadaIndia #Modi #MarkCarney #CanadianPolitics",
+      "photo_queries": [
+        "Narendra Modi Mark Carney",
+        "Parliament Hill Ottawa",
+        "Toronto skyline"
+      ],
+      "hook": "Canada and India try to hit reset",
+      "stat_value": "10+ years",
+      "stat_label": "since Modi's last official Canada visit",
+      "layout": "photo_hero",
+      "source": "Reuters",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5",
+      "story_title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally - Reuters",
+      "slot": "10:46",
+      "format": "single",
+      "number": 2,
+      "photo_file": "media/2026-12-12/02-photo.jpg",
+      "photo_credit": "Photo: Presidencia de la República Mexicana / CC BY 2.0 / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-12/02-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Shopify",
+      "headline": "From Ottawa to five million customers worldwide",
+      "hook": "The Ottawa platform powering global brands",
+      "wiki": "Shopify",
+      "facts": [
+        "Headquartered in Ottawa, Ontario",
+        "Over 5 million customers",
+        "US$292.3 billion in transactions in 2024"
+      ],
+      "slides": [
+        {
+          "title": "Built in Ottawa",
+          "body": "Shopify is a Canadian multinational e-commerce company headquartered in Ottawa, Ontario. Its cloud platform helps businesses manage retail and point-of-sale systems."
+        },
+        {
+          "title": "The startup favourite",
+          "body": "Shopify's software is known for being easy to use and for its reasonable fees. It has been called the go-to e-commerce platform for startups."
+        },
+        {
+          "title": "Big names on board",
+          "body": "Major customers include Tesla, LVMH, Nestlé, PepsiCo, Red Bull and Hyatt, along with Lindt, Kraft Heinz, AB InBev and Whole Foods Market."
+        },
+        {
+          "title": "Shopify today",
+          "body": "The company now serves more than five million customers. In 2024 it processed US$292.3 billion in transactions, with 57% of that in the United States."
+        }
+      ],
+      "subline": "",
+      "caption": "An Ottawa company is behind the checkout of some of the world's biggest brands. 🇨🇦\n\n• Headquartered in Ottawa, Ontario\n• More than five million customers\n• US$292.3 billion in transactions in 2024\n• Trusted by Tesla, LVMH, Nestlé, Red Bull and Hyatt\n\nHave you ever shopped from or built a store on Shopify? Tell us in the comments 👇\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@shopify\n\n#Canada #CanadianIcons #Shopify #Ottawa #CanadianBusiness",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Shopify",
+      "story_title": "Shopify",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "13:27",
+      "format": "carousel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Shopify",
+          "kind": "brand",
+          "wiki": "Shopify",
+          "scene": "online store checkout on laptop"
+        }
+      ],
+      "tags": [
+        "shopify"
+      ],
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-12/03-1.jpg",
+      "images": [
+        "media/2026-12-12/03-1.jpg",
+        "media/2026-12-12/03-2.jpg",
+        "media/2026-12-12/03-3.jpg",
+        "media/2026-12-12/03-4.jpg",
+        "media/2026-12-12/03-5.jpg",
+        "media/2026-12-12/03-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "The Bank of Canada hiked, but bond yields fell anyway",
+      "subline": "A rate hike lifts borrowing costs, yet bond markets moved the other way",
+      "caption": "The Bank of Canada raised rates. Bond markets didn't follow.\n\nThe central bank delivered a rate hike, a move usually expected to push yields higher. Instead, Canadian bond yields dropped after the decision. The split suggests markets are reading the economic outlook differently than the hike alone would imply.\n\nWhy it matters: The hike affects borrowing costs tied to the Bank's rate, while bond yields influence other lending and investment returns, so households and businesses may see mixed signals in the months ahead.\n\nIs this hike the right call for Canada's economy right now, or a step too far? Tell us below.\n\n#Canada #BankofCanada #InterestRates #CanadianEconomy #Bonds",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Canadian dollar coins"
+      ],
+      "hook": "Rates went up. Markets bet differently",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Yahoo! Finance Canada",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlc3QlpIYWtaN2hESk9ueG1pZkRSU1QxWld6ZlZveXBTZE5GdmxsS2ljSEpkdElRTFlrS1hDRHRKNnlBRFdyYnpOS2gwNmt1RXZkTXQ2S2VDamtkZE9INGYwODQtTWJXa1MzVldhelRHVDBrLWRHQjNTLVdvNW9zMHQzVkQ?oc=5",
+      "story_title": "The Bank of Canada hiked. Bond yields dove anyway - Yahoo! Finance Canada",
+      "slot": "16:51",
+      "format": "reel",
+      "number": 4,
+      "photo_file": "media/2026-12-12/04-photo.jpg",
+      "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia",
+      "fallback_image": "media/2026-12-12/04-feed.jpg",
+      "video": "media/2026-12-12/04-reel.mp4",
+      "image": "media/2026-12-12/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1d2c1d4c9baccc7d0a10e2"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Polymarket operators to pay $825K in Ontario ad ban settlement",
+      "subline": "Ontario regulators are enforcing limits on how prediction markets can reach local users",
+      "caption": "Flyers at a Blue Jays game just cost a prediction market $825,000.\n\nOntario's Capital Markets Tribunal approved a settlement between the Ontario Securities Commission and the companies behind Polymarket, Blockratize Inc. and Adventure One QSS Inc. The case centred on an alleged breach of Ontario's advertising ban after flyers promoting the U.S. platform were handed out at a Blue Jays game in April.\n\nWhy it matters: The settlement signals that Ontario's securities regulator is actively policing how offshore betting and prediction platforms market to Ontarians.\n\nShould prediction markets be allowed to advertise in Ontario, or should the rules stay strict? Share your view.\n\n@polymarket\n\nSource: Ontario Securities Commission.\n\n#Canada #Polymarket #OntarioSecuritiesCommission #BlueJays #CanadianBusiness",
+      "photo_queries": [
+        "Rogers Centre Toronto",
+        "Toronto Bay Street"
+      ],
+      "hook": "A Blue Jays flyer led to $825K",
+      "stat_value": "$825,000",
+      "stat_label": "paid to settle Ontario ad ban case",
+      "layout": "stat",
+      "source": "Canada Newswire",
+      "credit": "Ontario Securities Commission",
+      "link": "https://www.newswire.ca/news-releases/osc-reaches-settlement-relating-to-prediction-market-platform-polymarket-845876773.html",
+      "story_title": "OSC reaches settlement relating to prediction-market platform, Polymarket",
+      "slot": "21:10",
+      "format": "reel",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Polymarket",
+          "kind": "brand",
+          "wiki": "Polymarket",
+          "scene": "stock market data on screens"
+        }
+      ],
+      "tags": [
+        "polymarket"
+      ],
+      "photo_file": "media/2026-12-12/05-photo.jpg",
+      "photo_credit": "Photo: MarcusObal / CC BY-SA 3.0 / Wikimedia",
+      "fallback_image": "media/2026-12-12/05-feed.jpg",
+      "video": "media/2026-12-12/05-reel.mp4",
+      "image": "media/2026-12-12/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1d2c2143db07221e08a572"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:39",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-12/06-1.jpg",
+        "media/2026-12-12/06-2.jpg"
+      ],
+      "image": "media/2026-12-12/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
