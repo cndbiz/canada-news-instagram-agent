@@ -273,8 +273,11 @@
       "fallback_image": "media/2026-12-11/07-feed.jpg",
       "video": "media/2026-12-11/07-reel.mp4",
       "image": "media/2026-12-11/07-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b1bde33a6e279c2dd0c1052"
+      "status": "posted",
+      "onlypult_id": "6b1bde33a6e279c2dd0c1052",
+      "permalink": "https://www.instagram.com/reel/Dg09Xvxx2JS/",
+      "posted_at": "2026-12-11T19:08:22.339665-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "style": "spotlight",
@@ -472,6 +475,63 @@
       ],
       "permalink": "https://www.instagram.com/p/Dg02iIXjEC0/",
       "posted_at": "2026-12-11T17:56:33.550385-05:00"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Chartwell buys 27 Revera retirement homes for $2.55 billion",
+      "subline": "The deal covers retirement residences across six provinces",
+      "caption": "A $2.55 billion bet on Canada's aging population just landed. 🏡\n\nChartwell is buying 27 retirement residences from Revera, spread across six provinces. It is one of the largest seniors' housing deals in the country, and it brings dozens of homes under a single operator. With more Canadians reaching retirement age, demand for seniors' housing keeps growing.\n\nIs consolidation in retirement living good for residents and families, or does it raise new concerns? Tell us below.\n\nSource: Chartwell.\n\n#Canada #Chartwell #Revera #SeniorsHousing #CanadianBusiness",
+      "photo_queries": [
+        "Chartwell retirement residence",
+        "Revera retirement residence Canada",
+        "seniors retirement home Canada"
+      ],
+      "hook": "A $2.55B bet on Canada's aging population",
+      "stat_value": "$2.55B",
+      "stat_label": "For 27 Revera retirement residences",
+      "layout": "breaking",
+      "source": "Wisevoter",
+      "credit": "Chartwell",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYV9oT21COEhsM09laHl6VDR4YVByS21CSGZiTkE1SDcwSWpaNVltNG9uMkJMOWRyYzl3OEhMZ2FBajR1SmVmTWVBb2NiU1lRbWtfaVY5dENoTkxFVkt2Q1l3cDhNZFdXdXRrVnR2WTRHUFIzMEd0QmU3VUFjT0xnZWpueFVBNEtMNlM0dmVjM09ONlU?oc=5",
+      "story_title": "Chartwell Buys 27 Revera Retirement Residences in Six Provinces for $2.55 Billion - Wisevoter",
+      "slot": "breaking",
+      "format": "single",
+      "number": 12,
+      "status": "approved",
+      "photo_file": "media/2026-12-11/12-photo.jpg",
+      "photo_credit": "Photo: Raysonho @ Open Grid Scheduler / Scalable Grid Engine / CC0 / Wikimedia",
+      "subjects": [
+        {
+          "name": "Chartwell Retirement Residences",
+          "kind": "brand",
+          "wiki": "Chartwell Retirement Residences",
+          "scene": "retirement home residents lounge"
+        },
+        {
+          "name": "Revera",
+          "kind": "brand",
+          "wiki": "Revera Inc.",
+          "scene": "seniors living residence exterior"
+        }
+      ],
+      "image": "media/2026-12-11/12-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Chartwell buys 27 Revera retirement homes for $2.55 billion",
+      "subline": "",
+      "caption": "",
+      "source": "Wisevoter",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 13,
+      "status": "approved",
+      "images": [
+        "media/2026-12-11/13-1.jpg"
+      ],
+      "image": "media/2026-12-11/13-1.jpg"
     }
   ]
 }
