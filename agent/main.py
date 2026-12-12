@@ -702,6 +702,29 @@ def main(argv: list[str]) -> None:
         print("[onlypult] account tz", tz, "scheduled test:", {k: g.get(k) for k in ("id", "status", "publish_at", "is_reels")})
         onlypult.delete_post(d["id"])
         print("[onlypult] test removed")
+    elif cmd == "insights":  # reach, views, saves and shares of recent posts, by format
+        ig = Instagram(env("IG_ACCESS_TOKEN"), cfg["instagram"]["api_version"])
+        uid = env("IG_USER_ID")
+        items = ig._get(f"{uid}/media", fields="id,timestamp,media_type,media_product_type,like_count,comments_count,permalink,caption",
+                        limit=60).get("data", [])
+        rows = []
+        for m in items:
+            try:
+                ins = ig._get(f"{m['id']}/insights", metric="reach,views,saved,shares,total_interactions").get("data", [])
+                vals = {x["name"]: (x.get("values") or [{}])[0].get("value", x.get("total_value", {}).get("value")) for x in ins}
+            except RuntimeError as exc:
+                vals = {"error": str(exc)[:120]}
+            kind = m.get("media_product_type") if m.get("media_product_type") == "REELS" else m.get("media_type")
+            rows.append((m["timestamp"][:16], kind, vals, m.get("like_count"), m.get("comments_count"),
+                         (m.get("caption") or "").split("\n")[0][:60]))
+        for r in rows:
+            print("[insights]", *r)
+        try:
+            acct = ig._get(f"{uid}/insights", metric="reach,profile_views,follows_and_unfollows", period="day",
+                           metric_type="total_value")
+            print("[insights] account", acct)
+        except RuntimeError as exc:
+            print("[insights] account metrics unavailable:", str(exc)[:200])
     elif cmd == "preview-special":  # preview-special 2026-12-24,2026-12-25: render dated posts into media/preview/special
         from .special import make_greeting
         from PIL import Image
