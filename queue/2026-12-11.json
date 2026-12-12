@@ -394,8 +394,11 @@
       "fallback_image": "media/2026-12-11/09-feed.jpg",
       "video": "media/2026-12-11/09-reel.mp4",
       "image": "media/2026-12-11/09-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b1bde3827f7a77103034752"
+      "status": "posted",
+      "onlypult_id": "6b1bde3827f7a77103034752",
+      "permalink": "https://www.instagram.com/reel/Dg1Nn7zucS2/",
+      "posted_at": "2026-12-11T22:33:35.275236-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "DAILY RECAP",
@@ -413,7 +416,9 @@
         "media/2026-12-11/10-2.jpg"
       ],
       "image": "media/2026-12-11/10-1.jpg",
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4050241398490461519, https://www.instagram.com/stories/canadianbusiness/4050241515763145679",
+      "posted_at": "2026-12-11T22:34:06.146165-05:00"
     },
     {
       "category": "MARKETS",
