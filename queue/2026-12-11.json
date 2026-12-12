@@ -351,7 +351,9 @@
         "media/2026-12-11/08-7.jpg",
         "media/2026-12-11/08-8.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/Dg1MRhfDBB9/",
+      "posted_at": "2026-12-11T21:06:34.271769-05:00"
     },
     {
       "category": "BUSINESS NEWS",
@@ -497,7 +499,7 @@
       "slot": "breaking",
       "format": "single",
       "number": 12,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-11/12-photo.jpg",
       "photo_credit": "Photo: Raysonho @ Open Grid Scheduler / Scalable Grid Engine / CC0 / Wikimedia",
       "subjects": [
@@ -514,7 +516,9 @@
           "scene": "seniors living residence exterior"
         }
       ],
-      "image": "media/2026-12-11/12-1.jpg"
+      "image": "media/2026-12-11/12-1.jpg",
+      "permalink": "https://www.instagram.com/p/Dg1MTqfjJVY/",
+      "posted_at": "2026-12-11T21:06:43.678858-05:00"
     },
     {
       "category": "BREAKING",
@@ -527,11 +531,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 13,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-11/13-1.jpg"
       ],
-      "image": "media/2026-12-11/13-1.jpg"
+      "image": "media/2026-12-11/13-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4050197646655918652",
+      "posted_at": "2026-12-11T21:06:53.700306-05:00"
     }
   ]
 }
