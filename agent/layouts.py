@@ -70,7 +70,9 @@ def photo_hero(post, cfg, out: Path, photo):
     hook = post.get("hook", "")
     hook_f = _font("Inter-Bold.otf", 38)
     hook_lines = _wrap(d, hook.upper(), hook_f, W - 2 * PAD)[:2] if hook else []
-    block = len(hook_lines) * 56 + (24 if hook_lines else 0) + len(lines) * lh
+    why_f = _font("Inter-SemiBold.otf", 34)
+    why = _wrap(d, f"Why it matters: {post['subline']}", why_f, W - 2 * PAD)[:2] if post.get("subline") else []
+    block = len(hook_lines) * 56 + (24 if hook_lines else 0) + len(lines) * lh + (len(why) * 44 + 24 if why else 0)
     y = H - 150 - block
     for l in hook_lines:
         tw = d.textlength(l, font=hook_f)
@@ -81,6 +83,10 @@ def photo_hero(post, cfg, out: Path, photo):
     for l in lines:
         d.text((PAD, y), l, font=head_f, fill=light)
         y += lh
+    y += 24 if why else 0
+    for l in why:
+        d.text((PAD, y), l, font=why_f, fill=(225, 225, 225))
+        y += 44
     d.rectangle([PAD, H - 118, W - PAD, H - 116], fill=(90, 90, 90))
     _footer(d, cfg, post, photo[1])
     return _save(img, out)

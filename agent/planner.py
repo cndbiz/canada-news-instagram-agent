@@ -39,11 +39,16 @@ def plan_day(cfg: dict, t) -> list[dict]:
     dow = DAYS[t.weekday()]
     as_int = lambda d: {int(k): w for k, w in d.items()}
 
-    feed = (["news-reel"] * _draw(rng, as_int(v["reels"]))
-            + ["news-single"] * _draw(rng, as_int(v["singles"]))
-            + ["spotlight"] * _draw(rng, as_int(v["spotlights"]))
-            + (["history"] if rng.random() < v.get("history_chance", 0.45) else []))
+    stocks = cfg.get("stocks", {})
+    stocks_today = stocks.get("enabled") and dow in stocks.get("days", DAYS[:5])
     weekly = dow == "fri"
+    # Fewer, stronger posts (person, 2026-12-12): 3 to 5 feed posts a day in total, ~60% Reels
+    total = _draw(rng, as_int(v["feed_total"]))
+    room = max(2, total - bool(stocks_today) - weekly)
+    reels = min(room, max(1, round(total * v.get("reel_share", 0.6))))
+    others = ["spotlight", "news-single"] + (["history"] if rng.random() < v.get("history_chance", 0.3) else [])
+    rng.shuffle(others)
+    feed = ["news-reel"] * reels + others[: room - reels]
     # shuffle, avoiding three of the same kind in a row
     for _ in range(200):
         rng.shuffle(feed)
@@ -51,8 +56,7 @@ def plan_day(cfg: dict, t) -> list[dict]:
             break
 
     blocked = []
-    stocks = cfg.get("stocks", {})
-    if stocks.get("enabled") and dow in DAYS[:5]:  # keep room around the after-close stocks post
+    if stocks_today:  # keep room around the after-close stocks post
         s = _mins(stocks.get("time", "16:30"))
         blocked.append((s - 45, s + 90))
     start, end = _mins(v.get("first", "07:20")), _mins(v.get("last", "22:10"))

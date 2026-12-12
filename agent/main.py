@@ -255,6 +255,11 @@ def draft(cfg, day: str) -> dict:
     state.mark_seen([p["link"] for p in posts if p.get("link") and p.get("style") != "spotlight"])
     print(f"[draft] {len(posts)} drafts saved for {day}")
     write_review(queue, cfg, posts)
+    try:
+        from .engage import write_comments
+        write_comments(stories, cfg, day)
+    except Exception as exc:
+        print("[engage] skipped:", str(exc)[:200])
     return queue
 
 
@@ -591,7 +596,7 @@ def tick(cfg) -> None:
     if t.hour >= 22:
         log_followers(cfg, day)
     scfg = cfg.get("stocks", {})
-    if scfg.get("enabled") and t.weekday() < 5 and 16 * 60 + 20 <= t.hour * 60 + t.minute < 19 * 60:
+    if scfg.get("enabled") and DAYS[t.weekday()] in scfg.get("days", DAYS[:5]) and 16 * 60 + 20 <= t.hour * 60 + t.minute < 19 * 60:
         make_stock_post(cfg, day, t)
     if os.environ.get("ONLYPULT_API_KEY"):
         check_scheduled(cfg, day, t)
@@ -725,6 +730,9 @@ def main(argv: list[str]) -> None:
             print("[insights] account", acct)
         except RuntimeError as exc:
             print("[insights] account metrics unavailable:", str(exc)[:200])
+    elif cmd == "engage":  # write today's comment list (engage.md -> issue)
+        from .engage import write_comments
+        write_comments(collect(cfg["sources"], cfg["content"]["max_story_age_hours"], set()), cfg, today)
     elif cmd == "preview-special":  # preview-special 2026-12-24,2026-12-25: render dated posts into media/preview/special
         from .special import make_greeting
         from PIL import Image

@@ -12,7 +12,10 @@ class Post(BaseModel):
     story_index: int = Field(description="Index of the chosen story in the list")
     category: str = Field(description="One of the configured categories")
     overlay_headline: str = Field(description="Image headline, original wording, max 70 characters")
-    overlay_subline: str = Field(description="One supporting line for the image, max 110 characters")
+    overlay_subline: str = Field(description="Why it matters to the viewer, max 100 characters: the concrete effect "
+                                             "on their money, job, business or daily life, e.g. 'Variable-rate mortgages "
+                                             "cost more from next payment'. Factual, neutral, from the story text only. "
+                                             "Never a restated headline")
     caption: str = Field(description="Instagram caption body without hashtags or source line")
     hashtags: list[str] = Field(description="4 hashtags, each starting with #, most specific and relevant first (Instagram allows only 5 per post)")
     hook: str = Field(description="Curiosity hook for the image, max 8 words, e.g. 'Ottawa just changed the math on housing'. Specific and true, never clickbait")
@@ -54,7 +57,11 @@ words, never imply who is right. Attribute claims ("the government says", "criti
 - Hooks: the first caption line and the image hook must make people stop scrolling: create curiosity, \
 name the stakes for Canadians, or lead with the surprising number. Specific and accurate; no clickbait, no ALL CAPS, \
 no "you won't believe".
-- Caption: the hook line, then 2 to 3 short sentences on what happened and why it matters to Canadians, \
+- Be original, never a headline repost: every post adds the page's own value. The image carries the key \
+number when there is one and a "why it matters to you" line (overlay_subline). The caption has a line \
+starting "Why it matters:" that spells out the practical effect for Canadian professionals, business \
+owners or households, based only on the story text and neutral on politics (effects, not opinions).
+- Caption: the hook line, then 2 to 3 short sentences on what happened, the "Why it matters:" line, \
 then an open-ended question that invites comments (on debated topics, ask where people stand \
 without leading them toward an answer). \
 Do not include hashtags or the source in the caption; they are added later.

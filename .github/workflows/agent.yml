@@ -70,6 +70,14 @@ jobs:
           git add -A queue state media
           git diff --cached --quiet || (git commit -m "agent: publish $(date -u +%FT%H:%MZ)" && (git push || (git pull --rebase -X theirs && git push)))
 
+      - name: Open comments issue
+        if: hashFiles('engage.md') != ''
+        run: |
+          gh issue create --title "Comments to post $(TZ=America/Toronto date +%F)" --body-file engage.md
+          rm -f engage.md
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Open approval issue
         if: hashFiles('review.md') != ''
         run: |

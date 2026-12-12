@@ -74,13 +74,14 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None, cover: Image.
         sub_lines = []
     head_layers = [_text_layer(l, head_font, light) for l in head_lines]
     sub_layers = [_text_layer(l, sub_font, (215, 215, 215)) for l in sub_lines]
+    why_layer = _text_layer("WHY IT MATTERS", _font("Inter-Bold.otf", 28), red)
     cat_layer = _text_layer(label(post) or " ", _font("Inter-Bold.otf", 40), light)
     src_layer = _text_layer("Full story in the caption", _font("Inter-Regular.otf", 32), (200, 200, 200))
     credit_layer = _text_layer(photo[1][:70], _font("Inter-Regular.otf", 22), (190, 190, 190)) if photo else None
     handle_layer = _text_layer(f"@{cfg['handle']}", _font("Inter-Bold.otf", 44), light)
 
     hook_text = post.get("hook", "")
-    intro = 1.6 if hook_text else 0.0
+    intro = 1.6 if hook_text and cover is None else 0.0  # the cover already carries the hook
     hook_f = _font("InterDisplay-Black.otf", 110)
     hook_layers = [_text_layer(l, hook_f, light) for l in _wrap(probe, hook_text, hook_f, W - 2 * pad)[:5]]
     sub_top = text_top + len(head_lines) * line_h + 70
@@ -99,11 +100,22 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None, cover: Image.
 
     # Instagram takes the Reel's first frame as its cover (Onlypult has no cover upload),
     # so open on the grid cover for a moment, then fade into the hook.
-    hold, fade = (0.7, 0.3) if cover is not None else (0.0, 0.0)
+    # Hook in the first second: the cover (hook in big type) is frame one, already moving with a
+    # push-in zoom, so viewers see the hook and motion immediately; then it fades into the story.
+    hold, fade = (1.5, 0.3) if cover is not None else (0.0, 0.0)
     if cover is not None:
         cover_rgba = cover.convert("RGBA")
+        cw, ch = cover.size
         for f in range(int(hold * FPS)):
-            proc.stdin.write(cover.convert("RGB").tobytes())
+            z = 1 + 0.07 * _ease(f / (hold * FPS))
+            zw, zh = int(cw * z), int(ch * z)
+            big = cover.resize((zw, zh), Image.BILINEAR)
+            frame_c = big.crop(((zw - cw) // 2, (zh - ch) // 2, (zw - cw) // 2 + cw, (zh - ch) // 2 + ch))
+            proc.stdin.write(frame_c.convert("RGB").tobytes())
+        z = 1.07
+        zw, zh = int(cw * z), int(ch * z)
+        cover_rgba = cover.resize((zw, zh), Image.BILINEAR).crop(
+            ((zw - cw) // 2, (zh - ch) // 2, (zw - cw) // 2 + cw, (zh - ch) // 2 + ch)).convert("RGBA")
 
     frames += int(intro * FPS)
     for f in range(frames):
@@ -156,6 +168,8 @@ def render_reel(post: dict, cfg: dict, out_path: Path, photo=None, cover: Image.
         gw = int(160 * _ease((t - start) / 0.4))
         if gw:
             d.rectangle([pad, sub_top - 40, pad + gw, sub_top - 28], fill=red)
+        if sub_layers:
+            _paste_fade(frame, why_layer, (pad + 180, sub_top - 54), _ease((t - start - 0.2) / 0.4))
         for i, layer in enumerate(sub_layers):
             _paste_fade(frame, layer, (pad, sub_top + i * 62), _ease((t - start - 0.3 - i * 0.15) / 0.5))
 

@@ -256,6 +256,14 @@ def stat_card(post: dict, cfg: dict, size: tuple[int, int], window: tuple[int, i
     for line in lines[: max(1, room // lh)]:
         d.text((PAD, y), line, font=hf, fill=(255, 255, 255))
         y += lh
+    if post.get("subline") and post.get("style") != "spotlight":
+        wf = _font("Inter-SemiBold.otf", 32)
+        why = _wrap(d, f"Why it matters: {post['subline']}", wf, w - 2 * PAD)[:2]
+        if y + 20 + len(why) * 42 <= y1 - 105:
+            y += 20
+            for line in why:
+                d.text((PAD, y), line, font=wf, fill=(210, 210, 210))
+                y += 42
     d.text((PAD, y1 - 92), f"@{cfg['handle']}", font=_font("Inter-Bold.otf", 32), fill=(255, 255, 255))
     if photo and photo[1]:
         d.text((PAD, y1 - 48), photo[1][:90], font=_font("Inter-Regular.otf", 19), fill=(170, 170, 170))
