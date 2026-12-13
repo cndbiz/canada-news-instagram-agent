@@ -236,6 +236,50 @@
       ],
       "image": "media/2026-12-13/07-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Former prime minister Paul Martin dies at 88",
+      "subline": "Canada loses one of the few people who have ever led the country",
+      "caption": "Canada has lost a former prime minister.\n\nPaul Martin has died at the age of 88. The news was reported in the last few hours, with tributes calling him a great leader. He is one of only a small group of Canadians to have held the country's top job.\n\nWhy it matters: The passing of a former prime minister is a national moment. It invites Canadians to look back at the decisions and record of a past government.\n\nWhat do you remember most about Paul Martin's time in public life? Share below. 🇨🇦\n\n#Canada #PaulMartin #CanadianPolitics #CanadaNews",
+      "photo_queries": [
+        "Paul Martin former prime minister",
+        "Parliament Hill Ottawa flag half mast",
+        "Parliament Hill"
+      ],
+      "hook": "Canada mourns a former prime minister",
+      "stat_value": "88",
+      "stat_label": "Paul Martin's age at his death",
+      "layout": "breaking",
+      "source": "Global News",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JNUFnVUNib1B2dV9jQ1Y2WVFIWnpsR056LUdxYlNZMEk4bWw4M2FQSmdYbFZxcl94by1GWDBMaXRPc29kWlBJQUI1TVRfSGw3ekxCWGgzUzQ3M2xVaDlUcnNJUmY?oc=5",
+      "story_title": "Paul Martin, former prime minister, dies at 88: ‘A great leader’ - Global News",
+      "slot": "breaking",
+      "format": "single",
+      "number": 8,
+      "status": "approved",
+      "photo_file": "media/2026-12-13/08-photo.jpg",
+      "photo_credit": "Photo: Andrew Rusk / CC BY 2.0 / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-13/08-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Former prime minister Paul Martin dies at 88",
+      "subline": "",
+      "caption": "",
+      "source": "Global News",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 9,
+      "status": "approved",
+      "images": [
+        "media/2026-12-13/09-1.jpg"
+      ],
+      "image": "media/2026-12-13/09-1.jpg"
     }
   ]
 }
