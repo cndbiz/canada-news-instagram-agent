@@ -82,8 +82,11 @@
       "fallback_image": "media/2026-12-13/03-feed.jpg",
       "video": "media/2026-12-13/03-reel.mp4",
       "image": "media/2026-12-13/03-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b1e70c287becc9bfd0c0932"
+      "status": "posted",
+      "onlypult_id": "6b1e70c287becc9bfd0c0932",
+      "permalink": "https://www.instagram.com/reel/Dg5Ot8LTKmW/",
+      "posted_at": "2026-12-13T11:40:50.697822-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "POLITICS",
