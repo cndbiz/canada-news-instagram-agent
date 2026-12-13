@@ -1,0 +1,228 @@
+{
+  "day": "2026-12-13",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:21",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-13/01-1.jpg",
+        "media/2026-12-13/01-2.jpg",
+        "media/2026-12-13/01-3.jpg",
+        "media/2026-12-13/01-4.jpg"
+      ],
+      "image": "media/2026-12-13/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Canada and India conclude a sweeping new trade deal",
+      "subline": "Tariffs set to drop on nearly all goods traded between the two countries",
+      "caption": "Canada just struck a major trade deal with the world's fastest-growing major economy. 🇨🇦🇮🇳\n\nPrime Minister Mark Carney and Indian Prime Minister Narendra Modi announced the conclusion of a Comprehensive Economic Partnership Agreement during Modi's official visit to Canada on December 11-12. Reports say tariffs on nearly all products will be eliminated, with each side protecting some sensitive sectors. The two leaders also agreed on a mobility pact and a terrorism task force, following a period of strained relations.\n\nWhy it matters: Canadian exporters, including pulse crop farmers, could gain tariff-free access to India, while businesses face new competition and new markets as trade between the two countries grows.\n\nOttawa says the deal helps diversify Canada's partnerships in an uncertain world. Others will watch how security and diplomatic issues are handled alongside trade. Where do you stand on closer economic ties with India?\n\nSource: Government of Canada.\n\n#Canada #CanadaIndia #TradeDeal #MarkCarney #CanadianBusiness",
+      "photo_queries": [
+        "Mark Carney Narendra Modi",
+        "Parliament Hill Ottawa",
+        "cargo port shipping containers"
+      ],
+      "hook": "Canada just opened a door to 1.4B consumers",
+      "stat_value": "~100%",
+      "stat_label": "of products set to lose tariffs",
+      "layout": "photo_hero",
+      "source": "Canada Newswire",
+      "credit": "Government of Canada",
+      "link": "https://www.newswire.ca/news-releases/joint-statement-by-prime-minister-carney-and-prime-minister-modi-transforming-canada-india-relations-to-strategically-shape-our-shared-future-812780274.html",
+      "story_title": "Joint statement by Prime Minister Carney and Prime Minister Modi: Transforming Canada-India relations to strategically shape our shared future",
+      "slot": "08:21",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "media/2026-12-13/02-photo.jpg",
+      "photo_credit": "Photo: Presidencia de la República Mexicana / CC BY 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-13/02-feed.jpg",
+      "video": "media/2026-12-13/02-reel.mp4",
+      "image": "media/2026-12-13/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1e70be3bdbe5729709ccc2"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Bank of Canada rate sits at 2.75% heading into 2027",
+      "subline": "The policy rate shapes what Canadians pay on variable mortgages and loans",
+      "caption": "Economists can't agree on where Canadian rates go next.\n\nThe Bank of Canada's key interest rate stands at 2.75%. Economists are divided on what path the central bank will take in 2027. The debate comes as other G7 central banks, including the ECB, Bank of England and Bank of Japan, are reported to be raising rates to close out 2026.\n\nWhy it matters: The policy rate feeds into variable-rate mortgages, lines of credit and business loans, so the 2027 path will shape borrowing costs for households and companies.\n\nWhat do you expect from the Bank of Canada in 2027: higher, lower or on hold?\n\nSource: Bank of Canada.\n\n#Canada #BankofCanada #InterestRates #CanadianEconomy #Mortgages",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Canadian dollar coins"
+      ],
+      "hook": "Economists are split on Canada's next rate move",
+      "stat_value": "2.75%",
+      "stat_label": "Bank of Canada policy rate",
+      "layout": "stat",
+      "source": "Dosya Haber",
+      "credit": "Bank of Canada",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTZ5VTFXSjNDb3RsUWdVRVc2bVdZNlI1VVFQTW1udEtFVWlfeWRKZXMxaVJQWFpfTjRrZWpQNTRuTlBsb1AtWTNoS3hDVUVjekRCTUdVZGVUUEpZYXdLQUg2cXBETW9JNkpUQVl2R1VNdW0wSm0tX2djcUFWbTFuZVlzaFF5cVZlTDE2YU9iRUFBTy1MNTJhRXNxLXYwTTl1REo5ekxGWnU?oc=5",
+      "story_title": "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path - Dosya Haber",
+      "slot": "10:44",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-13/03-photo.jpg",
+      "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-13/03-feed.jpg",
+      "video": "media/2026-12-13/03-reel.mp4",
+      "image": "media/2026-12-13/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1e70c287becc9bfd0c0932"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Canada-U.S. trade deal unlikely at the G20, sources say",
+      "subline": "Businesses that trade with the U.S. face continued uncertainty on terms",
+      "caption": "No breakthrough yet with Washington as Carney heads to Miami.\n\nSources say Canada and the U.S. are unlikely to sign a trade deal at the G20. Prime Minister Mark Carney said there had been no progress in talks with the Trump administration, but also no setbacks. Carney's schedule shows him departing for Miami today, December 13.\n\nWhy it matters: Without a deal, Canadian exporters and companies with U.S. customers or suppliers keep planning around unsettled trade terms with their largest partner.\n\nShould Ottawa keep pushing for a quick deal or take its time? Tell us below.\n\nSource: Global News Canada.\n\n#Canada #CanadaUS #G20 #MarkCarney #CdnPoli",
+      "photo_queries": [
+        "Mark Carney",
+        "Canada US border crossing"
+      ],
+      "hook": "Carney says no progress, but no setbacks",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "Global News Canada",
+      "link": "https://globalnews.ca/news/12190559/canada-us-unlikely-sign-trade-deal-g20/",
+      "story_title": "Canada, U.S. unlikely to sign trade deal at G20: sources",
+      "slot": "12:44",
+      "format": "single",
+      "number": 4,
+      "photo_file": "media/2026-12-13/04-photo.jpg",
+      "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia",
+      "image": "media/2026-12-13/04-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "FAMOUS CANADIANS",
+      "headline": "Zeke Thurston claims his 5th saddle bronc world title",
+      "subline": "A Canadian rider adds another world championship to a historic career",
+      "caption": "Five world titles. One Canadian cowboy. 🤠\n\nCanada's Zeke Thurston has won the saddle bronc world championship again. It is the fifth world title of his career in the event, cementing him among the sport's elite.\n\nWhy it matters: It is a major international win for Canadian rodeo and a point of pride for Western Canada's ranching and rodeo community.\n\nWho is the greatest Canadian athlete in a sport that doesn't get enough attention?\n\n#Canada #ZekeThurston #Rodeo #SaddleBronc #ProudCanadian",
+      "photo_queries": [
+        "Zeke Thurston saddle bronc",
+        "saddle bronc rodeo rider"
+      ],
+      "hook": "Canada's rodeo star just did it again",
+      "stat_value": "5",
+      "stat_label": "career saddle bronc world titles",
+      "layout": "stat",
+      "source": "CBC",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNm1aLWxJamlGT29XNkY0WlFxZUxPSUszeHk3STdzY183RUwwR3ZUV2JDaW9aenY3aTNxNjZvMjJlalE1cU5RZDNuRUhaclU1RVdtUFJ0SnhTTjdLQmxUN1dDN3c4UnFfMzBhemlYb2pWTlRDWWdMemJjeGIzSkczb3dhbHBFRWc1dnZOSmZwX0F5QQ?oc=5",
+      "story_title": "Canada's Zeke Thurston wins 5th career saddle bronc world championship - CBC",
+      "slot": "15:17",
+      "format": "reel",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Zeke Thurston",
+          "kind": "person",
+          "wiki": "Zeke Thurston",
+          "scene": "saddle bronc rodeo riding"
+        }
+      ],
+      "photo_file": "media/2026-12-13/05-photo.jpg",
+      "photo_credit": "Photo: Guywelch2000 / CC0 / Wikimedia",
+      "fallback_image": "media/2026-12-13/05-feed.jpg",
+      "video": "media/2026-12-13/05-reel.mp4",
+      "image": "media/2026-12-13/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1e70ca48d2598f400d75f2"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Shania Twain",
+      "headline": "The Timmins singer who rewrote country music history",
+      "hook": "From Timmins to Queen of Country Pop",
+      "wiki": "Shania Twain",
+      "facts": [
+        "More than 100 million records sold worldwide",
+        "Best-selling female artist in country music history",
+        "Come On Over has sold more than 40 million copies"
+      ],
+      "slides": [
+        {
+          "title": "Northern Ontario roots",
+          "body": "Born Eilleen Regina Edwards in 1965, Shania Twain grew up in Timmins, Ontario. She was singing and writing songs from a young age."
+        },
+        {
+          "title": "A rocky start",
+          "body": "She signed with Mercury Nashville Records in the early 1990s. Her self-titled debut album came out in 1993 and failed commercially."
+        },
+        {
+          "title": "The breakthrough",
+          "body": "Teaming up with producer Robert John \"Mutt\" Lange changed everything. The Woman in Me (1995) sold over 20 million copies, spawned eight singles and won her a Grammy."
+        },
+        {
+          "title": "A record-breaking legacy",
+          "body": "Come On Over (1997) became the best-selling country album and top studio album by a female solo artist. With 100M+ records sold, she's the Queen of Country Pop."
+        }
+      ],
+      "subline": "",
+      "caption": "A debut that flopped. Then a career that made history. 🇨🇦\n\nShania Twain grew up in Timmins, Ontario, singing and writing songs from a young age. After a slow start in Nashville, The Woman in Me (1995) made her a star and earned her a Grammy. Come On Over (1997) went on to sell more than 40 million copies. Today she counts over 100 million records sold and is the best-selling female artist in country music history.\n\nWhat's your favourite Shania Twain song? 🎤\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@shaniatwain\n\n#Canada #CanadianIcons #ShaniaTwain #Timmins #CanadianMusic",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Shania_Twain",
+      "story_title": "Shania Twain",
+      "subject_kind": "person",
+      "slot": "18:54",
+      "format": "carousel",
+      "number": 6,
+      "subjects": [
+        {
+          "name": "Shania Twain",
+          "kind": "person",
+          "wiki": "Shania Twain",
+          "scene": "country music concert stage"
+        }
+      ],
+      "tags": [
+        "shaniatwain"
+      ],
+      "photo_file": "media/2026-12-13/06-photo.jpg",
+      "photo_credit": "Photo: Raph_PH / CC BY 2.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-13/06-1.jpg",
+      "images": [
+        "media/2026-12-13/06-1.jpg",
+        "media/2026-12-13/06-2.jpg",
+        "media/2026-12-13/06-3.jpg",
+        "media/2026-12-13/06-4.jpg",
+        "media/2026-12-13/06-5.jpg",
+        "media/2026-12-13/06-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:09",
+      "format": "story",
+      "number": 7,
+      "images": [
+        "media/2026-12-13/07-1.jpg",
+        "media/2026-12-13/07-2.jpg"
+      ],
+      "image": "media/2026-12-13/07-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
