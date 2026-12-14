@@ -217,7 +217,9 @@
         "media/2026-12-13/06-5.jpg",
         "media/2026-12-13/06-6.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/Dg6LzHwEc6Z/",
+      "posted_at": "2026-12-13T19:38:33.583227-05:00"
     },
     {
       "category": "DAILY RECAP",
@@ -258,11 +260,13 @@
       "slot": "breaking",
       "format": "single",
       "number": 8,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-13/08-photo.jpg",
       "photo_credit": "Photo: Andrew Rusk / CC BY 2.0 / Wikimedia",
       "subjects": [],
-      "image": "media/2026-12-13/08-1.jpg"
+      "image": "media/2026-12-13/08-1.jpg",
+      "permalink": "https://www.instagram.com/p/Dg6L02ZjYr7/",
+      "posted_at": "2026-12-13T19:38:47.097146-05:00"
     },
     {
       "category": "BREAKING",
@@ -275,11 +279,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 9,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-13/09-1.jpg"
       ],
-      "image": "media/2026-12-13/09-1.jpg"
+      "image": "media/2026-12-13/09-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4051602933121277625",
+      "posted_at": "2026-12-13T19:38:59.252969-05:00"
     }
   ]
 }
