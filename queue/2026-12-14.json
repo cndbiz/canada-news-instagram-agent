@@ -117,8 +117,11 @@
       "fallback_image": "media/2026-12-14/03-feed.jpg",
       "video": "media/2026-12-14/03-reel.mp4",
       "image": "media/2026-12-14/03-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b1fd397eadaf72ac40ba486"
+      "status": "posted",
+      "onlypult_id": "6b1fd397eadaf72ac40ba486",
+      "permalink": "https://www.instagram.com/reel/Dg8TKmBhfoq/",
+      "posted_at": "2026-12-14T16:17:59.325315-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "BUSINESS NEWS",
