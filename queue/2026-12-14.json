@@ -1,0 +1,168 @@
+{
+  "day": "2026-12-14",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:25",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-14/01-1.jpg",
+        "media/2026-12-14/01-2.jpg",
+        "media/2026-12-14/01-3.jpg"
+      ],
+      "image": "media/2026-12-14/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Aritzia",
+      "headline": "From a Vancouver start in 1984 to a cross-border brand",
+      "hook": "Vancouver's answer to everyday luxury",
+      "wiki": "Aritzia",
+      "facts": [
+        "Founded in Vancouver, B.C., in 1984",
+        "Started by businessman Brian Hill",
+        "Targeting $10.5 billion in annual revenue by 2032"
+      ],
+      "slides": [
+        {
+          "title": "Born in Vancouver",
+          "body": "Aritzia got its start in Vancouver, British Columbia, in 1984. Businessman Brian Hill founded the clothing retailer."
+        },
+        {
+          "title": "The Everyday Luxury Idea",
+          "body": "Aritzia calls itself an \"everyday luxury\" brand. The pitch is simple: upscale lifestyle apparel at prices people can actually reach."
+        },
+        {
+          "title": "Crossing the Border",
+          "body": "Today, Aritzia runs upscale stores across Canada and the United States. It also sells to shoppers online."
+        },
+        {
+          "title": "Aiming Higher",
+          "body": "The company has set a target of $10.5 billion in annual revenue by 2032. A bold goal for a brand that began in one B.C. city."
+        }
+      ],
+      "subline": "",
+      "caption": "A Vancouver original that's dressing two countries. 🇨🇦\n\nBrian Hill founded Aritzia in Vancouver in 1984. The brand built its name on \"everyday luxury\" at attainable prices. Its upscale stores now span Canada and the U.S., plus online. Next up: a target of $10.5 billion in annual revenue by 2032.\n\nWhat's your go-to Aritzia piece? Tell us below 👇\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@aritzia\n\n#Canada #CanadianIcons #Aritzia #EverydayLuxury #VancouverBusiness",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Aritzia",
+      "story_title": "Aritzia",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "12:46",
+      "format": "carousel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Aritzia",
+          "kind": "brand",
+          "wiki": "Aritzia",
+          "scene": "women's clothing boutique interior"
+        }
+      ],
+      "tags": [
+        "aritzia"
+      ],
+      "photo_file": "media/2026-12-14/02-photo.jpg",
+      "photo_credit": "Photo: ajay_suresh / CC BY 2.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-14/02-1.jpg",
+      "images": [
+        "media/2026-12-14/02-1.jpg",
+        "media/2026-12-14/02-2.jpg",
+        "media/2026-12-14/02-3.jpg",
+        "media/2026-12-14/02-4.jpg",
+        "media/2026-12-14/02-5.jpg",
+        "media/2026-12-14/02-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Canada and India strike a sweeping new trade deal",
+      "subline": "Tariffs set to drop on most Canadian tariff lines, a possible opening for small firms and services",
+      "caption": "A new Canada-India trade pact covers 97.77% of Canadian tariff lines. 🇨🇦🇮🇳\n\nThe Comprehensive Economic Partnership Agreement (CEPA) is set to eliminate tariffs on nearly all Canadian tariff lines. It follows Prime Minister Modi's visit to Canada, which international coverage called a trade win for India. Experts quoted in Indian business media point to gains for small and mid-sized businesses and for services.\n\nWhy it matters: Canadian exporters, importers and service firms could face fewer tariff barriers with one of the world's largest economies, while some domestic sectors may see more competition.\n\nIs a closer trade relationship with India a good move for Canada? Where do you stand?\n\n#Canada #CanadaIndia #TradeDeal #CanadianBusiness #CanadaNews",
+      "photo_queries": [
+        "Narendra Modi Canada visit",
+        "Parliament Hill Ottawa",
+        "cargo containers port Vancouver"
+      ],
+      "hook": "Canada just opened its door to India",
+      "stat_value": "97.77%",
+      "stat_label": "Canadian tariff lines covered by tariff cuts",
+      "layout": "stat",
+      "source": "ETCFO.com",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV3YzQWZ5OEZlWVRKOVE4NkUwXzQyRS1lelBDMFRkRE9NUVRtWjJQVHpGVmFpMlg4ckRKRXFoUHJSUHBXeVZXMGdKLTRRczdiOGVTWFRJQU8zYV8xSGR0aEwwRnNFNDRjYlNtSzhDamdjdE5KbndDRXFJYWZ5RWw2LXdITXlCR0ZyTzBZOEZWblBDTE9WZHRTRXZ1aWtiVlBOMlRPZ0dic1hrdjg0bkFWbXpHVUNRUXNuS1FDMFFNRHZvTVVjZzYzQ1lTRFFKWURHaUpRSXBtQU1FU2lEQU12eHQ4ai1GaUJlYW1YSXdDSTBiTWN2dlhYb1h0VdIBgAJBVV95cUxQb3BsR0hZSDVrcmxsT0RyVV9QV2Q1NWt1ejhqXzRxb1JVVUFkckNmZ0VCQ05rX2NUdWFfVWVoZENiUVB3enhtWWdsdGQzNkJoeEp4ZEJmeVhOb3VWamQ4b1BJOG9jZDhkWU1oUmZBYWVWTFMzY3B0eENGakc3MkczMkQ1dTBuTy1OeXJ4MjFzR3lMWVI0QnBqWFNxZEhoYWUzVUZfQjNmeW9Nc0N2bUdGTU9lRmpxWWcxLWVxMHp6cTZ1UFRtdHJiZjlYX01KR1NzZE5lOURFOTNlSXBzOHBzZUc2T3ZETHVwNUtNcDhVYnd6T1BlVmVvNWhWS2dTLUdx?oc=5",
+      "story_title": "India Canada CEPA to eliminate tariffs on 97.77% of Canadian tariff lines; experts see MSME, services gains - ETCFO.com",
+      "slot": "15:21",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-14/03-photo.jpg",
+      "photo_credit": "Photo: Prime Minister's Office, Government of India / CC BY-SA 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-14/03-feed.jpg",
+      "video": "media/2026-12-14/03-reel.mp4",
+      "image": "media/2026-12-14/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1fd397eadaf72ac40ba486"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Banks book record $75B profit as fraud victims push back",
+      "subline": "Fraud victims are asking why customers, not banks, absorb the losses",
+      "caption": "Record bank profits are reigniting a fight over who pays when fraud hits.\n\nBanks have posted a record $75 billion in profits, according to CBC. At the same time, fraud victims are asking why customers are often left to cover the losses when their accounts are targeted. The debate puts the spotlight on how responsibility for fraud is shared.\n\nWhy it matters: If you bank in Canada, the rules on fraud liability decide whether money lost to scammers comes back to you or stays gone.\n\nShould banks carry more of the cost when customers are defrauded, or does responsibility lie with account holders? Tell us where you land.\n\nSource: CBC.\n\n#Canada #CanadianBanks #FraudAwareness #PersonalFinance #CanadaNews",
+      "photo_queries": [
+        "Toronto financial district bank towers",
+        "Bay Street Toronto",
+        "person checking bank account on phone"
+      ],
+      "hook": "Record profits, but who pays for fraud?",
+      "stat_value": "$75B",
+      "stat_label": "Record bank profits",
+      "layout": "stat",
+      "source": "CBC",
+      "credit": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa05GLXRPQ1FNMW9hMWVTZXozNlNlb0JDNDFZeVR6SUNndm95QVRfUDdaRExyTnFrVFhZZmpLNDBBSDBxYV82d2YxdWRHVEc2d1Izd2tPMzlfN2J4VTh2MWVhQ1ZLUjRUWjlpV3FlWEdpd2NvNW1ub0sxa0RZX0xTcXNSWk9QVWNRRzRZZVZoM2dpQVdTQmc?oc=5",
+      "story_title": "Banks post record $75B in profits as fraud victims question why customers are left footing the bill - CBC",
+      "slot": "18:57",
+      "format": "reel",
+      "number": 4,
+      "photo_file": "media/2026-12-14/04-photo.jpg",
+      "photo_credit": "Photo: Arild Vågen / CC BY-SA 4.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-14/04-feed.jpg",
+      "video": "media/2026-12-14/04-reel.mp4",
+      "image": "media/2026-12-14/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b1fd3aa2ea5a58dc90287c2"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:55",
+      "format": "story",
+      "number": 5,
+      "images": [
+        "media/2026-12-14/05-1.jpg",
+        "media/2026-12-14/05-2.jpg"
+      ],
+      "image": "media/2026-12-14/05-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
