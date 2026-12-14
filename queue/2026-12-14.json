@@ -217,6 +217,74 @@
       "image": "media/2026-12-14/07-1.jpg",
       "permalink": "https://www.instagram.com/stories/canadianbusiness/4052099143585081372",
       "posted_at": "2026-12-14T12:04:50.095836-05:00"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "movers",
+      "headline": "TSX slips -0.9% as miners slide and Canopy jumps",
+      "hook": "Miners dragged the TSX lower today",
+      "subline": "",
+      "stat_value": "-0.9%",
+      "stat_label": "S&P/TSX Composite today, closing at 34,393.97",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "TSX -0.9% to 34,393.97",
+          "body": "The S&P/TSX Composite fell -0.9% to close at 34,393.97. The index is -2.6% this week and -4.7% over the past month."
+        },
+        {
+          "title": "Canopy +4.9%, Shopify +2.3%",
+          "body": "Canopy Growth rose +4.9% to $0.64 but is still -51.5% over three months. Shopify gained +2.3% to $236.81, +13.0% on the week. No company news explained either move."
+        },
+        {
+          "title": "Dollarama +1.9%, Rogers +1.7%",
+          "body": "Dollarama closed at $227.18 and Rogers at $53.09, both at their three-month highs. BlackBerry added +1.6% to $15.39."
+        },
+        {
+          "title": "Miners led the decline",
+          "body": "Ivanhoe Mines fell -5.9% to $6.18, First Quantum -5.6% to $26.22 and Teck -5.4% to $73.47. All three are down more than 20% over three months."
+        },
+        {
+          "title": "Magna -5.6%, Air Canada -5.6%",
+          "body": "Magna closed at $88.09 and Air Canada at $24.58. No company news in today's headlines explained either drop."
+        }
+      ],
+      "caption": "Miners dragged the TSX lower today. 📉 The S&P/TSX Composite fell -0.9% and is -4.7% over the past month. Ivanhoe Mines, First Quantum and Teck all lost more than 5%, while Canopy Growth and Shopify led the gainers. Which move surprised you most today?\n\nMarket data, not financial advice.\n\n#TSX #CanadianBusiness #StockMarket #Investing",
+      "photo_queries": [],
+      "photo_file": "media/2026-12-14/08-photo.jpg",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-14",
+      "name": "TSX movers",
+      "number": 8,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "Canopy Growth",
+          "kind": "brand",
+          "wiki": "Canopy Growth",
+          "scene": "cannabis plant close-up"
+        },
+        {
+          "name": "Ivanhoe Mines",
+          "kind": "brand",
+          "wiki": "Ivanhoe Mines",
+          "scene": "open pit copper mine"
+        }
+      ],
+      "photo_credit": "Photo: Soyamol17 / CC0 / Wikimedia",
+      "image": "media/2026-12-14/08-1.jpg",
+      "images": [
+        "media/2026-12-14/08-1.jpg",
+        "media/2026-12-14/08-2.jpg",
+        "media/2026-12-14/08-3.jpg",
+        "media/2026-12-14/08-4.jpg",
+        "media/2026-12-14/08-5.jpg",
+        "media/2026-12-14/08-6.jpg",
+        "media/2026-12-14/08-7.jpg"
+      ]
     }
   ]
 }
