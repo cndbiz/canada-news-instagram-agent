@@ -165,6 +165,49 @@
       ],
       "image": "media/2026-12-14/05-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Inflation cools to 2.4% in November as gas prices drop",
+      "subline": "Cheaper fill-ups ease household budgets, but grocery bills are still running high",
+      "caption": "Gas prices just posted their biggest monthly drop since 2020. 📉\n\nStatistics Canada says annual inflation eased to 2.4% in November. Lower gasoline prices did most of the work, as the fuel price surge tied to Iran faded. Grocery prices, however, remain elevated.\n\nWhy it matters: Lower pump prices give drivers and businesses some relief. The softer reading also puts the Bank of Canada's recent rate hikes back under the spotlight. Variable-rate borrowers will be watching what the Bank does next.\n\nDoes 2.4% inflation match what you are seeing in your own budget, or does it feel higher at the checkout?\n\nSource: Statistics Canada.\n\n#Canada #CanadaInflation #CPI #BankOfCanada #CanadaNews",
+      "photo_queries": [
+        "Canadian gas station price sign",
+        "Canadian grocery store shopper"
+      ],
+      "hook": "Gas just fell the most since 2020",
+      "stat_value": "2.4%",
+      "stat_label": "Canada's annual inflation rate in November",
+      "layout": "breaking",
+      "source": "CBC",
+      "credit": "Statistics Canada",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5",
+      "story_title": "Gas prices see biggest monthly drop since 2020 as inflation cools to 2.4%: StatCan - CBC",
+      "slot": "breaking",
+      "format": "single",
+      "number": 6,
+      "status": "approved",
+      "photo_file": "media/2026-12-14/06-photo.jpg",
+      "photo_credit": "Photo: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-14/06-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Inflation cools to 2.4% in November as gas prices drop",
+      "subline": "",
+      "caption": "",
+      "source": "CBC",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 7,
+      "status": "approved",
+      "images": [
+        "media/2026-12-14/07-1.jpg"
+      ],
+      "image": "media/2026-12-14/07-1.jpg"
     }
   ]
 }
