@@ -205,11 +205,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 7,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-14/07-1.jpg"
       ],
-      "image": "media/2026-12-14/07-1.jpg"
+      "image": "media/2026-12-14/07-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4052099143585081372",
+      "posted_at": "2026-12-14T12:04:50.095836-05:00"
     }
   ]
 }
