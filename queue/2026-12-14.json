@@ -150,8 +150,11 @@
       "fallback_image": "media/2026-12-14/04-feed.jpg",
       "video": "media/2026-12-14/04-reel.mp4",
       "image": "media/2026-12-14/04-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b1fd3aa2ea5a58dc90287c2"
+      "status": "posted",
+      "onlypult_id": "6b1fd3aa2ea5a58dc90287c2",
+      "permalink": "https://www.instagram.com/reel/Dg8r30JOWXE/",
+      "posted_at": "2026-12-14T20:41:11.410905-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "DAILY RECAP",
