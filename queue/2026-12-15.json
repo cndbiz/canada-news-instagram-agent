@@ -1,0 +1,137 @@
+{
+  "day": "2026-12-15",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:51",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-15/01-1.jpg",
+        "media/2026-12-15/01-2.jpg",
+        "media/2026-12-15/01-3.jpg",
+        "media/2026-12-15/01-4.jpg"
+      ],
+      "image": "media/2026-12-15/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Canada's inflation cools to 2.4% in November",
+      "subline": "Prices are still rising, just at a slower pace than before",
+      "caption": "Inflation just cooled again. Here is what it means for your wallet. 📉\n\nCanada's annual inflation rate slowed to 2.4% in November. The softer reading comes as the Bank of Canada has started raising interest rates. Currency traders took note, with the U.S. dollar climbing against the loonie on the weaker data.\n\nWhy it matters: Slower inflation means everyday prices are rising more slowly. It also feeds into the Bank of Canada's next rate decision, which shapes mortgage and loan costs for households and businesses.\n\nAre you feeling any relief at the checkout yet, or not?\n\nSource: Statistics Canada.\n\n#Canada #CanadianInflation #CostOfLiving #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Canadian grocery store checkout",
+        "Bank of Canada building Ottawa",
+        "Canadian shoppers groceries"
+      ],
+      "hook": "Inflation cooled. Does your grocery bill agree?",
+      "stat_value": "2.4%",
+      "stat_label": "Canada's annual inflation rate in November",
+      "layout": "stat",
+      "source": "Digg",
+      "credit": "Statistics Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmT0VuME12bDRIRDVMYi1PVlNWS0pwcmlhbnZSVHZxR3NoUjFEVFN2dzNTV1hLaXFUY0hVeUtFMmVXVEZsSkN5WFhsd1RYTWw2THc?oc=5",
+      "story_title": "Canada’s inflation slows to 2.4% in November, Reuters reports - Digg",
+      "slot": "11:15",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "media/2026-12-15/02-photo.jpg",
+      "photo_credit": "Photo: ^ Missi ^ from Mississauga, Canada / CC BY 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-15/02-feed.jpg",
+      "video": "media/2026-12-15/02-reel.mp4",
+      "image": "media/2026-12-15/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b211d013af8f00b3609fa52"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Home sales drop to a three-year low after first rate hike",
+      "subline": "Higher borrowing costs are keeping buyers on the sidelines",
+      "caption": "The first Bank of Canada rate hike is already showing up in the housing market. 🏠\n\nNational home sales fell 4.4% in November, according to the Canadian Real Estate Association. That puts monthly sales at their lowest level in three years. Toronto saw an even sharper drop, with sales down 9%.\n\nWhy it matters: Fewer sales can shift bargaining power between buyers and sellers, and higher rates raise the cost of financing a home.\n\nIs now the time to buy, or the time to wait?\n\nSource: Canadian Real Estate Association.\n\n#Canada #CanadianRealEstate #TorontoRealEstate #HousingMarket #CanadaNews",
+      "photo_queries": [
+        "Toronto houses for sale sign",
+        "Toronto skyline residential neighbourhood",
+        "Canadian suburban homes"
+      ],
+      "hook": "Home sales just hit a three-year low",
+      "stat_value": "4.4%",
+      "stat_label": "Drop in national home sales in November",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Canadian Real Estate Association",
+      "link": "https://www.theglobeandmail.com/business/article-national-home-sales-fall-november-bank-of-canada-rate-hike/",
+      "story_title": "National home sales fell 4.4 per cent in November after first Bank of Canada rate hike",
+      "slot": "13:16",
+      "format": "single",
+      "number": 3,
+      "photo_file": "media/2026-12-15/03-photo.jpg",
+      "photo_credit": "Photo: MacMillan &amp; Vollans. The Real Estate Men: Issur. / Public domain / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-15/03-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Porter pilots set the clock ticking on a possible strike",
+      "subline": "Travellers could face flight cancellations before Thursday's possible walkout",
+      "caption": "Holiday travel plans on Porter could be in limbo. ✈️\n\nPorter Airlines pilots have issued a 72-hour strike notice. They could walk off the job as early as Thursday, December 17, and flight cancellations could begin before then unless a deal is reached. The Air Line Pilots Association is negotiating a first contract for its Porter members with the Toronto-based airline.\n\nWhy it matters: Passengers booked on Porter this week may see disruptions, and both sides are under pressure to settle before the busy holiday season.\n\nShould airline labour disputes this close to the holidays be handled differently? Share your view.\n\n#Canada #PorterAirlines #AirlineStrike #HolidayTravel #CanadaNews",
+      "photo_queries": [
+        "Porter Airlines plane",
+        "Billy Bishop Toronto City Airport",
+        "airport departures board"
+      ],
+      "hook": "Porter pilots could strike by Thursday",
+      "stat_value": "72 hours",
+      "stat_label": "Strike notice issued by Porter pilots",
+      "layout": "photo_hero",
+      "source": "Globe and Mail Business",
+      "credit": "",
+      "link": "https://www.theglobeandmail.com/canada/article-porter-airlines-pilot-strike/",
+      "story_title": "Porter Airlines pilots issue 72-hour strike warning",
+      "slot": "16:57",
+      "format": "reel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "Porter Airlines",
+          "kind": "brand",
+          "wiki": "Porter Airlines",
+          "scene": "regional airliner at airport gate"
+        }
+      ],
+      "photo_file": "media/2026-12-15/04-photo.jpg",
+      "photo_credit": "Photo: Wladyslaw / CC BY-SA 3.0 / Wikimedia",
+      "fallback_image": "media/2026-12-15/04-feed.jpg",
+      "video": "media/2026-12-15/04-reel.mp4",
+      "image": "media/2026-12-15/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b211d06dff11175b40aa2b2"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:17",
+      "format": "story",
+      "number": 5,
+      "images": [
+        "media/2026-12-15/05-1.jpg",
+        "media/2026-12-15/05-2.jpg"
+      ],
+      "image": "media/2026-12-15/05-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
