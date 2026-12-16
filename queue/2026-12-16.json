@@ -1,0 +1,100 @@
+{
+  "day": "2026-12-16",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:17",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-16/01-1.jpg",
+        "media/2026-12-16/01-2.jpg",
+        "media/2026-12-16/01-3.jpg"
+      ],
+      "image": "media/2026-12-16/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Trump says a Canada deal will 'probably' happen. Carney sees no progress",
+      "subline": "Canada-U.S. trade terms remain unsettled, leaving businesses and workers waiting for clarity",
+      "caption": "Two leaders, two very different readings of the same trade talks.\n\nU.S. President Donald Trump said the United States will \"probably\" reach a trade deal with Canada. Earlier the same day, Prime Minister Mark Carney told reporters the two countries are no closer to a new agreement than they were a month ago in China. The gap between the two messages leaves the timeline for a deal unclear.\n\nWhy it matters: Until a new deal is finalized, Canadian exporters, employers and workers tied to cross-border trade face continued uncertainty about the rules they operate under.\n\nWhose read on the talks do you think is closer to reality, and what should Canada prioritize at the table? 🇨🇦\n\n#Canada #CanadaUSTrade #MarkCarney #CanadianPolitics #CanadaNews",
+      "photo_queries": [
+        "Mark Carney",
+        "Donald Trump",
+        "Canada US border crossing trucks"
+      ],
+      "hook": "Trump and Carney disagree on trade progress",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/",
+      "story_title": "Trump says U.S. will ‘probably’ make Canada deal as Carney says no progress",
+      "slot": "10:27",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "media/2026-12-16/02-photo.jpg",
+      "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-16/02-feed.jpg",
+      "video": "media/2026-12-16/02-reel.mp4",
+      "image": "media/2026-12-16/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2267fd31fbf3e190080e63"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Canadian home sales dropped 4.4% in November",
+      "subline": "Fewer sales point to a slower market for buyers, sellers and anyone planning a move",
+      "caption": "Canada's housing market cooled again last month. 🏠\n\nHome sales across the country fell 4.4% in November. The decline adds to signs that the market weakened further heading into the end of the year.\n\nWhy it matters: A slowdown in sales can shift the balance between buyers and sellers, which affects anyone planning to buy, sell or renew in the months ahead.\n\nAre you holding off on a home purchase right now, or seeing this as a window to buy?\n\n#Canada #CanadianRealEstate #HousingMarket #CanadaEconomy #CanadaNews",
+      "photo_queries": [
+        "Toronto houses for sale sign",
+        "Canadian suburban homes"
+      ],
+      "hook": "Canada's housing market slowed again in November",
+      "stat_value": "4.4%",
+      "stat_label": "Drop in Canadian home sales in November",
+      "layout": "stat",
+      "source": "Briefs Finance",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RZUFydzAxQXMyVFUwc3ktT2RnVFJhYm12d3QyMTRaYlpFVEk4ZUNFdlk0T0dsYUNjWFV1SVlqTG5RNDF4YXdvYk9GNVdILWVkWE5vWm9fdnY0cjdDY21TOUJKTklnSWlVS0ZjWHdaSmNsUnFG?oc=5",
+      "story_title": "Canada Home Sales Fall 4.4% in November - Briefs Finance",
+      "slot": "13:02",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-16/03-photo.jpg",
+      "photo_credit": "Photo: Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-16/03-feed.jpg",
+      "video": "media/2026-12-16/03-reel.mp4",
+      "image": "media/2026-12-16/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b22680041a5ff60960261c2"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:56",
+      "format": "story",
+      "number": 4,
+      "images": [
+        "media/2026-12-16/04-1.jpg",
+        "media/2026-12-16/04-2.jpg"
+      ],
+      "image": "media/2026-12-16/04-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
