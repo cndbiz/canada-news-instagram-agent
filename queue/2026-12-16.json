@@ -97,6 +97,62 @@
       ],
       "image": "media/2026-12-16/04-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "First Majestic to buy Endeavour Silver in $2.6B deal",
+      "subline": "A major tie-up between two silver miners that could reshape the sector for investors",
+      "caption": "A $2.6 billion silver deal just landed. ⛏️\n\nFirst Majestic has agreed to buy Endeavour Silver in a deal valued at $2.6 billion. The move would combine two well-known Canadian silver producers under one roof. It is one of the larger mining deals of the year.\n\nWhy it matters: Shareholders of both companies, and anyone holding Canadian mining stocks through a pension or ETF, may see their holdings affected as the deal moves toward completion.\n\nDoes more consolidation make Canada's mining sector stronger, or does it shrink competition? Where do you stand?\n\nSource: First Majestic Silver.\n\n#Canada #SilverMining #FirstMajestic #CanadianMining #CanadaBusiness",
+      "photo_queries": [
+        "First Majestic Silver mine",
+        "Endeavour Silver mine",
+        "silver bars mining"
+      ],
+      "hook": "A $2.6 billion bet on Canadian silver",
+      "stat_value": "$2.6B",
+      "stat_label": "Value of the Endeavour Silver deal",
+      "layout": "breaking",
+      "source": "Mining.com",
+      "credit": "First Majestic Silver",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0VGeW54QlhKbWFMeUtsQzhza1dHYmFKaG1XcHVKWmppdTZfbkFOZnVrbjBiLWhKb1NzZkI3QmkxbDJ3WHpGREVCaFVnbUJyUndwWV9FdEFUdk9BaldLZkxveVFHaW1nMGhNTEhwV2xkSHl0TE4zTVJUWGdwZHhpVWwzZDg?oc=5",
+      "story_title": "First Majestic to buy Endeavour Silver for $2.6 billion - Mining.com",
+      "slot": "breaking",
+      "format": "single",
+      "number": 5,
+      "status": "approved",
+      "photo_file": "",
+      "subjects": [
+        {
+          "name": "First Majestic Silver",
+          "kind": "brand",
+          "wiki": "First Majestic Silver",
+          "scene": "silver mine underground"
+        },
+        {
+          "name": "Endeavour Silver",
+          "kind": "brand",
+          "wiki": "Endeavour Silver",
+          "scene": "silver ore mining"
+        }
+      ],
+      "image": "media/2026-12-16/05-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): First Majestic to buy Endeavour Silver in $2.6B deal",
+      "subline": "",
+      "caption": "",
+      "source": "Mining.com",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 6,
+      "status": "approved",
+      "images": [
+        "media/2026-12-16/06-1.jpg"
+      ],
+      "image": "media/2026-12-16/06-1.jpg"
     }
   ]
 }
