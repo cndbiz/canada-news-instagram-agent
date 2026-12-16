@@ -163,6 +163,68 @@
       "image": "media/2026-12-16/06-1.jpg",
       "permalink": "https://www.instagram.com/stories/canadianbusiness/4053496547987274517",
       "posted_at": "2026-12-16T10:21:12.603946-05:00"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "swing",
+      "headline": "Celestica surges 13.4% as the TSX barely moves",
+      "hook": "One tech stock jumped while the TSX stalled",
+      "subline": "",
+      "stat_value": "+13.4%",
+      "stat_label": "Celestica today, TSX's top gainer",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "Celestica +13.4%",
+          "body": "Celestica closed at $332.94, up 13.4% and the TSX's biggest gainer today. No company news in today's headlines explained the move."
+        },
+        {
+          "title": "Big week, rough quarter",
+          "body": "The stock is up 15.0% this week but still down 26.4% over three months. Its three-month high was $551.79. Its low was $269.23."
+        },
+        {
+          "title": "TSX flat, +0.1%",
+          "body": "The S&P/TSX Composite closed at 34,241.1, up 0.1%. That follows a tough stretch: down 4.0% this week and 3.0% this month."
+        },
+        {
+          "title": "Constellation -4.5%",
+          "body": "Constellation Software fell 4.5% to $2,769.08, its lowest close in three months. Air Canada dropped 4.2% to $24.00. No company news explained either move."
+        },
+        {
+          "title": "BlackBerry +2.7%",
+          "body": "BlackBerry rose 2.7% to $16.57, a three-month high, and is up 42.5% this month. goeasy gained 3.3% to $38.26."
+        }
+      ],
+      "caption": "Celestica just had a day most stocks only dream of. Shares jumped 13.4% to $332.94 while the TSX ended almost flat. Even so, the stock remains 26.4% lower than three months ago. Some will see a strong rebound, others a bounce after a steep slide. Which way do you read Celestica's move? 📈\n\nMarket data, not financial advice.\n\n#TSX #Celestica #CanadianBusiness #StockMarket",
+      "photo_queries": [],
+      "photo_file": "media/2026-12-16/07-photo.jpg",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-16",
+      "name": "Celestica",
+      "number": 7,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "Celestica",
+          "kind": "brand",
+          "wiki": "Celestica",
+          "scene": "electronics manufacturing circuit board assembly"
+        }
+      ],
+      "photo_credit": "Photo: User Mike1024 / Public domain / Wikimedia",
+      "image": "media/2026-12-16/07-1.jpg",
+      "images": [
+        "media/2026-12-16/07-1.jpg",
+        "media/2026-12-16/07-2.jpg",
+        "media/2026-12-16/07-3.jpg",
+        "media/2026-12-16/07-4.jpg",
+        "media/2026-12-16/07-5.jpg",
+        "media/2026-12-16/07-6.jpg",
+        "media/2026-12-16/07-7.jpg"
+      ]
     }
   ]
 }
