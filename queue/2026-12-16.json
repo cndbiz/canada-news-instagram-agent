@@ -205,7 +205,7 @@
       "number": 7,
       "slot": "16:30",
       "format": "carousel",
-      "status": "approved",
+      "status": "posted",
       "subjects": [
         {
           "name": "Celestica",
@@ -224,7 +224,9 @@
         "media/2026-12-16/07-5.jpg",
         "media/2026-12-16/07-6.jpg",
         "media/2026-12-16/07-7.jpg"
-      ]
+      ],
+      "permalink": "https://www.instagram.com/p/DhBk3fQD2Qa/",
+      "posted_at": "2026-12-16T16:32:17.827588-05:00"
     }
   ]
 }
