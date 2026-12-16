@@ -119,7 +119,7 @@
       "slot": "breaking",
       "format": "single",
       "number": 5,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "",
       "subjects": [
         {
@@ -135,7 +135,9 @@
           "scene": "silver ore mining"
         }
       ],
-      "image": "media/2026-12-16/05-1.jpg"
+      "image": "media/2026-12-16/05-1.jpg",
+      "permalink": "https://www.instagram.com/p/DhA6Y1wDB5L/",
+      "posted_at": "2026-12-16T10:21:04.145483-05:00"
     },
     {
       "category": "BREAKING",
@@ -148,11 +150,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 6,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-16/06-1.jpg"
       ],
-      "image": "media/2026-12-16/06-1.jpg"
+      "image": "media/2026-12-16/06-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4053496547987274517",
+      "posted_at": "2026-12-16T10:21:12.603946-05:00"
     }
   ]
 }
