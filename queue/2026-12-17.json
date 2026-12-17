@@ -1,0 +1,232 @@
+{
+  "day": "2026-12-17",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:20",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-17/01-1.jpg",
+        "media/2026-12-17/01-2.jpg",
+        "media/2026-12-17/01-3.jpg",
+        "media/2026-12-17/01-4.jpg"
+      ],
+      "image": "media/2026-12-17/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Connor McDavid",
+      "headline": "From Ontario minor hockey to Oilers captain",
+      "hook": "The kid who outplayed older rivals",
+      "wiki": "Connor McDavid",
+      "facts": [
+        "Born January 13, 1997",
+        "Granted exceptional player status at age 15",
+        "Drafted first overall by Edmonton in 2015"
+      ],
+      "slides": [
+        {
+          "title": "Growing up against older kids",
+          "body": "Connor McDavid grew up facing older players. Coached by his dad, he won four Ontario Minor Hockey Association titles with the York Simcoe Express."
+        },
+        {
+          "title": "Turning heads in Toronto",
+          "body": "In 2011 he joined the Toronto Marlboros of the GTHL. He was named GTHL Player of the Year and won the Tim Adams Memorial Trophy."
+        },
+        {
+          "title": "Junior hockey at 15",
+          "body": "Hockey Canada gave him exceptional player status in 2012. Erie took him first overall in the OHL draft, and his final season brought 120 points and major OHL and CHL awards."
+        },
+        {
+          "title": "Leading the Oilers",
+          "body": "Edmonton picked him first overall in 2015. Today he is the Oilers captain and is widely considered one of the best players of all time."
+        }
+      ],
+      "subline": "",
+      "caption": "From backyard-level rinks to NHL captain, Connor McDavid's path was fast from the start. 🏒\n\nHe won four provincial minor titles coached by his father. Hockey Canada let him play junior at just 15. He capped his OHL career with a 120-point season. Then the Oilers made him the first pick of the 2015 draft.\n\nWhat's your favourite Connor McDavid moment so far?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@mcdavid97 @edmontonoilers\n\n#Canada #CanadianIcons #ConnorMcDavid #EdmontonOilers #CanadianHockey",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Connor_McDavid",
+      "story_title": "Connor McDavid",
+      "subject_kind": "person",
+      "slot": "11:01",
+      "format": "carousel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Connor McDavid",
+          "kind": "person",
+          "wiki": "Connor McDavid",
+          "scene": "ice hockey game arena"
+        },
+        {
+          "name": "Edmonton Oilers",
+          "kind": "brand",
+          "wiki": "Edmonton Oilers",
+          "scene": "ice hockey game arena"
+        }
+      ],
+      "tags": [
+        "mcdavid97",
+        "edmontonoilers"
+      ],
+      "photo_file": "media/2026-12-17/02-photo.jpg",
+      "photo_credit": "Photo: All-Pro Reels / CC BY-SA 2.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-17/02-1.jpg",
+      "images": [
+        "media/2026-12-17/02-1.jpg",
+        "media/2026-12-17/02-2.jpg",
+        "media/2026-12-17/02-3.jpg",
+        "media/2026-12-17/02-4.jpg",
+        "media/2026-12-17/02-5.jpg",
+        "media/2026-12-17/02-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Carney fined $100 over undisclosed friendship with Telesat CEO",
+      "subline": "Raises fresh questions on how ethics rules apply to a firm awarded a $2.3B federal deal",
+      "caption": "The Prime Minister has been fined over a disclosure he didn't make.\n\nMark Carney was fined $100 for not disclosing his friendship with Telesat CEO Dan Goldberg. The issue came up after Telesat was awarded a $2.3-billion deal. A Conservative MP had asked the ethics commissioner to look into the relationship.\n\nWhy it matters: Federal contracts of this size are paid for by taxpayers, and ethics disclosure rules are meant to show Canadians how those decisions are made.\n\nSupporters may see a small penalty for a paperwork lapse, while critics may see it as a bigger question about transparency. Where do you stand? 👇\n\n#Canada #MarkCarney #Telesat #CdnPoli #CanadaNews",
+      "photo_queries": [
+        "Mark Carney",
+        "Parliament Hill Ottawa",
+        "Ottawa government building"
+      ],
+      "hook": "A $100 fine tied to a $2.3B deal",
+      "stat_value": "$100",
+      "stat_label": "Fine for undisclosed friendship with Telesat CEO",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12195811/carney-fined-telsat-ceo-friendship/",
+      "story_title": "Carney fined $100 after failing to disclose friendship with Telesat CEO",
+      "slot": "13:52",
+      "format": "reel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Telesat",
+          "kind": "brand",
+          "wiki": "Telesat",
+          "scene": "communications satellite in orbit"
+        }
+      ],
+      "photo_file": "media/2026-12-17/03-photo.jpg",
+      "photo_credit": "Photo: George Socka from Toronto, Canada / CC BY 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-17/03-feed.jpg",
+      "video": "media/2026-12-17/03-reel.mp4",
+      "image": "media/2026-12-17/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b23ba57347a7099ed0e9194"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "CGI moves to buy French IT firm Aubay in all-cash offer",
+      "subline": "A TSX-listed Canadian tech player would grow its operations in Europe if the deal closes",
+      "caption": "A Canadian tech giant is making a play for a French rival 🇨🇦\n\nCGI and Aubay have signed a tender offer agreement. Under it, CGI would file an all-cash voluntary offer for all outstanding Aubay shares. Aubay trades on Euronext Paris, while CGI is listed on the TSX and NYSE.\n\nWhy it matters: If completed, the deal would bring Aubay's operations under CGI, expanding a major Canadian-listed company's footprint in Europe and touching investors who hold CGI shares.\n\nShould more Canadian companies be expanding abroad through acquisitions? Tell us below.\n\n@cgideutschland\n\nSource: CGI.\n\n#Canada #CGI #Acquisition #CanadianBusiness #TSX",
+      "photo_queries": [
+        "CGI headquarters Montreal",
+        "Paris business district La Defense",
+        "IT consulting office"
+      ],
+      "hook": "Canada's CGI is shopping in Paris",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Canada Newswire",
+      "credit": "CGI",
+      "link": "https://www.newswire.ca/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-811864809.html",
+      "story_title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
+      "slot": "17:07",
+      "format": "reel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "CGI",
+          "kind": "brand",
+          "wiki": "CGI Inc.",
+          "scene": "IT consultants office"
+        },
+        {
+          "name": "Aubay",
+          "kind": "brand",
+          "wiki": "Aubay",
+          "scene": "software developers office"
+        }
+      ],
+      "tags": [
+        "cgideutschland"
+      ],
+      "photo_file": "media/2026-12-17/04-photo.jpg",
+      "photo_credit": "Photo: Roseli1990 / CC0 / Wikimedia",
+      "fallback_image": "media/2026-12-17/04-feed.jpg",
+      "video": "media/2026-12-17/04-reel.mp4",
+      "image": "media/2026-12-17/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b23ba5b9bc55d9d8f0d8743"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Porter pilots reach tentative deal, strike averted",
+      "subline": "Porter flyers avoid a possible strike disruption while pilots vote on the deal",
+      "caption": "A possible strike at Porter Airlines is off the table, for now. ✈️\n\nPorter and its pilots reached a tentative agreement Wednesday evening after days of round-the-clock talks in downtown Toronto. The union says the 920 pilots will vote on the deal in the coming weeks. It would be the first agreement ever for Porter pilots.\n\nWhy it matters: Travellers booked on Porter avoid the risk of strike-related cancellations while the deal goes to a vote.\n\nShould airline pilot disputes be settled faster to protect travellers, or is tough bargaining part of the process? Share your view.\n\n#Canada #PorterAirlines #Aviation #Toronto #CanadaNews",
+      "photo_queries": [
+        "Porter Airlines plane",
+        "Billy Bishop Toronto City Airport",
+        "airport departures board"
+      ],
+      "hook": "920 pilots now hold the final say",
+      "stat_value": "920",
+      "stat_label": "Porter pilots set to vote on deal",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "",
+      "link": "https://www.theglobeandmail.com/canada/article-porter-pilots-reach-deal-with-airline-averting-strike/",
+      "story_title": "Porter pilots reach tentative deal with airline, averting strike",
+      "slot": "19:30",
+      "format": "single",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Porter Airlines",
+          "kind": "brand",
+          "wiki": "Porter Airlines",
+          "scene": "airline pilots cockpit"
+        }
+      ],
+      "photo_file": "media/2026-12-17/05-photo.jpg",
+      "photo_credit": "Photo: Nick-D / CC BY-SA 4.0 / Wikimedia",
+      "image": "media/2026-12-17/05-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:43",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-17/06-1.jpg",
+        "media/2026-12-17/06-2.jpg"
+      ],
+      "image": "media/2026-12-17/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
