@@ -93,7 +93,9 @@
         "media/2026-12-17/02-5.jpg",
         "media/2026-12-17/02-6.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/DhDlw1fjo8c/",
+      "posted_at": "2026-12-17T11:18:36.153932-05:00"
     },
     {
       "category": "POLITICS",
@@ -229,6 +231,50 @@
       ],
       "image": "media/2026-12-17/06-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "OSFI cuts big banks' capital buffer to 3.0% from 3.5%",
+      "subline": "Canada's big banks must set aside less capital, leaving more room to lend",
+      "caption": "Canada's bank regulator just loosened one of its key safety cushions. 🏦\n\nOSFI, the federal regulator for banks, has lowered the capital buffer that Canada's largest banks must hold. The buffer drops to 3.0% from 3.5%. The buffer is extra capital banks keep on hand to absorb losses in a downturn.\n\nWhy it matters: a smaller required buffer means the big banks have less capital locked up as a cushion. That can give them more room to lend to households and businesses.\n\nSupporters of a lower buffer point to more lending capacity. Others prefer a bigger cushion for safety. Where do you stand: should banks keep more in reserve, or put more of it to work?\n\nSource: Office of the Superintendent of Financial Institutions.\n\n#Canada #OSFI #CanadianBanks #CanadaBusiness #CanadaNews",
+      "photo_queries": [
+        "Bay Street Toronto bank towers",
+        "Toronto financial district",
+        "Canadian bank branch"
+      ],
+      "hook": "Canada's banks just got more room to lend",
+      "stat_value": "3.0%",
+      "stat_label": "New capital buffer for Canada's big banks",
+      "layout": "breaking",
+      "source": "richtv.io",
+      "credit": "Office of the Superintendent of Financial Institutions",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNGxydkQySG9LZndkdnZwTnFtbW5ibVFVU01WZWZtOVdEQkIwbzRMX19pUEo4MHZvQVE4aWJEZ3NTSC1lcVhRZ3NtYzltWGFELWh0dDRHWmE1dzNPYU1WcnI2UF9VYmF0ZWU4OVVBdXVOaTRUd2wzQjRrWVZBeW5VR0ItSmw?oc=5",
+      "story_title": "OSFI lowers Canadian banks’ capital buffer to 3.0% from 3.5% - richtv.io",
+      "slot": "breaking",
+      "format": "single",
+      "number": 7,
+      "status": "approved",
+      "photo_file": "media/2026-12-17/07-photo.jpg",
+      "photo_credit": "Photo: Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-17/07-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): OSFI cuts big banks' capital buffer to 3.0% from 3.5%",
+      "subline": "",
+      "caption": "",
+      "source": "richtv.io",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 8,
+      "status": "approved",
+      "images": [
+        "media/2026-12-17/08-1.jpg"
+      ],
+      "image": "media/2026-12-17/08-1.jpg"
     }
   ]
 }
