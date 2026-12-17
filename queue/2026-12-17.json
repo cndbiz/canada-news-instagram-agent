@@ -253,11 +253,13 @@
       "slot": "breaking",
       "format": "single",
       "number": 7,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-17/07-photo.jpg",
       "photo_credit": "Photo: Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia",
       "subjects": [],
-      "image": "media/2026-12-17/07-1.jpg"
+      "image": "media/2026-12-17/07-1.jpg",
+      "permalink": "https://www.instagram.com/p/DhDqxzciXLq/",
+      "posted_at": "2026-12-17T12:02:22.706106-05:00"
     },
     {
       "category": "BREAKING",
@@ -270,11 +272,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 8,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-17/08-1.jpg"
       ],
-      "image": "media/2026-12-17/08-1.jpg"
+      "image": "media/2026-12-17/08-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4054272318972206367",
+      "posted_at": "2026-12-17T12:02:32.466101-05:00"
     }
   ]
 }
