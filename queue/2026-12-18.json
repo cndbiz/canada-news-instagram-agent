@@ -1,0 +1,173 @@
+{
+  "day": "2026-12-18",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:56",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-18/01-1.jpg",
+        "media/2026-12-18/01-2.jpg",
+        "media/2026-12-18/01-3.jpg"
+      ],
+      "image": "media/2026-12-18/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "WEEK IN CANADA",
+      "name": "Week in Canada",
+      "headline": "Week in Canada: Rates, inflation and big deals",
+      "subline": "The stories that mattered this week. Swipe for the essentials.",
+      "slides": [
+        {
+          "title": "Rate hike hits the housing market",
+          "body": "The Bank of Canada hiked, yet bond yields fell. Home sales slid to a three-year low after the first hike, and November sales dropped 4.4%. Buyers are staying on the sidelines."
+        },
+        {
+          "title": "Inflation cools to 2.4%",
+          "body": "November inflation eased to 2.4% as gas prices fell. Prices are still rising, just more slowly. Grocery bills remain high for households."
+        },
+        {
+          "title": "OSFI eases big bank buffer",
+          "body": "OSFI cut the big banks' capital buffer to 3.0% from 3.5%, leaving more room to lend. Banks also booked a record $75B profit as fraud victims ask why customers absorb losses."
+        },
+        {
+          "title": "Deal week: $2.6B silver tie-up",
+          "body": "First Majestic agreed to buy Endeavour Silver in a $2.6B deal. CGI made an all-cash offer for French IT firm Aubay, a move that would grow its European operations."
+        },
+        {
+          "title": "Trade: India deal done, U.S. stalled",
+          "body": "Canada and India concluded a trade deal cutting tariffs on nearly all goods, as Modi made his first official visit in over a decade. On the U.S., Trump says a deal will probably happen; Carney sees no progress."
+        },
+        {
+          "title": "Ottawa: ethics fine and a farewell",
+          "body": "PM Carney was fined $100 over an undisclosed friendship with Telesat's CEO, whose firm won a $2.3B federal deal. Former PM Paul Martin died at 88."
+        },
+        {
+          "title": "Markets and travel",
+          "body": "Celestica jumped 13.4% on a flat TSX day. On another day the TSX slipped 0.9% as miners fell. Porter pilots reached a tentative deal, averting a strike while they vote."
+        }
+      ],
+      "caption": "A rate hike, cooler inflation and $2.6B in silver M&A, all in one week. 📊 The Bank of Canada raised rates and home sales fell to a three-year low. Inflation eased to 2.4% as gas got cheaper. Canada sealed a trade deal with India while U.S. talks stayed stuck. Why it matters: borrowing costs are up, banks have more room to lend, and new tariff cuts with India could open markets for Canadian firms, while U.S. trade terms remain unclear. Which story will shape your business most heading into the new year?\n\n#Canada #WeekInReview #CanadianBusiness #WeekInCanada #BankOfCanada",
+      "photo_query": "",
+      "source": "This week's coverage",
+      "link": "",
+      "story_title": "week",
+      "slot": "10:50",
+      "format": "carousel",
+      "number": 2,
+      "photo_file": "",
+      "layout": "hook",
+      "image": "media/2026-12-18/02-1.jpg",
+      "images": [
+        "media/2026-12-18/02-1.jpg",
+        "media/2026-12-18/02-2.jpg",
+        "media/2026-12-18/02-3.jpg",
+        "media/2026-12-18/02-4.jpg",
+        "media/2026-12-18/02-5.jpg",
+        "media/2026-12-18/02-6.jpg",
+        "media/2026-12-18/02-7.jpg",
+        "media/2026-12-18/02-8.jpg",
+        "media/2026-12-18/02-9.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Quebecor's Péladeau courts Telus shareholders on takeover bid",
+      "subline": "Telus investors could soon weigh a change in who controls the telecom company",
+      "caption": "Quebecor is taking its Telus pitch straight to shareholders.\n\nQuebecor CEO Pierre Karl Péladeau has met with Telus shareholders to build support for his takeover proposal. He did not rule out a hostile takeover. He said next steps will depend on how the situation unfolds.\n\nWhy it matters: Telus shareholders may be asked to decide on a change in ownership, and a deal could reshape Canada's telecom industry.\n\nShould Telus stay independent, or is a Quebecor takeover worth considering? Where do you stand? 📡\n\n#Canada #Telus #Quebecor #CanadianBusiness #CanadaNews",
+      "photo_queries": [
+        "Pierre Karl Péladeau",
+        "Telus headquarters Vancouver",
+        "telecom cell tower Canada"
+      ],
+      "hook": "A hostile takeover of Telus is on the table",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Globe and Mail Business",
+      "credit": "",
+      "link": "https://www.theglobeandmail.com/business/article-quebecor-ceo-telus-shareholders-peladeau-takeover-proposal/",
+      "story_title": "Quebecor CEO meets with Telus shareholders in a bid to gather support for takeover proposal",
+      "slot": "13:56",
+      "format": "reel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Quebecor",
+          "kind": "brand",
+          "wiki": "Quebecor",
+          "scene": "telecommunications tower"
+        },
+        {
+          "name": "Telus",
+          "kind": "brand",
+          "wiki": "Telus",
+          "scene": "telecommunications tower"
+        }
+      ],
+      "photo_file": "media/2026-12-18/03-photo.jpg",
+      "photo_credit": "Photo: Daylen / CC0 / Wikimedia",
+      "fallback_image": "media/2026-12-18/03-feed.jpg",
+      "video": "media/2026-12-18/03-reel.mp4",
+      "image": "media/2026-12-18/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b250b814ae15134580c3562"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Carney: NATO, not the U.S., is now Canada's 'core' ally",
+      "subline": "Signals where Canada's defence and foreign policy priorities may be headed",
+      "caption": "Canada's prime minister just redrew the map of its alliances.\n\nIn a year-end interview with Global News, Prime Minister Mark Carney said Canada's core ally is NATO rather than the United States. He said \"things changed\" in the relationship. The interview also covered the U.S. and artificial intelligence.\n\nWhy it matters: How Ottawa ranks its partners can shape defence spending, trade talks and Canada's ties with its largest neighbour.\n\nSupporters may see a realistic shift, critics may worry about relations with Washington. How do you see it? 🇨🇦\n\nSource: Global News Canada.\n\n#Canada #MarkCarney #NATO #CdnPoli #CanadaNews",
+      "photo_queries": [
+        "Mark Carney",
+        "Parliament Hill Ottawa",
+        "NATO flags"
+      ],
+      "hook": "Carney says Canada's top ally has changed",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "Global News Canada",
+      "link": "https://globalnews.ca/news/12197323/carney-says-nato-greatest-ally/",
+      "story_title": "‘Things changed’: Canada’s ‘core’ ally is NATO, not the U.S., Carney says",
+      "slot": "18:05",
+      "format": "reel",
+      "number": 4,
+      "photo_file": "media/2026-12-18/04-photo.jpg",
+      "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-18/04-feed.jpg",
+      "video": "media/2026-12-18/04-reel.mp4",
+      "image": "media/2026-12-18/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b250b8521c499d60806a862"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:47",
+      "format": "story",
+      "number": 5,
+      "images": [
+        "media/2026-12-18/05-1.jpg",
+        "media/2026-12-18/05-2.jpg"
+      ],
+      "image": "media/2026-12-18/05-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
