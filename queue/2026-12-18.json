@@ -198,11 +198,13 @@
       "slot": "breaking",
       "format": "single",
       "number": 6,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-18/06-photo.jpg",
       "photo_credit": "Photo: Rowanlovescars / CC BY-SA 4.0 / Wikimedia",
       "subjects": [],
-      "image": "media/2026-12-18/06-1.jpg"
+      "image": "media/2026-12-18/06-1.jpg",
+      "permalink": "https://www.instagram.com/p/DhGtW37mbAk/",
+      "posted_at": "2026-12-18T16:22:40.864895-05:00"
     },
     {
       "category": "BREAKING",
@@ -215,12 +217,71 @@
       "slot": "breaking",
       "format": "story",
       "number": 7,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-18/07-1.jpg"
       ],
       "image": "media/2026-12-18/07-1.jpg",
-      "error": "Instagram POST 17841402312734588/media failed: 400 {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://raw.githubusercontent.com/cndbiz/canada-news-instagram-agent/main/media/2026-12-18/07-1.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagr"
+      "error": "Instagram POST 17841402312734588/media failed: 400 {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://raw.githubusercontent.com/cndbiz/canada-news-instagram-agent/main/media/2026-12-18/07-1.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagr",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4055128109124543223",
+      "posted_at": "2026-12-18T16:22:59.499284-05:00"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "swing",
+      "headline": "BlackBerry jumps after its third outlook raise",
+      "hook": "BlackBerry's comeback just got louder",
+      "subline": "",
+      "stat_value": "+8.7%",
+      "stat_label": "BlackBerry today, TSX's top gainer",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "BlackBerry +8.7%",
+          "body": "BlackBerry closed at $18.40, the TSX's top gainer. It blew past third-quarter earnings forecasts and raised its full-year outlook for the third time."
+        },
+        {
+          "title": "A +64.9% three-month run",
+          "body": "The stock is up 21.5% this week and 54.1% this month. Today's close set its three-month high. The three-month low was $11.10."
+        },
+        {
+          "title": "TSX +0.7%",
+          "body": "The TSX closed at 34,779.31. It is up 2.2% this month but down 2.9% over three months. Energy led: Imperial Oil +4.2%, TC Energy +3.3%, Suncor +3.0%. No company news explained it."
+        },
+        {
+          "title": "Miners and Air Canada slip",
+          "body": "Ivanhoe Mines -1.9%, Wheaton Precious Metals -1.0%, Franco-Nevada -1.0%. Air Canada -1.0%. A report found its fee revenues hit record levels in 2025. Is that fair pricing or a squeeze on travellers?"
+        }
+      ],
+      "caption": "BlackBerry is having a moment 📈 Shares rose 8.7% to $18.40 after it beat third-quarter forecasts and raised its outlook again. The TSX gained 0.7%, led by energy. Is this a lasting Canadian tech turnaround or a hot streak? Market data, not financial advice.\n\n#TSX #BlackBerry #CanadianBusiness #StockMarket",
+      "photo_queries": [],
+      "photo_file": "media/2026-12-18/08-photo.jpg",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-18",
+      "name": "BlackBerry",
+      "number": 8,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "BlackBerry",
+          "kind": "brand",
+          "wiki": "BlackBerry Limited",
+          "scene": "cybersecurity software office"
+        }
+      ],
+      "photo_credit": "Photo: Michael Pereira / CC BY-SA 4.0 / Wikimedia",
+      "image": "media/2026-12-18/08-1.jpg",
+      "images": [
+        "media/2026-12-18/08-1.jpg",
+        "media/2026-12-18/08-2.jpg",
+        "media/2026-12-18/08-3.jpg",
+        "media/2026-12-18/08-4.jpg",
+        "media/2026-12-18/08-5.jpg",
+        "media/2026-12-18/08-6.jpg"
+      ]
     }
   ]
 }
