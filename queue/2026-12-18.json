@@ -79,7 +79,8 @@
         "media/2026-12-18/02-8.jpg",
         "media/2026-12-18/02-9.jpg"
       ],
-      "status": "approved"
+      "status": "approved",
+      "error": "Instagram POST 17841402312734588/media_publish failed: 500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A_dsUkEOHa4XS9HWraH3POF\"}}"
     },
     {
       "category": "BUSINESS NEWS",
