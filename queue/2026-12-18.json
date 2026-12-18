@@ -176,6 +176,50 @@
       ],
       "image": "media/2026-12-18/05-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Canada's retail sales fall 1.0% in October",
+      "subline": "Canadians bought less in October, a key signal for retailers and household spending",
+      "caption": "Canadian shoppers pulled back in October, but not as much as economists feared. 🛒\n\nRetail sales fell 1.0% in October, according to new data. The drop came in better than the consensus forecast. Sales volumes also slipped, meaning Canadians bought fewer goods, not just paid lower prices. The loonie rose after the release.\n\nWhy it matters: Retail spending is a key read on household budgets. A drop in volumes points to softer demand for stores and businesses that rely on consumer spending.\n\nAre you spending less this holiday season, or about the same as last year?\n\nSource: Statistics Canada.\n\n#Canada #RetailSales #CanadianEconomy #Loonie #CanadaNews",
+      "photo_queries": [
+        "Toronto Eaton Centre shoppers",
+        "Canadian shopping mall",
+        "retail store checkout"
+      ],
+      "hook": "Canadians bought less in October",
+      "stat_value": "-1.0%",
+      "stat_label": "Change in Canadian retail sales, October",
+      "layout": "breaking",
+      "source": "StreetInsider",
+      "credit": "Statistics Canada",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV3NiS1pSeEtpTjVnZjJxSUxEbnVCY2NVY0hNZE1YQjJaNEpIODlEOXA1X2pFQkcxaXFQNG9aX0o1OGwxYXdqdnJlaHREc3hYWE9RS1d6RHBYX1J4VEl6QW5pQ045a3hPcXhtV2NMdlh2dUdCQURUdWRReS16OUNmcEhIcC1jRzd6bE4yNjdQRExmM29mOVZnZGtRMjROdV9POU04Y3E2X29kdEZfRnBxaW8xNEN0alRoZEZGakVFTTJRMDRxa2wwcFc4N3VuaWxha2c?oc=5",
+      "story_title": "Canada retail sales fall 1.0% in October, beating consensus as volumes slip - StreetInsider",
+      "slot": "breaking",
+      "format": "single",
+      "number": 6,
+      "status": "approved",
+      "photo_file": "media/2026-12-18/06-photo.jpg",
+      "photo_credit": "Photo: Rowanlovescars / CC BY-SA 4.0 / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-18/06-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Canada's retail sales fall 1.0% in October",
+      "subline": "",
+      "caption": "",
+      "source": "StreetInsider",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 7,
+      "status": "approved",
+      "images": [
+        "media/2026-12-18/07-1.jpg"
+      ],
+      "image": "media/2026-12-18/07-1.jpg"
     }
   ]
 }
