@@ -219,7 +219,8 @@
       "images": [
         "media/2026-12-18/07-1.jpg"
       ],
-      "image": "media/2026-12-18/07-1.jpg"
+      "image": "media/2026-12-18/07-1.jpg",
+      "error": "Instagram POST 17841402312734588/media failed: 400 {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://raw.githubusercontent.com/cndbiz/canada-news-instagram-agent/main/media/2026-12-18/07-1.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagr"
     }
   ]
 }
