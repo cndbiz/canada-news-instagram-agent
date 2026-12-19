@@ -1,0 +1,245 @@
+{
+  "day": "2026-12-19",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:01",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-19/01-1.jpg",
+        "media/2026-12-19/01-2.jpg",
+        "media/2026-12-19/01-3.jpg",
+        "media/2026-12-19/01-4.jpg"
+      ],
+      "image": "media/2026-12-19/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Vancouver Whitecaps are MLS Cup champions for the first time",
+      "subline": "A first league title for the Vancouver club, with Laborda scoring the winner against New England",
+      "caption": "Vancouver finally has its MLS Cup. 🏆\n\nThe Whitecaps beat the New England Revolution to win the franchise's first MLS Cup. Laborda scored the goal that decided it. It is a landmark night for the club and for Canadian soccer.\n\nWhy it matters: A Canadian club now holds the top prize in a league dominated by American teams, a big moment for fans and for the growth of the sport here.\n\nWhere does this rank among the great Canadian sports moments you've seen?\n\n@whitecapsfc\n\n#Canada #Whitecaps #MLSCup #VancouverWhitecaps #CanadianSoccer",
+      "photo_queries": [
+        "Vancouver Whitecaps MLS Cup celebration",
+        "BC Place Vancouver soccer",
+        "soccer trophy celebration stadium"
+      ],
+      "hook": "Vancouver just made MLS history",
+      "stat_value": "1st",
+      "stat_label": "MLS Cup in Whitecaps franchise history",
+      "layout": "photo_hero",
+      "source": "thecanadianpressnews.ca",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRjV0anZySm9jakp2MWpJTi1JZ2hQS3B0NDJxSXZJX1lpU2VGWFN2UnpYeDdBdlVEOUk0cU5CellhY3gyN2syMVAyWHpZRHdpVlBPZ2FrSFlYNjZFUzRTQUJpX09ZMm1nQVo3bGVteDhkcWNjcVFuYlVBaEhIYkk5amg3MGozbVF0dnBsdXdVTDdTQTBONDlMbUFJcHVOOGpFYWJFcTk0WGVhTGRTNU5TMVR0OFB4QmhNUzl6RHFHR19XTGxZX0VSUlJaY2Vqem9ULWc0c21tdFFwbjBPd2wwS1Vjc2Q2LWtaMG43ckRERVBoWnQ5TVE5MkFtY0p3VzNTd1RuTQ?oc=5",
+      "story_title": "Laborda scores winner as Whitecaps top Revolution to win franchise's first MLS Cup - thecanadianpressnews.ca",
+      "slot": "08:14",
+      "format": "reel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Vancouver Whitecaps FC",
+          "kind": "brand",
+          "wiki": "Vancouver Whitecaps FC",
+          "scene": "soccer stadium night match"
+        }
+      ],
+      "tags": [
+        "whitecapsfc"
+      ],
+      "photo_file": "media/2026-12-19/02-photo.jpg",
+      "photo_credit": "Photo: Mario Klassen marioklassen / CC0 / Wikimedia",
+      "fallback_image": "media/2026-12-19/02-feed.jpg",
+      "video": "media/2026-12-19/02-reel.mp4",
+      "image": "media/2026-12-19/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b265f0d31ecde23090eea82"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Roots",
+      "headline": "From a 1973 Toronto start to a Canadian staple",
+      "hook": "The beaver logo Canada wears proudly",
+      "wiki": "Roots Canada",
+      "facts": [
+        "Founded in Toronto in 1973 by Michael Budman and Don Green",
+        "Beaver logo debuted in 1985 with Roots' athletic line",
+        "Design centre and leather factory still based in Toronto"
+      ],
+      "slides": [
+        {
+          "title": "Born in Toronto",
+          "body": "Roots began in 1973 in Toronto, Ontario. Founders Michael Budman and Don Green built it into a brand selling clothing, leather bags, footwear and more."
+        },
+        {
+          "title": "The beaver arrives",
+          "body": "Roots adopted its beaver logo in 1985 when it launched its athletic brand. Artists Heather Cooper and Robert Burns created the design back in the 1970s."
+        },
+        {
+          "title": "A logo full of Canada",
+          "body": "The logo shows a beaver, Canada's national animal, perched on tree branches. The name below is set in Cooper, a typeface Oswald Cooper made in 1919."
+        },
+        {
+          "title": "Roots today",
+          "body": "Sold to U.S. private equity firm Searchlight Capital Partners in 2015, Roots is now publicly traded. It reportedly employs about 2,000 people in Canada."
+        }
+      ],
+      "subline": "",
+      "caption": "One beaver, five decades of Canadian style. 🍁\n\n- Founded in Toronto in 1973 by Michael Budman and Don Green\n- Beaver logo launched in 1985 with the athletic line\n- Design centre and leather factory remain in Toronto\n- About 2,000 employees across Canada\n\nWhat's your go-to Roots piece: the sweatpants, a leather bag or something else?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@roots\n\n#Canada #CanadianIcons #RootsCanada #CanadianBrands #MadeInCanada",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Roots_Canada",
+      "story_title": "Roots",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "11:53",
+      "format": "carousel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Roots",
+          "kind": "brand",
+          "wiki": "Roots Canada",
+          "scene": "leather workshop crafting bags"
+        }
+      ],
+      "tags": [
+        "roots"
+      ],
+      "photo_file": "media/2026-12-19/03-photo.jpg",
+      "photo_credit": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine / CC0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-19/03-1.jpg",
+      "images": [
+        "media/2026-12-19/03-1.jpg",
+        "media/2026-12-19/03-2.jpg",
+        "media/2026-12-19/03-3.jpg",
+        "media/2026-12-19/03-4.jpg",
+        "media/2026-12-19/03-5.jpg",
+        "media/2026-12-19/03-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Macklem warns payment systems could be down for days",
+      "subline": "Card and digital payments could fail for days, so households are told to plan ahead",
+      "caption": "Canada's top central banker has a blunt message: be prepared.\n\nBank of Canada Governor Tiff Macklem warned that payment systems could go down for days. His warning echoes Prime Minister Mark Carney, who has said urban centres and other areas could be cut off for a period of time.\n\nWhy it matters: If payments go offline for days, households and businesses may struggle to buy, sell or get paid, so contingency plans matter.\n\nIs this a sensible warning, or does it go too far? Would you be ready?\n\nSource: Bank of Canada.\n\n#Canada #BankOfCanada #TiffMacklem #CanadaNews #CanadianEconomy",
+      "photo_queries": [
+        "Tiff Macklem",
+        "Bank of Canada building Ottawa",
+        "payment terminal card tap"
+      ],
+      "hook": "What if you couldn't pay for days?",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "Bank of Canada",
+      "link": "https://globalnews.ca/news/12198880/tiff-macklem-canada-banking-system-cyberattack-risk/",
+      "story_title": "Macklem says payment systems could go down for days: ‘Be prepared’",
+      "slot": "16:05",
+      "format": "single",
+      "number": 4,
+      "photo_file": "media/2026-12-19/04-photo.jpg",
+      "photo_credit": "Photo: Bank of Canada - Banque du Canada / CC BY 2.0 / Wikimedia",
+      "image": "media/2026-12-19/04-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Softer inflation pushes the loonie to a second weekly drop",
+      "subline": "A weaker loonie means Canadian dollars stretch less when buying in other currencies",
+      "caption": "Inflation cooled. The loonie paid the price.\n\nSofter Canadian inflation data sent the Canadian dollar lower for a second straight week. Markets reacted as cooler price growth shifted expectations for the economy.\n\nWhy it matters: Slower inflation can ease pressure on household budgets, while a weaker loonie means Canadian dollars buy less in foreign currencies.\n\nWhich matters more to you right now: cooler inflation or a stronger loonie?\n\n#Canada #Loonie #CanadianInflation #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Canadian loonie coin",
+        "Canadian dollar currency",
+        "grocery store checkout Canada"
+      ],
+      "hook": "Cooler inflation, weaker loonie: here's the trade-off",
+      "stat_value": "2",
+      "stat_label": "straight weekly losses for the loonie",
+      "layout": "split",
+      "source": "FXStreet",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2lMcnVSR2VsZzB4cGFEYTMycjNhZU9LY0hLSHVQWWFwVUdBTGxsbm96WHh2RnU1MmhIOVMybjVSU1NoX3VxUzRnX05RcjlsTzBhX3ZvZm9BVjMzNEpmMWtLRUczXzAxbmVNSGpYNVd5bERWWWkyMEUya2dyRUZmeW9xT253TWNydnZNZ05jMGo4elpEdFhCQTl4emhoQmxuRUlfRl9fMkRRRkxQQlE?oc=5",
+      "story_title": "Softer Canadian inflation sends the Loonie to a second weekly fall - FXStreet",
+      "slot": "18:42",
+      "format": "reel",
+      "number": 5,
+      "photo_file": "media/2026-12-19/05-photo.jpg",
+      "photo_credit": "Photo: PascalHD / CC BY-SA 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-19/05-feed.jpg",
+      "video": "media/2026-12-19/05-reel.mp4",
+      "image": "media/2026-12-19/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b265f13d3b90ec6190f4342"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "WestJet CEO says federal aid gives rival airlines an unfair edge",
+      "subline": "The dispute over aid could shape fares, routes and competition in Canadian air travel",
+      "caption": "WestJet's CEO says government money is tilting the skies. ✈️\n\nAlexis von Hoensbroech argues that federal bailout loans let competing airlines add flights at cheaper prices. He says that is pushing down the market and creating an unfair advantage. Supporters of the aid would point to its role in keeping carriers flying.\n\nWhy it matters: How Ottawa supports airlines can affect ticket prices, route choices and competition for Canadian travellers.\n\nShould governments help struggling airlines, or does it distort the market? Where do you stand?\n\n@westjet\n\nSource: Globe and Mail Business.\n\n#Canada #WestJet #CanadianAirlines #AirTravel #CanadianBusiness",
+      "photo_queries": [
+        "WestJet Alexis von Hoensbroech",
+        "WestJet airplane Calgary airport",
+        "airport departures board Canada"
+      ],
+      "hook": "Are bailouts reshaping Canada's airfares?",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Globe and Mail Business",
+      "credit": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/article-westjet-alexis-von-hoensbroech-federal-aid-porter-transat/",
+      "story_title": "Federal aid grants unfair advantage to competing airlines, WestJet CEO asserts",
+      "slot": "21:01",
+      "format": "reel",
+      "number": 6,
+      "subjects": [
+        {
+          "name": "WestJet",
+          "kind": "brand",
+          "wiki": "WestJet",
+          "scene": "airplane taking off runway"
+        }
+      ],
+      "tags": [
+        "westjet"
+      ],
+      "photo_file": "media/2026-12-19/06-photo.jpg",
+      "photo_credit": "Photo: Photographer: Michèle Pauty Current copyright holder: Peter  / CC BY-SA 4.0 / Wikimedia",
+      "fallback_image": "media/2026-12-19/06-feed.jpg",
+      "video": "media/2026-12-19/06-reel.mp4",
+      "image": "media/2026-12-19/06-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b265f1742cfca8abd049ab3"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:21",
+      "format": "story",
+      "number": 7,
+      "images": [
+        "media/2026-12-19/07-1.jpg",
+        "media/2026-12-19/07-2.jpg"
+      ],
+      "image": "media/2026-12-19/07-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
