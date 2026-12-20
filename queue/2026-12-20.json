@@ -1,0 +1,202 @@
+{
+  "day": "2026-12-20",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:51",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-20/01-1.jpg",
+        "media/2026-12-20/01-2.jpg",
+        "media/2026-12-20/01-3.jpg",
+        "media/2026-12-20/01-4.jpg"
+      ],
+      "image": "media/2026-12-20/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Sidney Crosby",
+      "headline": "From Halifax rinks to NHL legend status",
+      "hook": "Halifax's kid who rewrote NHL history",
+      "wiki": "Sidney Crosby",
+      "facts": [
+        "Picked first overall by Pittsburgh in the 2005 NHL draft",
+        "Youngest NHL player to hit 100 points: 18 years, 253 days",
+        "Won the Art Ross Trophy with 120 points in his second season"
+      ],
+      "slides": [
+        {
+          "title": "Born and raised in Halifax",
+          "body": "Sidney Crosby was born on August 7, 1987, and grew up in Halifax. Long before the NHL, he was one of the most celebrated hockey prospects the game had ever seen."
+        },
+        {
+          "title": "Junior star in Rimouski",
+          "body": "In two seasons with the Rimouski Océanic, he piled up awards and led the club to the 2005 Memorial Cup final. His number 87 was retired in 2019, and the QMJHL's top rookie award now bears his name."
+        },
+        {
+          "title": "'Sid the Kid' arrives",
+          "body": "Pittsburgh drafted him first overall in 2005. As a rookie he posted 102 points, becoming the youngest player ever to reach 100 in a season. In year two, he led the league with 120 points to win the Art Ross."
+        },
+        {
+          "title": "Captain and all-time great",
+          "body": "Today Crosby is the centre and captain of the Pittsburgh Penguins. Nicknamed 'The Next One,' he is widely regarded as one of the greatest hockey players of all time."
+        }
+      ],
+      "subline": "",
+      "caption": "From Halifax to the top of the hockey world. 🏒\n\nSidney Crosby was one of the most hyped prospects in hockey history, and he delivered.\n• Led Rimouski to the 2005 Memorial Cup final\n• Drafted first overall by Pittsburgh in 2005\n• Youngest player ever to score 100 points in an NHL season\n• Art Ross Trophy winner with 120 points in his second year\n\nWhat's your favourite Sidney Crosby moment? Tell us below. 🇨🇦\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@87foundation\n\n#Canada #CanadianIcons #SidneyCrosby #Halifax #PittsburghPenguins",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Sidney_Crosby",
+      "story_title": "Sidney Crosby",
+      "subject_kind": "person",
+      "slot": "13:43",
+      "format": "carousel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Sidney Crosby",
+          "kind": "person",
+          "wiki": "Sidney Crosby",
+          "scene": "ice hockey game arena"
+        }
+      ],
+      "tags": [
+        "87foundation"
+      ],
+      "photo_file": "media/2026-12-20/02-photo.jpg",
+      "photo_credit": "Photo: Michael Miller / CC BY-SA 4.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-20/02-1.jpg",
+      "images": [
+        "media/2026-12-20/02-1.jpg",
+        "media/2026-12-20/02-2.jpg",
+        "media/2026-12-20/02-3.jpg",
+        "media/2026-12-20/02-4.jpg",
+        "media/2026-12-20/02-5.jpg",
+        "media/2026-12-20/02-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Cyberattack on Alberta government affects about 350,000 people",
+      "subline": "Albertans' personal details may be among the data exposed in a breached government test system",
+      "caption": "About 350,000 people caught up in one breach. 🔐\n\nA cyberattack on the Alberta government has affected roughly 350,000 people. Premier Danielle Smith told Global News on Saturday that the breached system was used for testing. She said it held a mix of real and fictitious information, which the province is now sorting through.\n\nWhy it matters: If you have dealt with the Alberta government, your personal details could be part of the exposed data. Watch for official notices and be careful with unexpected calls or emails.\n\nHow much do you trust governments to keep your personal data safe?\n\n#Canada #Alberta #Cybersecurity #DataBreach #CanadaNews",
+      "photo_queries": [
+        "Danielle Smith",
+        "Alberta Legislature Building Edmonton",
+        "cybersecurity laptop screen code"
+      ],
+      "hook": "350,000 people hit by Alberta cyberattack",
+      "stat_value": "350K",
+      "stat_label": "People affected by the Alberta breach",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
+      "story_title": "Approximately 350K people impacted by cyberattack on Alberta government",
+      "slot": "15:47",
+      "format": "reel",
+      "number": 3,
+      "subjects": [],
+      "photo_file": "media/2026-12-20/03-photo.jpg",
+      "photo_credit": "Photo: Manning Centre c/o: Jake Wright / CC BY 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-20/03-feed.jpg",
+      "video": "media/2026-12-20/03-reel.mp4",
+      "image": "media/2026-12-20/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b27b085e7ba3a3ba70539b3"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Carney defends federal support for automaker Stellantis",
+      "subline": "Public money is backing a major auto employer, with no promise on the outcome",
+      "caption": "Ottawa bet on Stellantis. The PM admits nothing is certain.\n\nPrime Minister Mark Carney is defending the federal bailout of automaker Stellantis. He acknowledged there are no guarantees in the economy. The deal has drawn scrutiny over whether the support will pay off.\n\nWhy it matters: Bailouts use taxpayer dollars, and the outcome affects auto workers, suppliers and communities tied to the industry.\n\nShould Ottawa step in to support automakers, or leave it to the market? Where do you stand?\n\n@stellantis_official\n\n#Canada #Stellantis #MarkCarney #CanadianAutoIndustry #CdnPoli",
+      "photo_queries": [
+        "Mark Carney",
+        "Stellantis Windsor Assembly Plant",
+        "car assembly line workers"
+      ],
+      "hook": "Ottawa backed Stellantis, with no guarantees",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "BNN Bloomberg",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1AxR2RjTThtSWpYT09raGhtQVphcE9DbmVQdlVqMlFsUi1SRmY4OElqMzZuOHFMZ3VPZVdfLS1tbXBDQWN5WTZINGd4NDFmRDA5N1BrSjBhZ3pNbWc0VEl2NDhBSzdwTEZfaUtseDNtNHlKSTk0a1VPeHR2bTlrd2c1NGwwLUlMaEhoOTU1R25MbEVlclc1Uk5KV0VYbGkzS2UzbFNFS01CY1FJRzQ3cFkxbFRlWEtUaFRIZjZLZENQOU9Kb0llMVMyN2lWWWttU1IwQQ?oc=5",
+      "story_title": "‘There are not guarantees in the economy’: PM Carney defends Stellantis bailout - BNN Bloomberg",
+      "slot": "18:07",
+      "format": "reel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "Stellantis",
+          "kind": "brand",
+          "wiki": "Stellantis",
+          "scene": "car assembly line factory"
+        }
+      ],
+      "tags": [
+        "stellantis_official"
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-20/04-feed.jpg",
+      "video": "media/2026-12-20/04-reel.mp4",
+      "image": "media/2026-12-20/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b27b08964cfaf5e3e0f1c43"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Canadian home sales and prices fell in November",
+      "subline": "Higher interest rates are cooling sales and prices for buyers and sellers across Canada",
+      "caption": "Canada's housing market cooled again in November. 🏠\n\nHome sales and prices both declined across the country last month. The drop is being linked to rising interest rates, which are making borrowing more expensive and weighing on demand.\n\nWhy it matters: Buyers face higher borrowing costs but softer prices, while sellers may need to adjust expectations and current owners could see their home values ease.\n\nIs this a window for buyers, or a warning sign for the market?\n\n#Canada #CanadianRealEstate #HousingMarket #InterestRates #CanadianEconomy",
+      "photo_queries": [
+        "Toronto houses for sale sign",
+        "Canadian suburban homes neighbourhood"
+      ],
+      "hook": "Rising rates just cooled Canada's housing market",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "PropNewsTime",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT3dHMFNQbUE3YzRlRThkNFlJYmQwYU9OM0lLYXZvRjhDOW8yT3NKRm9ia1BHaHhWMER5TEFtU0RoaWU5WEFGcDlNRVlYbEFrLXVqZTlIUnFNNUFYUlZRc2J2UXZiM3gtX1ZmNkJIcnlWRTk1S2dVNEppcXZHTnZIazc1U29JNlN2dDdJLWQ4UEJHS2VmdHJqOTNTUjEtdmt4ZVB0TzdFdjdYWjV0Wlc2ZW03NVZaSENiXzhIMXdfTG12MjZFaTg5eW1IQXRaaUV5Wm56OVZqOHh0eGtVenc?oc=5",
+      "story_title": "Canadian home sales and prices decline in November as interest rate increases weigh on market - PropNewsTime",
+      "slot": "20:28",
+      "format": "single",
+      "number": 5,
+      "photo_file": "media/2026-12-20/05-photo.jpg",
+      "photo_credit": "Photo: Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia",
+      "image": "media/2026-12-20/05-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:10",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-20/06-1.jpg",
+        "media/2026-12-20/06-2.jpg"
+      ],
+      "image": "media/2026-12-20/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
