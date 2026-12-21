@@ -152,7 +152,7 @@
       "number": 5,
       "slot": "16:30",
       "format": "carousel",
-      "status": "approved",
+      "status": "posted",
       "subjects": [
         {
           "name": "BlackBerry",
@@ -177,7 +177,9 @@
         "media/2026-12-21/05-5.jpg",
         "media/2026-12-21/05-6.jpg",
         "media/2026-12-21/05-7.jpg"
-      ]
+      ],
+      "permalink": "https://www.instagram.com/p/DhOjPMLmi22/",
+      "posted_at": "2026-12-21T17:28:13.455682-05:00"
     }
   ]
 }
