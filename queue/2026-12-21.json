@@ -110,6 +110,74 @@
       ],
       "image": "media/2026-12-21/04-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "movers",
+      "headline": "BlackBerry and Shopify lead the TSX as Teck slides",
+      "hook": "BlackBerry just closed at its three-month high",
+      "subline": "",
+      "stat_value": "+4.7%",
+      "stat_label": "BlackBerry today, TSX's top gainer",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "TSX +0.5%",
+          "body": "The S&P/TSX Composite closed at 34,956.56, up +0.5%. It's up +1.6% this week and +5.3% this month, but still -2.9% over three months."
+        },
+        {
+          "title": "BlackBerry +4.7%",
+          "body": "BlackBerry closed at $19.27, its three-month high. It's up +25.2% this week and +73.6% this month. No company news explained the move."
+        },
+        {
+          "title": "Shopify +4.4%",
+          "body": "Shopify closed at $249.51 and is up +40.9% this month. Air Canada (+2.1%) and CPKC (+1.9%) also gained. Headlines noted Air Canada's record $3.8B in 2025 ancillary revenue."
+        },
+        {
+          "title": "Teck -5.3%",
+          "body": "Teck fell to $72.14 and is down -23.0% over three months. No company news explained the move. Lundin Mining (-1.3%) and Cameco (-1.1%) also slipped."
+        },
+        {
+          "title": "Canopy Growth -4.8%",
+          "body": "Canopy Growth closed at $0.60, its three-month low, and is down -53.9% over three months. Constellation Software fell -2.4% to $2,798.49. No company news explained either move."
+        }
+      ],
+      "caption": "Canadian tech had the spotlight today 📈 BlackBerry rose +4.7% to a three-month high, and Shopify added +4.4%. Teck led the decliners at -5.3%, with other miners also slipping. Is this a lasting tech comeback, or just a short-term swing? Which move surprised you most?\n\nMarket data, not financial advice.\n\n#TSX #CanadianBusiness #StockMarket #CanadianStocks",
+      "photo_queries": [],
+      "photo_file": "media/2026-12-21/05-photo.jpg",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-21",
+      "name": "TSX movers",
+      "number": 5,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "BlackBerry",
+          "kind": "brand",
+          "wiki": "BlackBerry Limited",
+          "scene": "cybersecurity software office"
+        },
+        {
+          "name": "Shopify",
+          "kind": "brand",
+          "wiki": "Shopify",
+          "scene": "online store checkout on laptop"
+        }
+      ],
+      "photo_credit": "Photo: Michael Pereira / CC BY-SA 4.0 / Wikimedia",
+      "image": "media/2026-12-21/05-1.jpg",
+      "images": [
+        "media/2026-12-21/05-1.jpg",
+        "media/2026-12-21/05-2.jpg",
+        "media/2026-12-21/05-3.jpg",
+        "media/2026-12-21/05-4.jpg",
+        "media/2026-12-21/05-5.jpg",
+        "media/2026-12-21/05-6.jpg",
+        "media/2026-12-21/05-7.jpg"
+      ]
     }
   ]
 }
