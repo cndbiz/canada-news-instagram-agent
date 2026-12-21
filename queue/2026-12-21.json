@@ -1,0 +1,107 @@
+{
+  "day": "2026-12-21",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:50",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-21/01-1.jpg",
+        "media/2026-12-21/01-2.jpg",
+        "media/2026-12-21/01-3.jpg"
+      ],
+      "image": "media/2026-12-21/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Loblaw says El Niño is already pushing up grocery costs",
+      "subline": "Rice now costs 22.7% more than a year ago, a staple in many household grocery budgets",
+      "caption": "Rice is up 22.7% in a year, and Canada's biggest grocer points to the weather. 🍚\n\nLoblaw's latest Food Inflation Report says the El Niño climate pattern is already affecting what Canadians pay for groceries. Rice stands out, with prices up 22.7% compared with a year ago. The grocer flags weather as a growing factor in food costs.\n\nWhy it matters: Households that rely on staples like rice may see grocery bills rise. Food businesses and restaurants that buy these goods may face higher input costs.\n\nHave you noticed higher prices on staples at your grocery store lately? Which items stand out to you?\n\nSource: Loblaw.\n\n#Canada #GroceryPrices #Loblaw #FoodInflation #CanadaNews",
+      "photo_queries": [
+        "Loblaws grocery store Canada",
+        "rice bags grocery shelf",
+        "grocery shopping cart Canada"
+      ],
+      "hook": "Your rice costs a lot more this year",
+      "stat_value": "22.7%",
+      "stat_label": "Rise in rice prices year over year",
+      "layout": "stat",
+      "source": "kalkine.ca",
+      "credit": "Loblaw",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS1IxNEozREZvdVZBNEM2akg3N0JGNno3M3BfTW5VaGJVUG5wTng2RnJ6enRzWEVadEtRSk5VX1g3YVBtS0xUSl91VHVVOUhTVjNWMjZSMGxROU5FdUhhNzZEMDdZVnMzeXJFeXl5RUNzaWc2a1k2eDlKeEVGNDlMTllDQWxBOTJDdmZMRHlnNGtOVHhyMXhFaE9vTEN1N2QzM19xZEZyeUV0VDBBTXlsRGtTZllQU1ZwVkw0UVBmT0p1N0FIeTFScXBpdy12bUFSRmQ2dFZzSmJGWXB3TFE4MlY2NG4xcnJXenRyNlEybFBuc1U1U21QSU00OWFJUQ?oc=5",
+      "story_title": "Loblaw Companies Limited (TSX:L) Food Inflation Report says El Nino is already affecting grocery costs, with rice prices up 22.7% year over year - kalkine.ca",
+      "slot": "11:19",
+      "format": "reel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Loblaw Companies",
+          "kind": "brand",
+          "wiki": "Loblaw Companies",
+          "scene": "grocery store aisle rice bags"
+        }
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-21/02-feed.jpg",
+      "video": "media/2026-12-21/02-reel.mp4",
+      "image": "media/2026-12-21/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b28ffe384e12c04ff03fd03"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Ottawa wants Canadians to keep some cash on hand",
+      "subline": "Federal advice: keep a little cash, print emergency contacts and pick a family meeting spot",
+      "caption": "Ottawa is asking Canadians to prepare for a cyberattack the old-fashioned way. 💵\n\nAs part of its cybersecurity guidance, the federal government recommends people keep a small amount of cash at home. It also suggests printing emergency contact details and agreeing on family meeting locations. Some Canadians say they are ambivalent about the warnings.\n\nWhy it matters: If digital payments or online services go down, households and small businesses without cash or offline backups could struggle to pay for basics or reach family.\n\nIs this sensible planning or more caution than needed? Do you keep cash at home?\n\nSource: Government of Canada.\n\n#Canada #Cybersecurity #EmergencyPreparedness #Ottawa #CanadaNews",
+      "photo_queries": [
+        "Parliament Hill Ottawa",
+        "Canadian cash banknotes",
+        "emergency kit at home"
+      ],
+      "hook": "Why Ottawa wants cash in your drawer",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Global News Canada",
+      "credit": "Government of Canada",
+      "link": "https://globalnews.ca/news/12200462/canada-cybersecurity-warnings-reaction/",
+      "story_title": "Some Canadians ambivalent over Ottawa’s cybersecurity warnings",
+      "slot": "13:34",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-21/03-photo.jpg",
+      "photo_credit": "Photo: Saffron Blaze / CC BY-SA 3.0 / Wikimedia",
+      "fallback_image": "media/2026-12-21/03-feed.jpg",
+      "video": "media/2026-12-21/03-reel.mp4",
+      "image": "media/2026-12-21/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b28ffea718e19fa240da1b2"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:26",
+      "format": "story",
+      "number": 4,
+      "images": [
+        "media/2026-12-21/04-1.jpg",
+        "media/2026-12-21/04-2.jpg"
+      ],
+      "image": "media/2026-12-21/04-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
