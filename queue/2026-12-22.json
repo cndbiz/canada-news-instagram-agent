@@ -1,0 +1,242 @@
+{
+  "day": "2026-12-22",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:21",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-22/01-1.jpg",
+        "media/2026-12-22/01-2.jpg",
+        "media/2026-12-22/01-3.jpg",
+        "media/2026-12-22/01-4.jpg"
+      ],
+      "image": "media/2026-12-22/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Canada's inflation rate climbs to 3% as gas prices bounce back",
+      "subline": "Higher prices at the pump are pushing up the overall cost of living again",
+      "caption": "Inflation just hit 3% in Canada, and the gas pump is a big reason why. ⛽\n\nCanada's annual inflation rate rose to 3%. A rebound in gasoline prices drove much of the increase. That puts price growth back at the top of the Bank of Canada's 1% to 3% target range.\n\nWhy it matters: When fuel costs climb, households pay more to commute and businesses pay more to move goods. Those costs can show up in other prices too.\n\nAre you feeling the higher prices in your monthly budget, or has it levelled off for you?\n\nSource: Statistics Canada.\n\n#Canada #CanadaInflation #CostOfLiving #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Canadian gas station price sign",
+        "Canada grocery store shopping",
+        "gas pump fuel nozzle"
+      ],
+      "hook": "Gas prices just pushed inflation back up",
+      "stat_value": "3%",
+      "stat_label": "Canada's annual inflation rate",
+      "layout": "stat",
+      "source": "EnergyNow",
+      "credit": "Statistics Canada",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSTdQZmltNl90NVVWTlhySUVzandmNVhrZUZqckZUTWgxTWljdWpZTHh2b2dMYlgyOXlfb2J4SHVkdk12eXpYcHpGb243U2N2LXByTFpkcjlRZHk2S3JXbGl6MFdjLVRUb09PZ0tlZThJaFhwTGU4OTZIWTBMTE8tY0E1NTZER0xfTEFyT1M5MA?oc=5",
+      "story_title": "Gasoline Price Rebound Pushes Canada Inflation Rate to 3% - EnergyNow",
+      "slot": "08:35",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "media/2026-12-22/02-photo.jpg",
+      "photo_credit": "Photo: Wilfredo Rodríguez (Wilfredor) / CC0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-22/02-feed.jpg",
+      "video": "media/2026-12-22/02-reel.mp4",
+      "image": "media/2026-12-22/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2a517a46ae9eb36c0e3fe2"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Canadian Tire",
+      "headline": "From gas bars to banking, one Toronto-based giant",
+      "hook": "More than tires: a Canadian retail empire",
+      "wiki": "Canadian Tire",
+      "facts": [
+        "Headquartered at Canada Square in Toronto, Ontario",
+        "Owns Mark's, Sport Chek, PartSource and Sherwood Hockey",
+        "Owns the former Hudson's Bay Company IP as of 2025"
+      ],
+      "slides": [
+        {
+          "title": "Rooted in Toronto",
+          "body": "Canadian Tire Corporation, Limited is based at Canada Square in Toronto. From there, it runs one of the most recognizable retail names in the country."
+        },
+        {
+          "title": "More than a store",
+          "body": "Beyond its department stores, the company runs gas stations under Canadian Tire Petroleum and offers financial services through Canadian Tire Bank."
+        },
+        {
+          "title": "A family of brands",
+          "body": "Mark's, PartSource, Sport Chek, Sports Experts and Sherwood Hockey all sit under its umbrella, along with the Canadian operations of Party City and Petco."
+        },
+        {
+          "title": "Big moves",
+          "body": "It bought Norwegian apparel brand Helly Hansen in 2018 and sold it in 2025. As of 2025, it also owns the intellectual property of the former Hudson's Bay Company."
+        }
+      ],
+      "subline": "",
+      "caption": "Canadian Tire is a lot bigger than the name suggests. 🇨🇦\n\n- Department stores, gas stations and a bank, all under one roof\n- Owner of Mark's, Sport Chek, PartSource, Sports Experts and Sherwood Hockey\n- Runs the Canadian operations of Party City and Petco\n- Owns the former Hudson's Bay Company's intellectual property as of 2025\n\nWhat's the one thing you always end up buying at Canadian Tire?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@canadiantire\n\n#Canada #CanadianIcons #CanadianTire #CanadianRetail #CanadianBusiness",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Canadian_Tire",
+      "story_title": "Canadian Tire",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "12:33",
+      "format": "carousel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Canadian Tire",
+          "kind": "brand",
+          "wiki": "Canadian Tire",
+          "scene": "hardware store aisle"
+        }
+      ],
+      "tags": [
+        "canadiantire"
+      ],
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-22/03-1.jpg",
+      "images": [
+        "media/2026-12-22/03-1.jpg",
+        "media/2026-12-22/03-2.jpg",
+        "media/2026-12-22/03-3.jpg",
+        "media/2026-12-22/03-4.jpg",
+        "media/2026-12-22/03-5.jpg",
+        "media/2026-12-22/03-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "OpenAI is opening a Toronto office with room for about 100 people",
+      "subline": "New AI jobs could open up in Toronto as the ChatGPT maker plans a hiring push",
+      "caption": "The company behind ChatGPT is setting up shop in Toronto. 🇨🇦\n\nOpenAI has secured office space in the city for roughly 100 people. The move is part of a wider push to grow its presence in Canada. A hiring drive is planned.\n\nWhy it matters: Tech professionals in Toronto could see new job openings at one of the world's best-known AI firms, adding to competition for local AI talent.\n\nIs this a win for Canada's tech scene, or does it make it harder for Canadian startups to hold on to talent?\n\n@openai\n\nSource: Globe and Mail Business.\n\n#Canada #OpenAI #TorontoTech #ArtificialIntelligence #CanadianBusiness",
+      "photo_queries": [
+        "Toronto financial district skyline",
+        "Toronto office tower",
+        "modern tech office workspace"
+      ],
+      "hook": "ChatGPT's maker is hiring in Toronto",
+      "stat_value": "100",
+      "stat_label": "People the new Toronto office can hold",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
+      "story_title": "OpenAI setting up office in Toronto, planning hiring push",
+      "slot": "15:20",
+      "format": "single",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "OpenAI",
+          "kind": "brand",
+          "wiki": "OpenAI",
+          "scene": "modern tech office workspace"
+        }
+      ],
+      "tags": [
+        "openai"
+      ],
+      "photo_file": "media/2026-12-22/04-photo.jpg",
+      "photo_credit": "Photo: Coolcaesar / CC BY 4.0 / Wikimedia",
+      "image": "media/2026-12-22/04-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "U.S. clears sale of Black Hawk helicopters to Canada",
+      "subline": "A $1.8B military purchase moves a step closer, though no final contract is signed yet",
+      "caption": "Washington has given the green light, but the deal isn't done yet.\n\nThe U.S. has approved the sale of UH-60M Black Hawk helicopters to Canada as part of a package worth $1.8 billion. The aircraft are built by Sikorsky, a Lockheed Martin division. Approval clears the way to proceed, but it is not a final contract.\n\nWhy it matters: This is a major defence purchase that would be paid for with public money, and the final terms still have to be negotiated.\n\nShould Canada be buying more military equipment from the U.S., or looking elsewhere? Where do you stand?\n\n#Canada #CanadianForces #BlackHawk #CanadaDefence #CanadaPolitics",
+      "photo_queries": [
+        "UH-60M Black Hawk helicopter",
+        "Royal Canadian Air Force helicopter",
+        "military helicopter flying"
+      ],
+      "hook": "A $1.8B helicopter deal just cleared Washington",
+      "stat_value": "$1.8B",
+      "stat_label": "Value of the approved helicopter package",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12201753/us-black-hawk-helicopter-sale-canada-approval/",
+      "story_title": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
+      "slot": "18:25",
+      "format": "reel",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Sikorsky",
+          "kind": "brand",
+          "wiki": "Sikorsky Aircraft",
+          "scene": "military helicopter flying"
+        }
+      ],
+      "photo_file": "media/2026-12-22/05-photo.jpg",
+      "photo_credit": "Photo: Keikei1410 / CC BY-SA 4.0 / Wikimedia",
+      "fallback_image": "media/2026-12-22/05-feed.jpg",
+      "video": "media/2026-12-22/05-reel.mp4",
+      "image": "media/2026-12-22/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2a517e21c7da26e00cf233"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Ottawa adds $200M to keep quantum companies in Canada",
+      "subline": "Quantum firms from the first phase can apply for new federal support early next year",
+      "caption": "Ottawa is spending another $200 million to stop Canada's quantum companies from leaving.\n\nThe federal government announced a top-up to its Quantum Champions Program. The second phase kicks off in 2027. Companies that took part in the first phase will be invited to apply early next year.\n\nWhy it matters: Quantum startups and their workers could gain new funding to grow here, while taxpayers fund the effort to keep the sector at home.\n\nSupporters see it as protecting a strategic industry. Others question government funding for private firms. What's your view?\n\nSource: Government of Canada.\n\n#Canada #QuantumComputing #CanadianTech #Ottawa #CanadaNews",
+      "photo_queries": [
+        "Parliament Hill Ottawa",
+        "quantum computer lab",
+        "Canadian technology research lab"
+      ],
+      "hook": "Ottawa's $200M bet on keeping quantum here",
+      "stat_value": "$200M",
+      "stat_label": "New federal money for quantum champions",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Government of Canada",
+      "link": "https://www.theglobeandmail.com/business/technology/article-ottawa-pledges-200-million-canadian-quantum-champions-program/",
+      "story_title": "Ottawa pledges additional $200-million to keep quantum computing companies in Canada",
+      "slot": "21:17",
+      "format": "reel",
+      "number": 6,
+      "photo_file": "media/2026-12-22/06-photo.jpg",
+      "photo_credit": "Photo: 奔流沙 / CC BY-SA 3.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-22/06-feed.jpg",
+      "video": "media/2026-12-22/06-reel.mp4",
+      "image": "media/2026-12-22/06-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2a51837af0ea1d5c093f53"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:37",
+      "format": "story",
+      "number": 7,
+      "images": [
+        "media/2026-12-22/07-1.jpg",
+        "media/2026-12-22/07-2.jpg"
+      ],
+      "image": "media/2026-12-22/07-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
