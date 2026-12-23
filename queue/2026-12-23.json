@@ -191,6 +191,67 @@
       "image": "media/2026-12-23/07-1.jpg",
       "permalink": "https://www.instagram.com/stories/canadianbusiness/4058660171253716785",
       "posted_at": "2026-12-23T13:20:26.058477-05:00"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "movers",
+      "headline": "TSX climbs 0.9% as Celestica drops 6.5%",
+      "hook": "The TSX rallied, but one tech name slid",
+      "subline": "",
+      "stat_value": "+0.9%",
+      "stat_label": "S&P/TSX Composite today, closing at 35,274.84",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "TSX +0.9%",
+          "body": "The S&P/TSX Composite closed at 35,274.84, up 0.9%. It's up 3.1% this week and 3.5% this month, but still down 1.3% over three months."
+        },
+        {
+          "title": "goeasy +3.4%, Teck +3.2%",
+          "body": "goeasy led gainers, closing at $39.94. Teck rose to $69.85 but is still down 25.8% over three months. No company news explained either move."
+        },
+        {
+          "title": "Shopify +2.7%",
+          "body": "Shopify closed at $256.16, its three-month high, and is up 32.8% this month. A Visa report shows online holiday shopping soaring, but no company news explained the move."
+        },
+        {
+          "title": "CPKC +2.4%",
+          "body": "CPKC closed at $133.18. In the news: CN and CPKC exceeded Ottawa's revenue limit for grain movements in a record crop year. Should the cap hold firm in a record year? Opinions differ."
+        },
+        {
+          "title": "Celestica -6.5%",
+          "body": "Celestica was the top decliner at $327.32, though still up 11.5% this week. Canopy Growth fell 3.3% to $0.58, its three-month low. No company news explained the moves."
+        }
+      ],
+      "caption": "The TSX climbed, but not everyone joined the rally. 📈 The S&P/TSX Composite rose 0.9% to 35,274.84, capping a 3.1% week. goeasy and Teck led the gainers, while Celestica fell 6.5%. CPKC rose as the railways' grain revenue cap made headlines. Which move surprised you most today?\n\nMarket data, not financial advice.\n\n#TSX #CanadianBusiness #StockMarket #CanadianStocks",
+      "photo_queries": [],
+      "photo_file": "",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-23",
+      "name": "TSX movers",
+      "number": 8,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "Celestica",
+          "kind": "brand",
+          "wiki": "Celestica",
+          "scene": "electronics manufacturing circuit board assembly"
+        }
+      ],
+      "image": "media/2026-12-23/08-1.jpg",
+      "images": [
+        "media/2026-12-23/08-1.jpg",
+        "media/2026-12-23/08-2.jpg",
+        "media/2026-12-23/08-3.jpg",
+        "media/2026-12-23/08-4.jpg",
+        "media/2026-12-23/08-5.jpg",
+        "media/2026-12-23/08-6.jpg",
+        "media/2026-12-23/08-7.jpg"
+      ]
     }
   ]
 }
