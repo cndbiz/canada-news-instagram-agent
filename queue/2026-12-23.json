@@ -90,7 +90,10 @@
       "fallback_image": "media/2026-12-23/03-feed.jpg",
       "video": "media/2026-12-23/03-reel.mp4",
       "image": "media/2026-12-23/03-reel.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "Reel via Onlypult (6b2c5c514a5574bedf0d0b12)",
+      "permalink": "https://www.instagram.com/reel/DhT1bMeTPjz/",
+      "posted_at": "2026-12-23T18:43:52.622536-05:00"
     },
     {
       "category": "CANADIAN BRANDS",
