@@ -162,11 +162,13 @@
       "slot": "breaking",
       "format": "single",
       "number": 6,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-23/06-photo.jpg",
       "photo_credit": "Photo: The original uploader was Demetri1968 at English Wikipedia. / CC BY-SA 3.0 / Wikimedia",
       "subjects": [],
-      "image": "media/2026-12-23/06-1.jpg"
+      "image": "media/2026-12-23/06-1.jpg",
+      "permalink": "https://www.instagram.com/p/DhTQcYDI6li/",
+      "posted_at": "2026-12-23T13:20:14.594116-05:00"
     },
     {
       "category": "BREAKING",
@@ -179,11 +181,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 7,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-23/07-1.jpg"
       ],
-      "image": "media/2026-12-23/07-1.jpg"
+      "image": "media/2026-12-23/07-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4058660171253716785",
+      "posted_at": "2026-12-23T13:20:26.058477-05:00"
     }
   ]
 }
