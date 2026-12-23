@@ -48,7 +48,10 @@
       "fallback_image": "media/2026-12-23/02-feed.jpg",
       "video": "media/2026-12-23/02-reel.mp4",
       "image": "media/2026-12-23/02-reel.jpg",
-      "status": "approved"
+      "status": "posted",
+      "posted_as": "Reel via Onlypult (6b2c32ac6e45385e3b0e0432)",
+      "permalink": "https://www.instagram.com/reel/DhThHXuuwUt/",
+      "posted_at": "2026-12-23T15:46:35.407234-05:00"
     },
     {
       "category": "BUSINESS NEWS",
