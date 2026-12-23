@@ -140,6 +140,50 @@
       ],
       "image": "media/2026-12-23/05-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Canada's real GDP grew 0.2% in October, says StatCan",
+      "subline": "Economists say the modest gain is unlikely to push the Bank of Canada to hike rates",
+      "caption": "Canada's economy grew in October, but not by enough to move the Bank of Canada 📊\n\nStatistics Canada says real GDP rose 0.2% in October. Economists say the modest gain is unlikely to spur a Bank of Canada rate hike. Markets appear to agree: the loonie weakened as traders leaned toward a pause on rate hikes.\n\nWhy it matters: Borrowing costs tied to the Bank of Canada's rate, such as variable-rate mortgages and business credit lines, are less likely to rise in the near term, while a softer loonie can make U.S. purchases and travel cost more.\n\nIs 0.2% growth a sign of a steady economy or a slowing one? Tell us how you read it.\n\nSource: Statistics Canada.\n\n#Canada #CanadianEconomy #GDP #BankOfCanada #CanadaNews",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Statistics Canada Ottawa",
+        "Toronto financial district skyline"
+      ],
+      "hook": "Canada's economy grew, but only a little",
+      "stat_value": "0.2%",
+      "stat_label": "Real GDP growth in October",
+      "layout": "breaking",
+      "source": "CBC",
+      "credit": "Statistics Canada",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tajkyOWNwVDlhR2FtQ1BVVUIxc0k4STV6MFBpOXBjcVpjWk1uc180RkRvSUdDSXpEcUNUME9TUTFiMkFXOFdEQmYxT1BGU05CUnoxemNnMG9kQQ?oc=5",
+      "story_title": "Canada's real GDP up 0.2 per cent in October: StatCan - CBC",
+      "slot": "breaking",
+      "format": "single",
+      "number": 6,
+      "status": "approved",
+      "photo_file": "media/2026-12-23/06-photo.jpg",
+      "photo_credit": "Photo: The original uploader was Demetri1968 at English Wikipedia. / CC BY-SA 3.0 / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-23/06-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Canada's real GDP grew 0.2% in October, says StatCan",
+      "subline": "",
+      "caption": "",
+      "source": "CBC",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 7,
+      "status": "approved",
+      "images": [
+        "media/2026-12-23/07-1.jpg"
+      ],
+      "image": "media/2026-12-23/07-1.jpg"
     }
   ]
 }
