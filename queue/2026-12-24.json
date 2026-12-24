@@ -48,8 +48,11 @@
       "fallback_image": "media/2026-12-24/02-feed.jpg",
       "video": "media/2026-12-24/02-reel.mp4",
       "image": "media/2026-12-24/02-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b2cf58c4d7beb625e0d6ce2"
+      "status": "posted",
+      "onlypult_id": "6b2cf58c4d7beb625e0d6ce2",
+      "permalink": "https://www.instagram.com/reel/DhVbZA0hNc8/",
+      "posted_at": "2026-12-24T10:25:49.184849-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "INTEREST RATES",
