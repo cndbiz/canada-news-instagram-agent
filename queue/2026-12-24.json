@@ -244,6 +244,49 @@
       ],
       "image": "media/2026-12-24/07-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Ray-Ban maker EssilorLuxottica to buy Canada's New Look Vision Group",
+      "subline": "A Canadian eyewear retailer is set to come under foreign ownership",
+      "caption": "The company behind Ray-Ban is buying a Canadian eyewear chain. 👓\n\nEssilorLuxottica, the global eyewear group that makes Ray-Ban, has agreed to acquire Canada's New Look Vision Group. The deal adds a Canadian retail brand to one of the biggest names in glasses and frames. Financial terms were not detailed in the initial report.\n\nWhy it matters: If the deal goes through, a Canadian eyewear business moves into foreign hands. Shoppers, employees and independent optical shops will be watching what changes, if anything, at the counter.\n\nIs this a good deal for Canadian consumers, or another homegrown brand leaving Canadian hands? Where do you stand?\n\n#Canada #NewLook #EssilorLuxottica #CanadianBusiness #CanadaNews",
+      "photo_queries": [
+        "New Look eyewear store Montreal",
+        "EssilorLuxottica Ray-Ban store",
+        "eyeglasses retail store"
+      ],
+      "hook": "A Canadian eyewear chain is changing hands",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "breaking",
+      "source": "The Globe and Mail",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRW04anZ3cTdYVEFId2JUQXF5SGxXdlYwRk5zS29RMHVKT1hRaGYydDZ5NV85OWFyT0V6VERxT200UGo1a0YzY2R5TEJDdy16WndwLVFZUkx1LWt2c3B1MnVIeVFVRERzWlZ0MGhaYUVxd0dmQWlDV0VSbXhld2Y0MXNHbWdSbk1JM0QwdEdLamJhRGNZZTJ2V0YwdmdXUQ?oc=5",
+      "story_title": "Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group - The Globe and Mail",
+      "slot": "breaking",
+      "format": "single",
+      "number": 8,
+      "status": "approved",
+      "photo_file": "media/2026-12-24/08-photo.jpg",
+      "photo_credit": "Photo: Harrison Keely / CC BY 4.0 / Wikimedia",
+      "image": "media/2026-12-24/08-1.jpg"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Breaking (Story): Ray-Ban maker EssilorLuxottica to buy Canada's New Look Vision Group",
+      "subline": "",
+      "caption": "",
+      "source": "The Globe and Mail",
+      "link": "",
+      "story_title": "breaking-story",
+      "slot": "breaking",
+      "format": "story",
+      "number": 9,
+      "status": "approved",
+      "images": [
+        "media/2026-12-24/09-1.jpg"
+      ],
+      "image": "media/2026-12-24/09-1.jpg"
     }
   ]
 }
