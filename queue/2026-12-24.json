@@ -266,10 +266,12 @@
       "slot": "breaking",
       "format": "single",
       "number": 8,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-24/08-photo.jpg",
       "photo_credit": "Photo: Harrison Keely / CC BY 4.0 / Wikimedia",
-      "image": "media/2026-12-24/08-1.jpg"
+      "image": "media/2026-12-24/08-1.jpg",
+      "permalink": "https://www.instagram.com/p/DhVoB7UCRIG/",
+      "posted_at": "2026-12-24T11:24:52.041601-05:00"
     },
     {
       "category": "BREAKING",
