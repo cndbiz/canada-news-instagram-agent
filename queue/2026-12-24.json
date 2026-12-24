@@ -1,0 +1,244 @@
+{
+  "day": "2026-12-24",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:02",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-24/01-1.jpg",
+        "media/2026-12-24/01-2.jpg",
+        "media/2026-12-24/01-3.jpg",
+        "media/2026-12-24/01-4.jpg"
+      ],
+      "image": "media/2026-12-24/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "BREAKING",
+      "headline": "Bank of Canada flags unusual cash rush as some branches run dry",
+      "subline": "Some branches have set withdrawal limits or run out of certain bills",
+      "caption": "Some Canadian bank branches are running short of cash right before Christmas. 🏦\n\nThe Bank of Canada says recent cash withdrawals have gone beyond normal holiday demand. Global News first reported on Tuesday that some branches had run out of cash entirely. Others placed new limits on withdrawals or ran out of certain bills.\n\nWhy it matters: If you need cash for gifts, tips or holiday travel, your branch may not have it or may cap how much you can take out. Plan ahead.\n\nHave you had trouble getting cash this week?\n\nSource: Bank of Canada.\n\n#Canada #BankOfCanada #CanadianBanks #CanadaNews #CanadianEconomy",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Canadian bank ATM cash withdrawal",
+        "Canadian banknotes"
+      ],
+      "hook": "Some Canadian bank branches just ran out of cash",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Global News Canada",
+      "credit": "Bank of Canada",
+      "link": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
+      "story_title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+      "slot": "09:34",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "",
+      "fallback_image": "media/2026-12-24/02-feed.jpg",
+      "video": "media/2026-12-24/02-reel.mp4",
+      "image": "media/2026-12-24/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2cf58c4d7beb625e0d6ce2"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Bank of Canada weighed waiting until January before hiking rates",
+      "subline": "Housing market faces pressure from rate hikes heading into 2027",
+      "caption": "The December rate hike was not a sure thing inside the Bank of Canada.\n\nThe central bank debated holding off until January before deciding to raise rates in December. The move came even as some economic data looked weak. Reports say the housing market now faces pressure from higher rates going into 2027.\n\nWhy it matters: Higher rates can raise borrowing costs for households and businesses, and those with mortgage renewals or variable-rate loans may feel it first.\n\nShould the Bank have waited until January, or was acting in December the right timing? Where do you stand?\n\nSource: Bank of Canada.\n\n#Canada #BankOfCanada #InterestRates #CanadianHousing #CanadianEconomy",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Canadian housing for sale sign",
+        "Toronto condo towers"
+      ],
+      "hook": "The December rate hike was almost delayed",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Canadian Mortgage Trends",
+      "credit": "Bank of Canada",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnBBckNsc05XSm4wOFpiQUdobHpqSkJodmxlS3JMZ3JXNGRxRFdJZ1BQU1NxQ2VEZHRyR0VTOV9iV0ZQNjBHNmpHRWFNX1ZsZVBOWjRIeDNfdUs5cTB3elRKYlZ6b2UtdThCWGVjcE1fWDZCdDNHN2h0SUwtTVNYVmhUMzBPRkRWQVEzMjRMMDhfRnZRdWNXRjVGb1dyT2pzNnJ2VHFOWDFrYVk?oc=5",
+      "story_title": "Bank of Canada debated waiting until January to raise rates - Canadian Mortgage Trends",
+      "slot": "12:34",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "",
+      "fallback_image": "media/2026-12-24/03-feed.jpg",
+      "video": "media/2026-12-24/03-reel.mp4",
+      "image": "media/2026-12-24/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2cf591df43b7206408bed2"
+    },
+    {
+      "style": "spotlight",
+      "kind": "history",
+      "category": "CANADIAN HISTORY",
+      "name": "The history of Christmas in Canada",
+      "headline": "The surprising origins of Christmas in Canada",
+      "hook": "Canada's oldest Christmas carol wasn't written in English",
+      "wiki": "",
+      "wikis": [
+        "Huron Carol",
+        "Réveillon",
+        "Mummering",
+        "Friedrich Adolf Riedesel",
+        "Santa Claus Parade (Toronto)",
+        "Tourtière"
+      ],
+      "cta": [
+        "Which tradition",
+        "is yours?",
+        "Tell us in the comments."
+      ],
+      "facts": [
+        "The Huron Carol, likely from 1642, is Canada's oldest Christmas song",
+        "Réveillon: a Christmas Eve feast that can last until morning",
+        "Newfoundland mummers visit homes in disguise over the 12 days"
+      ],
+      "slides": [
+        {
+          "title": "Canada's oldest Christmas song",
+          "body": "Around 1642, Jesuit missionary Jean de Brébeuf wrote 'Jesous Ahatonhia' in the Huron-Wendat language. It is considered Canada's oldest Christmas song.",
+          "photo_query": "Huron Carol Jesous Ahatonhia Jean de Brébeuf"
+        },
+        {
+          "title": "Fox and beaver pelts, not gold",
+          "body": "In the 1926 English lyrics, Jesus lies in a lodge of broken bark, hunters replace shepherds, and chiefs from afar bring fox and beaver pelts.",
+          "photo_query": "Sainte-Marie among the Hurons painting"
+        },
+        {
+          "title": "The meal that keeps you awake",
+          "body": "The réveillon is a long Christmas Eve dinner. Its name comes from 'réveil,' meaning waking, because the feast can run until morning.",
+          "photo_query": "Quebec réveillon Christmas Eve dinner historical"
+        },
+        {
+          "title": "The great tourtière question",
+          "body": "Pork, beef, game or salmon? Tourtière has no single correct filling. Cooks use whatever meat is available where they live.",
+          "photo_query": "tourtière Quebec meat pie traditional"
+        },
+        {
+          "title": "Guess who's at the door",
+          "body": "In Newfoundland and Labrador, disguised mummers visit homes over the 12 days of Christmas. Hosts must guess who they are before serving food or drink.",
+          "photo_query": "Newfoundland mummers Christmas historical photo"
+        },
+        {
+          "title": "Still on the table today",
+          "body": "Tourtière is now sold in grocery stores across Canada all year, and the Huron Carol's English lyrics entered the public domain in 2011.",
+          "photo_query": "Huron Carol sheet music 1926 Middleton"
+        }
+      ],
+      "subline": "",
+      "caption": "Some of Canada's favourite Christmas traditions are older and stranger than you think. 🎄 Our oldest carol was first sung in the Huron-Wendat language in the 1600s. In Quebec, the réveillon feast is named for staying awake until morning. In Newfoundland and Labrador, disguised mummers still knock on doors and dare you to guess who they are. Which Christmas tradition does your family keep, and what goes in your tourtière? 🥧\n\n#Canada #CanadianHistory #ChristmasInCanada #HuronCarol #Tourtiere",
+      "photo_queries": [
+        "Newfoundland mummers Christmas",
+        "Huron Carol Jean de Brébeuf 1642"
+      ],
+      "source": "Wikipedia",
+      "link": "https://www.thecanadianencyclopedia.ca/en/article/christmas-in-canada",
+      "story_title": "The history of Christmas in Canada",
+      "slot": "14:15",
+      "format": "carousel",
+      "number": 4,
+      "photo_file": "",
+      "layout": "fact_carousel",
+      "image": "media/2026-12-24/04-1.jpg",
+      "images": [
+        "media/2026-12-24/04-1.jpg",
+        "media/2026-12-24/04-2.jpg",
+        "media/2026-12-24/04-3.jpg",
+        "media/2026-12-24/04-4.jpg",
+        "media/2026-12-24/04-5.jpg",
+        "media/2026-12-24/04-6.jpg",
+        "media/2026-12-24/04-7.jpg",
+        "media/2026-12-24/04-8.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Albertans hit by massive cyberattack will soon be contacted",
+      "subline": "SINs, health-care numbers, names and home addresses were exposed",
+      "caption": "Your SIN and health card number could be in the wrong hands if you live in Alberta.\n\nOfficials say Albertans affected by a massive cyberattack will be contacted soon. The Alberta government has confirmed that social insurance numbers, health-care numbers, names and home addresses were compromised.\n\nWhy it matters: Exposed SINs and addresses can be used for identity fraud. Affected residents may want to watch their accounts and be cautious of unexpected calls or messages.\n\nDo you think governments are doing enough to protect Canadians' personal data?\n\nSource: Government of Alberta.\n\n#Canada #Alberta #Cybersecurity #DataBreach #CanadaNews",
+      "photo_queries": [
+        "Alberta Legislature Building Edmonton",
+        "cybersecurity data breach computer"
+      ],
+      "hook": "Albertans' SINs and health numbers were exposed",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Global News Canada",
+      "credit": "Government of Alberta",
+      "link": "https://globalnews.ca/news/12204844/alberta-cyberattack-affected-people-contacted-soon/",
+      "story_title": "Albertans affected by massive cyberattack to be contacted soon: officials",
+      "slot": "16:50",
+      "format": "single",
+      "number": 5,
+      "photo_file": "",
+      "image": "media/2026-12-24/05-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "CANADIAN BRANDS",
+      "headline": "Cohere closes German merger to build sovereign AI",
+      "subline": "Aims to offer businesses an independent alternative to global tech giants",
+      "caption": "A Canadian AI company just made a big move to take on the tech giants. 🇨🇦\n\nToronto-based Cohere has completed its merger with a German company. The deal was first announced in April. The companies say the goal is to build sovereign AI capacity and create an independent alternative to the world's biggest tech firms.\n\nWhy it matters: Canadian businesses and governments could gain more options for AI tools that are not controlled by the largest global players.\n\nCan a Canadian-European AI player really compete with the tech giants?\n\nSource: Cohere.\n\n#Canada #Cohere #ArtificialIntelligence #CanadianTech #CanadianBusiness",
+      "photo_queries": [
+        "Cohere AI Toronto office",
+        "Cohere Aidan Gomez",
+        "artificial intelligence data centre"
+      ],
+      "hook": "A Canadian AI firm is taking on Big Tech",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "Cohere",
+      "link": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/",
+      "story_title": "Cohere completes merger with German company to grow sovereign AI capacity",
+      "slot": "21:08",
+      "format": "reel",
+      "number": 6,
+      "subjects": [
+        {
+          "name": "Cohere",
+          "kind": "brand",
+          "wiki": "Cohere",
+          "scene": "AI data center servers"
+        }
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-24/06-feed.jpg",
+      "video": "media/2026-12-24/06-reel.mp4",
+      "image": "media/2026-12-24/06-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2cf597449b5865e609d662"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:28",
+      "format": "story",
+      "number": 7,
+      "images": [
+        "media/2026-12-24/07-1.jpg",
+        "media/2026-12-24/07-2.jpg"
+      ],
+      "image": "media/2026-12-24/07-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
