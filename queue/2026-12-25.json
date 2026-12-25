@@ -153,8 +153,11 @@
       "fallback_image": "media/2026-12-25/04-feed.jpg",
       "video": "media/2026-12-25/04-reel.mp4",
       "image": "media/2026-12-25/04-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b2e410e5f5fe4f3d10bd412"
+      "status": "posted",
+      "onlypult_id": "6b2e410e5f5fe4f3d10bd412",
+      "permalink": "https://www.instagram.com/reel/DhY-RIQhMX3/",
+      "posted_at": "2026-12-25T18:52:21.236302-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "ECONOMY",
