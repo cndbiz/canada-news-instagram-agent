@@ -1,0 +1,201 @@
+{
+  "day": "2026-12-25",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:01",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-25/01-1.jpg",
+        "media/2026-12-25/01-2.jpg",
+        "media/2026-12-25/01-3.jpg"
+      ],
+      "image": "media/2026-12-25/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "kind": "greeting",
+      "category": "GREETING",
+      "name": "Christmas Day",
+      "headline": "Merry Christmas, Canada",
+      "hook": "Merry Christmas, Canada",
+      "subline": "Wishing you rest, warmth, and time with the people who matter",
+      "caption": "Merry Christmas to everyone across Canada, from coast to coast to coast. Whether you're gathered with family, working a shift that keeps things running, or enjoying a quiet day to recharge, we hope today brings you a moment of peace. Thank you for being part of this community all year long. How are you spending your day today?\n\n#Canada #MerryChristmas #HolidaySeason #ChristmasDay",
+      "photo_queries": [
+        "Christmas lights snow Canada",
+        "Christmas tree snow Ottawa",
+        "Christmas market Quebec City"
+      ],
+      "story_title": "Christmas Day 2026",
+      "source": "",
+      "link": "",
+      "slot": "08:30",
+      "format": "single",
+      "number": 2,
+      "photo_file": "media/2026-12-25/02-photo.jpg",
+      "photo_credit": "Photo: Ross Dunn / CC BY-SA 2.0 / Wikimedia",
+      "layout": "greeting",
+      "image": "media/2026-12-25/02-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "WEEK IN CANADA",
+      "name": "Week in Canada",
+      "headline": "Cash crunch, 3% inflation, big deals: Canada's week",
+      "subline": "The stories that mattered this week. Swipe for the essentials.",
+      "slides": [
+        {
+          "title": "Cash rush hits bank branches",
+          "body": "Some branches set withdrawal limits or ran out of bills after Ottawa's cyberattack warning. Macklem says card and digital payments could fail for days. An expert expects shortages to be temporary."
+        },
+        {
+          "title": "Inflation climbs to 3%",
+          "body": "Rebounding gas prices pushed inflation back up to 3%. Loblaw says El Niño is already lifting grocery costs, with rice up 22.7% from a year ago."
+        },
+        {
+          "title": "Rate watch: hike talk grows",
+          "body": "The Bank of Canada weighed waiting until January before hiking. October GDP grew 0.2%, which economists say is unlikely to force a hike. Home sales and prices fell in November."
+        },
+        {
+          "title": "Deals: one sold, one merged",
+          "body": "Ray-Ban maker EssilorLuxottica is buying Canada's New Look Vision Group, putting it under foreign ownership. Cohere closed a German merger to build sovereign AI for businesses."
+        },
+        {
+          "title": "$5.8B bet on Alberta gas",
+          "body": "TC Energy committed $5.8B to 15 projects to meet gas demand from oil sands and data centres. OpenAI is opening a Toronto office with room for about 100 people."
+        },
+        {
+          "title": "Ottawa's support under debate",
+          "body": "Ottawa added $200M to keep quantum firms in Canada. Carney defended support for Stellantis. WestJet's CEO says federal aid gives rival airlines an unfair edge."
+        },
+        {
+          "title": "Alberta breach hits 350,000",
+          "body": "A cyberattack on an Alberta government test system exposed SINs, health-care numbers, names and home addresses. Affected Albertans will soon be contacted."
+        }
+      ],
+      "caption": "Some Canadian bank branches ran short of cash this week, and that was just one of the big stories. 🇨🇦\n\nAfter Ottawa's cyberattack warning, the Bank of Canada flagged an unusual rush for cash and Macklem said payments could be down for days. Inflation rose to 3% as gas prices rebounded, while October GDP grew just 0.2%. On the business side, EssilorLuxottica moved to buy New Look Vision and TC Energy committed $5.8B to Alberta gas.\n\nWhy it matters: Business owners may want a backup plan if card payments go down, and higher inflation with rate hike talk could raise borrowing costs for households and companies.\n\nOttawa backed quantum firms and Stellantis, while WestJet's CEO says aid can tilt competition. Where do you stand on federal support for private companies?\n\n@essilorluxottica\n\n#Canada #WeekInReview #CanadianBusiness #CanadaNews #BankOfCanada",
+      "photo_query": "",
+      "source": "This week's coverage",
+      "link": "",
+      "story_title": "week",
+      "slot": "15:34",
+      "format": "carousel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "EssilorLuxottica",
+          "kind": "brand",
+          "wiki": "EssilorLuxottica",
+          "scene": "eyeglasses store display"
+        },
+        {
+          "name": "New Look Vision",
+          "kind": "brand",
+          "wiki": "",
+          "scene": "optometrist eye exam"
+        }
+      ],
+      "tags": [
+        "essilorluxottica"
+      ],
+      "photo_file": "",
+      "layout": "hook",
+      "image": "media/2026-12-25/03-1.jpg",
+      "images": [
+        "media/2026-12-25/03-1.jpg",
+        "media/2026-12-25/03-2.jpg",
+        "media/2026-12-25/03-3.jpg",
+        "media/2026-12-25/03-4.jpg",
+        "media/2026-12-25/03-5.jpg",
+        "media/2026-12-25/03-6.jpg",
+        "media/2026-12-25/03-7.jpg",
+        "media/2026-12-25/03-8.jpg",
+        "media/2026-12-25/03-9.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Bank of Canada: There's enough cash to meet the jump in demand",
+      "subline": "Ottawa has advised households to keep a small amount of cash on hand after a wave of cyberattacks",
+      "caption": "Canadians are pulling out more cash than usual. The Bank of Canada says supply can keep up. 💵\n\nThe central bank says demand for cash is running above normal. The rise follows a wave of cyberattacks, and the federal government has encouraged Canadians to keep a small amount of cash at home. The Bank says there is enough to go around.\n\nWhy it matters: If digital payments go down, a little cash can keep you able to buy essentials. The Bank's message is that there is no need to worry about supply.\n\nDo you keep cash on hand, or are you fully digital? Tell us below.\n\nSource: Bank of Canada.\n\n#Canada #BankofCanada #Cybersecurity #CanadianNews",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Canadian banknotes cash",
+        "ATM withdrawal"
+      ],
+      "hook": "Why Ottawa wants you holding some cash",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Globe and Mail Business",
+      "credit": "Bank of Canada",
+      "link": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning/",
+      "story_title": "Bank of Canada says there’s enough cash to go around as demand jumps amid warnings of cyberattacks",
+      "slot": "18:36",
+      "format": "reel",
+      "number": 4,
+      "photo_file": "media/2026-12-25/04-photo.jpg",
+      "photo_credit": "Photo: tan90deg / Public domain / Wikimedia",
+      "fallback_image": "media/2026-12-25/04-feed.jpg",
+      "video": "media/2026-12-25/04-reel.mp4",
+      "image": "media/2026-12-25/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2e410e5f5fe4f3d10bd412"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Federal deficit shrinks to $11B over the first seven months",
+      "subline": "Down from $18.4B in the same April-to-October period a year earlier",
+      "caption": "Ottawa's deficit is down about 40% from a year ago. 📉\n\nThe federal finance ministry said Thursday the government ran an $11 billion deficit from April to October 2026. That compares with $18.4 billion over the same months last year. The figures cover the first seven months of the 2026/27 fiscal year.\n\nWhy it matters: The size of the deficit shapes how much Ottawa borrows, and that affects the room for future spending, tax decisions and debt costs that taxpayers carry.\n\nShould Ottawa focus on cutting the deficit further, or is there room to spend more? Where do you stand?\n\nSource: Government of Canada.\n\n#Canada #FederalBudget #CanadianEconomy #CdnPoli",
+      "photo_queries": [
+        "Parliament Hill Ottawa",
+        "Department of Finance Canada Ottawa",
+        "Canadian money calculator"
+      ],
+      "hook": "Ottawa's deficit just dropped by about 40%",
+      "stat_value": "$11B",
+      "stat_label": "Federal deficit, April to October 2026",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Government of Canada",
+      "link": "https://www.theglobeandmail.com/business/article-federal-deficit-down-april-to-october/",
+      "story_title": "Federal deficit down to $11-billion for April-to-October period, Ottawa says",
+      "slot": "20:49",
+      "format": "reel",
+      "number": 5,
+      "subjects": [],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-25/05-feed.jpg",
+      "video": "media/2026-12-25/05-reel.mp4",
+      "image": "media/2026-12-25/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2e41135322427667006333"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:09",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-25/06-1.jpg",
+        "media/2026-12-25/06-2.jpg"
+      ],
+      "image": "media/2026-12-25/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
