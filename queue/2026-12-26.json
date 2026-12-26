@@ -1,0 +1,224 @@
+{
+  "day": "2026-12-26",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:14",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-26/01-1.jpg",
+        "media/2026-12-26/01-2.jpg",
+        "media/2026-12-26/01-3.jpg",
+        "media/2026-12-26/01-4.jpg"
+      ],
+      "image": "media/2026-12-26/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Bank of Canada hikes its key interest rate again",
+      "subline": "Borrowing costs rise for Canadians with loans, lines of credit and variable mortgages",
+      "caption": "Another rate hike from the Bank of Canada, and borrowers will feel it. 📈\n\nThe central bank has raised its key interest rate again. The move pushes up borrowing costs across the country. It comes as households head into the new year already watching their budgets.\n\nWhy it matters: Higher rates usually mean bigger payments on variable-rate mortgages, lines of credit and business loans, while savers may see better returns.\n\nIs another hike the right call for the economy, or is it too much for households? Where do you stand?\n\nSource: Bank of Canada.\n\n#Canada #BankofCanada #InterestRates #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Bank of Canada building Ottawa",
+        "Canadian mortgage paperwork home"
+      ],
+      "hook": "Your borrowing costs just went up again",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "NOW Toronto",
+      "credit": "Bank of Canada",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONzdyWlZJM0h1a0Vzbms4ODNRakRMc2xqY1o3TURjN0VjUXFERERCSDdSdzZzLXJ3TWxFYWhEZDZab0NrZElzaDlsbGhDSVppRVIxZEVFaFR3dTFiNkZoY0dQd3NhNG9DQUxmOVFYV2xqLWFfMERVTERqdlpJTU1LU0dXYUZibEFUQWtzT3pWcUItSlh6bTZvZQ?oc=5",
+      "story_title": "Bank of Canada raises interest rates again as Canadians face higher borrowing costs - NOW Toronto",
+      "slot": "09:58",
+      "format": "single",
+      "number": 2,
+      "photo_file": "",
+      "image": "media/2026-12-26/02-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "FAMOUS CANADIANS",
+      "headline": "Joshua Kutryk heads out on his fourth spacewalk",
+      "subline": "A Canadian helping fix a failed pump keeping the space station running",
+      "caption": "A Canadian is about to step outside the International Space Station for the fourth time. 🚀\n\nCanadian Space Agency astronaut Joshua Kutryk and NASA astronaut Anil Menon will head out tomorrow, Sunday, December 27. They are continuing work to replace a failed pump module. The spacewalk is set to start at 7:30 a.m. ET, after Kutryk already set a Canadian record.\n\nWhy it matters: Canada's role on the station shows our astronauts and space program are trusted with critical, high-stakes repair work.\n\nWill you be watching? What does a Canadian record in space mean to you?\n\n@astro_kutryk\n\nSource: Canadian Space Agency.\n\n#Canada #JoshuaKutryk #CanadianSpaceAgency #SpaceStation #ProudCanadian",
+      "photo_queries": [
+        "Joshua Kutryk astronaut",
+        "International Space Station spacewalk"
+      ],
+      "hook": "A Canadian goes back outside the station",
+      "stat_value": "4th",
+      "stat_label": "Spacewalk for Kutryk, starting Sunday",
+      "layout": "stat",
+      "source": "Canada Newswire",
+      "credit": "Canadian Space Agency",
+      "link": "https://www.newswire.ca/news-releases/media-advisory-a-fourth-spacewalk-for-joshua-kutryk-858071979.html",
+      "story_title": "Media Advisory - A Fourth Spacewalk for Joshua Kutryk",
+      "slot": "14:09",
+      "format": "reel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Joshua Kutryk",
+          "kind": "person",
+          "wiki": "Joshua Kutryk",
+          "scene": "astronaut spacewalk"
+        }
+      ],
+      "tags": [
+        "astro_kutryk"
+      ],
+      "photo_file": "media/2026-12-26/03-photo.jpg",
+      "photo_credit": "Photo: Bill Stafford / Public domain / Wikimedia",
+      "fallback_image": "media/2026-12-26/03-feed.jpg",
+      "video": "media/2026-12-26/03-reel.mp4",
+      "image": "media/2026-12-26/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2f959c231a21c2200146d2"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Stretched homeowners turn to second mortgages",
+      "subline": "More households are borrowing against their homes to cope with tight finances",
+      "caption": "Demand for second mortgages is climbing, and one lender just raised serious money to meet it.\n\nAlternative lender CMI says more strapped homeowners are seeking second mortgages. It recently secured $110 million from a New York private equity firm, set aside for that lending. The company describes demand as surging.\n\nWhy it matters: Second mortgages let owners tap home equity, but they add another loan on top of the first, often outside the big banks.\n\nIs this a useful lifeline for homeowners or a warning sign about household debt? What do you think?\n\nSource: Globe and Mail Business.\n\n#Canada #SecondMortgage #CanadianHousing #HouseholdDebt #CanadaBusiness",
+      "photo_queries": [
+        "Canadian suburban houses",
+        "mortgage documents calculator"
+      ],
+      "hook": "Why more Canadians are borrowing twice on homes",
+      "stat_value": "$110M",
+      "stat_label": "Raised by CMI for second mortgages",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/article-alternative-lender-cmi-sees-growing-demand-for-second-mortgages-from/",
+      "story_title": "Alternative lender CMI sees growing demand for second mortgages from strapped homeowners",
+      "slot": "17:11",
+      "format": "reel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "CMI",
+          "kind": "brand",
+          "wiki": "",
+          "scene": "suburban house mortgage paperwork"
+        }
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-26/04-feed.jpg",
+      "video": "media/2026-12-26/04-reel.mp4",
+      "image": "media/2026-12-26/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b2f95a04bc0874e360b2d52"
+    },
+    {
+      "style": "spotlight",
+      "kind": "history",
+      "category": "CANADIAN HISTORY",
+      "name": "The Avro Arrow",
+      "headline": "The Avro Arrow: Canada's bet on a homegrown supersonic jet",
+      "hook": "Canada's Arrow skipped prototypes and still hit Mach 1.9",
+      "wiki": "Avro Canada CF-105 Arrow",
+      "wikis": [],
+      "cta": null,
+      "facts": [
+        "Designed to fly near Mach 2 above 50,000 feet",
+        "Built straight off the production line, no hand-built prototype",
+        "Rolled out the same day the Soviets launched Sputnik I"
+      ],
+      "slides": [
+        {
+          "title": "Canada's Supersonic Ambition",
+          "body": "The Avro Canada CF-105 Arrow promised Mach 2 speeds above 50,000 feet. It was meant to be the RCAF's main interceptor into the 1960s and beyond.",
+          "photo_query": "Avro Arrow CF-105 in flight 1958"
+        },
+        {
+          "title": "Born From the CF-100 Canuck",
+          "body": "It began in 1953 as studies to improve the CF-100 Canuck. The RCAF chose a far more powerful delta-wing design, and serious work started in March 1955.",
+          "photo_query": "Avro Canada CF-100 Canuck RCAF 1950s"
+        },
+        {
+          "title": "No Prototype. Straight to Production",
+          "body": "Instead of a traditional hand-built prototype, the Arrow was built directly from the production line. A bold shortcut for a brand-new supersonic jet.",
+          "photo_query": "Avro Arrow production line Malton factory"
+        },
+        {
+          "title": "Upstaged by Sputnik",
+          "body": "The first Arrow, RL-201, was shown to the public on 4 October 1957. That same day, the Soviet Union launched Sputnik I into orbit.",
+          "photo_query": "Avro Arrow rollout ceremony October 4 1957"
+        },
+        {
+          "title": "Mach 1.9 in Level Flight",
+          "body": "Flight tests began on 25 March 1958. The Arrow showed excellent handling and reached Mach 1.9 in level flight, using American Pratt & Whitney J75 engines.",
+          "photo_query": "Avro Arrow RL-201 first flight 1958"
+        },
+        {
+          "title": "A Made-in-Canada Engine",
+          "body": "Canada's own Orenda Iroquois engine, lighter and more powerful, was soon ready for testing in the Mk 2. Should Canada aim to build its own fighter jets again?",
+          "photo_query": "Orenda Iroquois jet engine Avro Arrow"
+        }
+      ],
+      "subline": "",
+      "caption": "Canada once built a jet that flew at Mach 1.9 without a hand-built prototype. ✈️ The Avro Arrow was designed to be the RCAF's top interceptor for years to come. It was rolled out the same day Sputnik launched and impressed in early flight tests. Its later version was set to fly with a Canadian-built engine. Some see projects like this as proof of national capability, while others question the cost and risk of going it alone. Should Canada design and build its own advanced military aircraft today, or rely on allies? Share your view below.\n\n#Canada #CanadianHistory #AvroArrow #CanadianAviation #RCAF",
+      "photo_queries": [
+        "Avro Arrow CF-105 1958",
+        "Avro Arrow rollout 1957"
+      ],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Avro_Canada_CF-105_Arrow",
+      "story_title": "The Avro Arrow",
+      "slot": "20:56",
+      "format": "carousel",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Avro Canada",
+          "kind": "brand",
+          "wiki": "Avro Canada",
+          "scene": "supersonic jet aircraft"
+        }
+      ],
+      "photo_file": "media/2026-12-26/05-photo.jpg",
+      "photo_credit": "Photo: Unknown photographer, copyright originally held by the Gover / Public domain / Wikimedia",
+      "layout": "fact_carousel",
+      "image": "media/2026-12-26/05-1.jpg",
+      "images": [
+        "media/2026-12-26/05-1.jpg",
+        "media/2026-12-26/05-2.jpg",
+        "media/2026-12-26/05-3.jpg",
+        "media/2026-12-26/05-4.jpg",
+        "media/2026-12-26/05-5.jpg",
+        "media/2026-12-26/05-6.jpg",
+        "media/2026-12-26/05-7.jpg",
+        "media/2026-12-26/05-8.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:30",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-26/06-1.jpg",
+        "media/2026-12-26/06-2.jpg"
+      ],
+      "image": "media/2026-12-26/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
