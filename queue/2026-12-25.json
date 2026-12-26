@@ -185,8 +185,11 @@
       "fallback_image": "media/2026-12-25/05-feed.jpg",
       "video": "media/2026-12-25/05-reel.mp4",
       "image": "media/2026-12-25/05-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b2e41135322427667006333"
+      "status": "posted",
+      "onlypult_id": "6b2e41135322427667006333",
+      "permalink": "https://www.instagram.com/reel/DhZNbzjTxfy/",
+      "posted_at": "2026-12-25T21:32:29.251106-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "DAILY RECAP",
@@ -204,7 +207,9 @@
         "media/2026-12-25/06-2.jpg"
       ],
       "image": "media/2026-12-25/06-1.jpg",
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4060357495613348543, https://www.instagram.com/stories/canadianbusiness/4060357585370807124",
+      "posted_at": "2026-12-25T21:32:56.661804-05:00"
     }
   ]
 }
