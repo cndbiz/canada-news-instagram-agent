@@ -1,0 +1,182 @@
+{
+  "day": "2026-12-27",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:15",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-27/01-1.jpg",
+        "media/2026-12-27/01-2.jpg",
+        "media/2026-12-27/01-3.jpg"
+      ],
+      "image": "media/2026-12-27/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Rogers says hackers may have accessed customer data",
+      "subline": "Customers in Ontario, New Brunswick and N.L. may have had their data accessed",
+      "caption": "Rogers says an outsider got into a system its own staff use to serve customers. 🔐\n\nThe company says a third party gained unauthorized access to an internal tool used by employees who support customers in Ontario, New Brunswick and Newfoundland and Labrador. Rogers says customer data may have been accessed in the cyberattack. It has not said that every account in those provinces was affected.\n\nWhy it matters: If you are a Rogers customer in one of those three provinces, your account information may have been exposed. It is worth watching for notices from the company and for suspicious calls or messages.\n\nShould big telecoms face tougher rules when customer data is exposed, or are current safeguards enough? Tell us below.\n\n@rogers\n\nSource: Rogers.\n\n#Canada #Rogers #CyberSecurity #DataBreach #CanadaNews",
+      "photo_queries": [
+        "Rogers Communications headquarters Toronto",
+        "Rogers store sign",
+        "cybersecurity laptop data breach"
+      ],
+      "hook": "Rogers customers in three provinces should pay attention",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Global News Canada",
+      "credit": "Rogers",
+      "link": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+      "story_title": "Rogers says customer data may have been accessed in cyberattack",
+      "slot": "13:34",
+      "format": "reel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Rogers Communications",
+          "kind": "brand",
+          "wiki": "Rogers Communications",
+          "scene": "cell tower telecommunications"
+        }
+      ],
+      "tags": [
+        "rogers"
+      ],
+      "photo_file": "media/2026-12-27/02-photo.jpg",
+      "photo_credit": "Photo: SimonP at English Wikipedia / CC BY-SA 3.0 / Wikimedia",
+      "fallback_image": "media/2026-12-27/02-feed.jpg",
+      "video": "media/2026-12-27/02-reel.mp4",
+      "image": "media/2026-12-27/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b30e78d4ce28a661807fd72"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Macklem: no Bank of Canada rate decision is a sure thing",
+      "subline": "Borrowers and savers can't count on rates staying put at any announcement",
+      "caption": "The Bank of Canada governor says no rate meeting is a done deal.\n\nIn a year-end interview with The Globe and Mail, Tiff Macklem said \"every interest-rate decision is live.\" He reflected on a year marked by oil price shocks and rising interest rates. His message: the bank is keeping all options open in a volatile world.\n\nWhy it matters: Households with variable-rate loans, people facing mortgage renewals and businesses planning to borrow have less certainty about where rates go next. Every announcement could move borrowing costs.\n\nIs keeping every option open the right approach in uncertain times, or do Canadians need clearer guidance on rates? Share your view.\n\nSource: Globe and Mail Business.\n\n#Canada #BankofCanada #InterestRates #TiffMacklem #CanadianEconomy",
+      "photo_queries": [
+        "Tiff Macklem",
+        "Bank of Canada building Ottawa",
+        "Canadian mortgage house keys"
+      ],
+      "hook": "The Bank of Canada is keeping every option open",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Globe and Mail Business",
+      "credit": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/",
+      "story_title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
+      "slot": "15:55",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "",
+      "fallback_image": "media/2026-12-27/03-feed.jpg",
+      "video": "media/2026-12-27/03-reel.mp4",
+      "image": "media/2026-12-27/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b30e792a72dbb9b2f04e5b2"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Shai Gilgeous-Alexander",
+      "headline": "From 11th pick to NBA champion and two-time MVP",
+      "hook": "Canada's two-time NBA MVP",
+      "wiki": "Shai Gilgeous-Alexander",
+      "facts": [
+        "Two-time NBA Most Valuable Player",
+        "Led OKC to its first title since leaving Seattle",
+        "Named NBA Finals MVP"
+      ],
+      "slides": [
+        {
+          "title": "The Draft Night Shuffle",
+          "body": "Born July 12, 1998, Shai Gilgeous-Alexander spent one college season at Kentucky. Charlotte took him 11th overall in 2018, then dealt him to the LA Clippers that same night."
+        },
+        {
+          "title": "A New Home in OKC",
+          "body": "After his rookie year with the Clippers, he was traded to the Oklahoma City Thunder in July 2019. That move set the stage for his rise."
+        },
+        {
+          "title": "Breaking Through",
+          "body": "In 2022–23 he earned his first All-Star nod and All-NBA First Team honours, scoring 31.4 points a game. The next season he finished second in MVP voting."
+        },
+        {
+          "title": "Champion and MVP",
+          "body": "He won NBA MVP in 2024–25 and led the Thunder to their first championship since leaving Seattle, taking Finals MVP. He is now a two-time MVP and four-time All-Star."
+        }
+      ],
+      "subline": "",
+      "caption": "A Canadian is running the NBA 🇨🇦\nShai Gilgeous-Alexander went 11th in the 2018 draft and was traded on draft night. He found his home in Oklahoma City in 2019. Since then he has stacked four All-Star selections, four All-NBA First Team spots and two MVP awards. He also led the Thunder to a title and was named Finals MVP 🏆\nWhat's your favourite SGA moment so far?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@shai @okcthunder\n\n#Canada #CanadianIcons #ShaiGilgeousAlexander #SGA #CanadaBasketball",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Shai_Gilgeous-Alexander",
+      "story_title": "Shai Gilgeous-Alexander",
+      "subject_kind": "person",
+      "slot": "18:52",
+      "format": "carousel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "Shai Gilgeous-Alexander",
+          "kind": "person",
+          "wiki": "Shai Gilgeous-Alexander",
+          "scene": "basketball game arena"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "kind": "brand",
+          "wiki": "Oklahoma City Thunder",
+          "scene": "basketball court"
+        }
+      ],
+      "tags": [
+        "shai",
+        "okcthunder"
+      ],
+      "photo_file": "media/2026-12-27/04-photo.jpg",
+      "photo_credit": "Photo: Sandro Halank, Wikimedia Commons / CC BY-SA 4.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-27/04-1.jpg",
+      "images": [
+        "media/2026-12-27/04-1.jpg",
+        "media/2026-12-27/04-2.jpg",
+        "media/2026-12-27/04-3.jpg",
+        "media/2026-12-27/04-4.jpg",
+        "media/2026-12-27/04-5.jpg",
+        "media/2026-12-27/04-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:45",
+      "format": "story",
+      "number": 5,
+      "images": [
+        "media/2026-12-27/05-1.jpg",
+        "media/2026-12-27/05-2.jpg"
+      ],
+      "image": "media/2026-12-27/05-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
