@@ -90,8 +90,11 @@
       "fallback_image": "media/2026-12-27/03-feed.jpg",
       "video": "media/2026-12-27/03-reel.mp4",
       "image": "media/2026-12-27/03-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b30e792a72dbb9b2f04e5b2"
+      "status": "posted",
+      "onlypult_id": "6b30e792a72dbb9b2f04e5b2",
+      "permalink": "https://www.instagram.com/reel/Dhd1c1NhVgo/",
+      "posted_at": "2026-12-27T16:18:18.290324-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "style": "spotlight",
