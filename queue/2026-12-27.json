@@ -59,8 +59,11 @@
       "fallback_image": "media/2026-12-27/02-feed.jpg",
       "video": "media/2026-12-27/02-reel.mp4",
       "image": "media/2026-12-27/02-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b30e78d4ce28a661807fd72"
+      "status": "posted",
+      "onlypult_id": "6b30e78d4ce28a661807fd72",
+      "permalink": "https://www.instagram.com/reel/DhdlPblOek-/",
+      "posted_at": "2026-12-27T14:17:38.128290-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "INTEREST RATES",
