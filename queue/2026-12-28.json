@@ -1,0 +1,118 @@
+{
+  "day": "2026-12-28",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:56",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-28/01-1.jpg",
+        "media/2026-12-28/01-2.jpg",
+        "media/2026-12-28/01-3.jpg"
+      ],
+      "image": "media/2026-12-28/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Ottawa's up-to-$1.6B bet on Cohere draws scrutiny",
+      "subline": "Up to $1.6B in public money is tied to one Canadian AI company",
+      "caption": "Up to $1.6 billion in public money is going to one Canadian AI company. Not everyone is sold. 🤖\n\nThe federal government has committed up to $1.6 billion to Cohere, a homegrown artificial intelligence company. Critics are now raising concerns about the deal. They say key questions about the investment still have no clear answers.\n\nWhy it matters: This is a major use of taxpayer dollars. How it is structured, and what Canada gets back, will shape how Ottawa backs AI and tech firms from here.\n\nShould Ottawa invest directly in Canadian AI champions, or leave it to private markets? Where do you stand?\n\nSource: Global News Canada.\n\n#Canada #Cohere #CanadianAI #CdnPoli #CanadaNews",
+      "photo_queries": [
+        "Cohere AI Toronto office",
+        "Parliament Hill Ottawa",
+        "artificial intelligence data server"
+      ],
+      "hook": "Up to $1.6B for one AI company",
+      "stat_value": "$1.6B",
+      "stat_label": "Federal commitment to Cohere, at most",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "Global News Canada",
+      "link": "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns/",
+      "story_title": "Feds’ bet on AI company Cohere raises red flags among some critics",
+      "slot": "10:40",
+      "format": "reel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Cohere",
+          "kind": "brand",
+          "wiki": "Cohere",
+          "scene": "artificial intelligence data center servers"
+        }
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-28/02-feed.jpg",
+      "video": "media/2026-12-28/02-reel.mp4",
+      "image": "media/2026-12-28/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b323a6ad6fba3bb9b089522"
+    },
+    {
+      "category": "FAMOUS CANADIANS",
+      "headline": "Joshua Kutryk steps outside the ISS for a fourth time",
+      "subline": "A Canadian astronaut is doing hands-on repairs to keep the station running",
+      "caption": "A Canadian just stepped outside the International Space Station for the fourth time. 🚀\n\nCanadian astronaut Joshua Kutryk carried out a fourth spacewalk. His job was to repair parts of the International Space Station. It is the latest hands-on mission for Canada's astronaut corps in orbit.\n\nWhy it matters: Canada has a direct role in keeping the space station working, and Canadians are doing that work in person.\n\nWould you ever take a job that meant working in open space? Tell us below.\n\n@astro_kutryk\n\n#Canada #JoshuaKutryk #CanadianSpaceAgency #ISS #CanadaNews",
+      "photo_queries": [
+        "Joshua Kutryk astronaut",
+        "International Space Station spacewalk",
+        "astronaut spacewalk Earth background"
+      ],
+      "hook": "A Canadian, outside the station, fixing it",
+      "stat_value": "4",
+      "stat_label": "Spacewalks for Joshua Kutryk",
+      "layout": "photo_hero",
+      "source": "The Globe and Mail",
+      "credit": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0FJdzlKaXBhNXpTX0FCMHZSRmlkTXRjajBPM3B4UXJRMTc0OWdXZE9PNjVQeUZlYk1KekxZenJmVFJaYUM4ODJRUXZOZ2NvUVVIbExZNXdNVnQwTGFGWDhDV2dUNm9mdjB4NmpHeWVYRWZzd0N5UE9Vbmc5SmRPS29fUlIyczVMRDBoMTFReUdjVTNLSzlvaXlPczZTT0pCWWVnV2I3eFEtdw?oc=5",
+      "story_title": "Canadian astronaut Joshua Kutryk carries out repairs on ISS during fourth spacewalk - The Globe and Mail",
+      "slot": "12:43",
+      "format": "reel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Joshua Kutryk",
+          "kind": "person",
+          "wiki": "Joshua Kutryk",
+          "scene": "astronaut spacewalk in orbit"
+        }
+      ],
+      "tags": [
+        "astro_kutryk"
+      ],
+      "photo_file": "media/2026-12-28/03-photo.jpg",
+      "photo_credit": "Photo: Bill Stafford / Public domain / Wikimedia",
+      "fallback_image": "media/2026-12-28/03-feed.jpg",
+      "video": "media/2026-12-28/03-reel.mp4",
+      "image": "media/2026-12-28/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b323a6f22efac6be406bc12"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:51",
+      "format": "story",
+      "number": 4,
+      "images": [
+        "media/2026-12-28/04-1.jpg",
+        "media/2026-12-28/04-2.jpg"
+      ],
+      "image": "media/2026-12-28/04-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
