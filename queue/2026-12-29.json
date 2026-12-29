@@ -1,0 +1,201 @@
+{
+  "day": "2026-12-29",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:22",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-29/01-1.jpg",
+        "media/2026-12-29/01-2.jpg",
+        "media/2026-12-29/01-3.jpg",
+        "media/2026-12-29/01-4.jpg"
+      ],
+      "image": "media/2026-12-29/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Bombardier",
+      "headline": "From a Valcourt snowmobile maker to a business jet giant",
+      "hook": "From snowmobiles to private jets",
+      "wiki": "Bombardier Inc.",
+      "facts": [
+        "Founded in 1942 in Valcourt by Joseph-Armand Bombardier",
+        "Turnover grew sixfold in six years in the late 1980s",
+        "Today it builds the Global and Challenger business jet families"
+      ],
+      "slides": [
+        {
+          "title": "Born in Valcourt",
+          "body": "Joseph-Armand Bombardier founded the company in 1942 in Valcourt to sell his snowmobiles. Today, Bombardier is headquartered in Montreal."
+        },
+        {
+          "title": "Going multinational",
+          "body": "In the 1970s and 1980s, Bombardier expanded into public transit vehicles and commercial jets. Its key move was buying struggling government-owned firms cheaply and turning them around."
+        },
+        {
+          "title": "A triple crown",
+          "body": "By the late 1980s, turnover had grown sixfold in six years. Bombardier led North American rail manufacturing, topped Canadian aerospace and was the world's leading snowmobile maker."
+        },
+        {
+          "title": "A costly bet and a new focus",
+          "body": "The CSeries jet launch left the company deep in debt and near bankruptcy by 2015. It sold nearly everything except business jets and now builds the Global and Challenger series."
+        }
+      ],
+      "subline": "",
+      "caption": "It started with a snowmobile in small-town Quebec. ✈️\n\nJoseph-Armand Bombardier founded the company in Valcourt in 1942. Over the following decades, it grew into one of the world's biggest makers of trains and aircraft. Then the CSeries program pushed it to the edge of bankruptcy by 2015. Today, Bombardier focuses on one thing: business jets.\n\nWas narrowing down to business jets the right move, or did Canada lose something big? Tell us in the comments 👇\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@bombardier_jets\n\n#Canada #CanadianIcons #Bombardier #MadeInCanada #CanadianAviation",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Bombardier_Inc.",
+      "story_title": "Bombardier",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "09:28",
+      "format": "carousel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Bombardier",
+          "kind": "brand",
+          "wiki": "Bombardier Inc.",
+          "scene": "business jet on runway"
+        }
+      ],
+      "tags": [
+        "bombardier_jets"
+      ],
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-29/02-1.jpg",
+      "images": [
+        "media/2026-12-29/02-1.jpg",
+        "media/2026-12-29/02-2.jpg",
+        "media/2026-12-29/02-3.jpg",
+        "media/2026-12-29/02-4.jpg",
+        "media/2026-12-29/02-5.jpg",
+        "media/2026-12-29/02-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "INTEREST RATES",
+      "headline": "Macklem says he's 'more comfortable' with today's rates",
+      "subline": "A signal for borrowers and savers that the Bank of Canada sees less pressure to move",
+      "caption": "The Bank of Canada governor just hinted at where rates may be headed. 🏦\n\nTiff Macklem says he feels more comfortable with current interest rates as inflation cools. He would not say what comes next for him personally. He did appear to rule out a move into politics, the path taken by his predecessor and now Prime Minister Mark Carney.\n\nWhy it matters: Cooling inflation and a governor at ease with current rates point to less pressure for sudden moves. That matters for anyone with a mortgage renewal, a business loan or savings tied to rates.\n\nShould the Bank hold steady from here, or is there still room to move? Tell us below.\n\n#Canada #BankOfCanada #InterestRates #CanadianEconomy #CanadaNews",
+      "photo_queries": [
+        "Tiff Macklem",
+        "Bank of Canada building Ottawa",
+        "Canadian dollar coins"
+      ],
+      "hook": "The Bank of Canada governor sounds more relaxed",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/",
+      "story_title": "BoC’s Macklem ‘more comfortable’ with current rates as inflation cools",
+      "slot": "13:43",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-29/03-photo.jpg",
+      "photo_credit": "Photo: Bank of Canada - Banque du Canada / CC BY 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-29/03-feed.jpg",
+      "video": "media/2026-12-29/03-reel.mp4",
+      "image": "media/2026-12-29/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b3392300bcaeb757b066d33"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Most Canadians now keep cash on hand for a cyberattack",
+      "subline": "Attacks on banks, hospitals and governments have Canadians planning for systems going down",
+      "caption": "Cash is making a comeback, and fear of hackers is the reason. 💵\n\nA new poll finds most Canadians have taken out cash in case a cyberattack knocks out services. Cyberattacks have hit governments, hospitals and banks. Ottawa has urged Canadians to keep cash available for emergencies.\n\nWhy it matters: If payment systems go offline, households and small businesses that rely only on cards and apps could be stuck. Having a backup plan is becoming part of everyday budgeting.\n\nHave you started keeping cash at home, or do you think the worry is overblown? Let us know.\n\n#Canada #Cybersecurity #CanadianBanking #PersonalFinance #CanadaNews",
+      "photo_queries": [
+        "Canadian banknotes cash",
+        "ATM withdrawal Canada",
+        "cybersecurity laptop"
+      ],
+      "hook": "Why Canadians are quietly pulling out cash",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "hook",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12207731/cash-on-hand-cyberattack-polling/",
+      "story_title": "Most Canadians have taken out cash in case of cyberattack: poll",
+      "slot": "16:22",
+      "format": "single",
+      "number": 4,
+      "photo_file": "",
+      "image": "media/2026-12-29/04-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "FAMOUS CANADIANS",
+      "headline": "Marie-Philip Poulin named Canada's top female athlete of the year",
+      "subline": "The Montréal Victoire captain earns one of Canadian sport's top annual honours",
+      "caption": "Another chapter for one of the greatest to ever wear the Maple Leaf. 🇨🇦\n\nMarie-Philip Poulin has won The Canadian Press female athlete of the year award. The Montréal Victoire captain remains one of the most recognizable names in Canadian hockey.\n\nWhy it matters: Recognition at this level keeps women's professional hockey in the spotlight, helping the league, its teams and young players across the country.\n\nWhere does Poulin rank among Canada's all-time great athletes? Share your take.\n\n@pou29\n\nSource: The Canadian Press.\n\n#Canada #MariePhilipPoulin #MontrealVictoire #WomensHockey #TeamCanada",
+      "photo_queries": [
+        "Marie-Philip Poulin",
+        "Montreal Victoire hockey",
+        "women's hockey arena Canada"
+      ],
+      "hook": "Canada's hockey captain adds another big honour",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "photo_hero",
+      "source": "Hockey.com",
+      "credit": "The Canadian Press",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbnhVUTRkNHQ4VFlxeXFucFQ2R0ZhSkhXZEh2TEVabURIQ0RGNWctN1hFUURaTHQ2MV8xUmRUSkZxVWtVbU1vMElsWFB0cUlLUG11R2RxMlRFSVQycjJsWFlRd2t0ZjYtYnpYNGNfbmFVV2R3eFNlcU41Z0Ywa05NdnNra2V2SFhPYUl5aG8zWE9MZlVnUVJyY3dR?oc=5",
+      "story_title": "Montréal Victoire captain Marie-Philip Poulin wins Canadian Press female athlete of the year - Hockey.com",
+      "slot": "19:07",
+      "format": "reel",
+      "number": 5,
+      "subjects": [
+        {
+          "name": "Marie-Philip Poulin",
+          "kind": "person",
+          "wiki": "Marie-Philip Poulin",
+          "scene": "women's ice hockey game"
+        }
+      ],
+      "tags": [
+        "pou29"
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-29/05-feed.jpg",
+      "video": "media/2026-12-29/05-reel.mp4",
+      "image": "media/2026-12-29/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b33923434ca540e4d026a75"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "20:43",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-29/06-1.jpg",
+        "media/2026-12-29/06-2.jpg"
+      ],
+      "image": "media/2026-12-29/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
