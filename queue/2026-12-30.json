@@ -181,6 +181,68 @@
       ],
       "image": "media/2026-12-30/05-1.jpg",
       "status": "approved"
+    },
+    {
+      "category": "MARKETS",
+      "stock_mode": "swing",
+      "headline": "BlackBerry surges 11.7% to a three-month high",
+      "hook": "BlackBerry jumped while the TSX slipped",
+      "subline": "",
+      "stat_value": "+11.7%",
+      "stat_label": "BlackBerry today, TSX's top gainer",
+      "layout": "stat",
+      "slides": [
+        {
+          "title": "BlackBerry +11.7%",
+          "body": "BlackBerry closed at $20.89, up 11.7% and the TSX's top gainer. It's up 62.7% over the past month and finished at its three-month high."
+        },
+        {
+          "title": "No news behind the jump",
+          "body": "No company news explained the move today. Some see a rally like this as a sign of momentum. Others say big moves without news deserve caution."
+        },
+        {
+          "title": "TSX -0.6%",
+          "body": "The S&P/TSX Composite fell 0.6% to 35,318.87. It's still up 1.0% on the week and 1.4% on the month."
+        },
+        {
+          "title": "Cannabis and miners lag",
+          "body": "Canopy Growth fell 5.5% to $0.52, a three-month low. Ivanhoe Mines -2.1%, Kinross -2.1% and First Quantum -2.0% also slid."
+        },
+        {
+          "title": "Other gainers",
+          "body": "Air Canada +1.5%, goeasy +1.4% and Rogers +1.0%. Rogers closed at $56.39, its three-month high."
+        }
+      ],
+      "caption": "A Canadian tech name had a big day 📈 BlackBerry rose 11.7% to $20.89, capping a 62.7% month. No company news explained the move. The wider TSX slipped 0.6%, with cannabis and miners leading the declines. Is a rally without a clear catalyst a signal of confidence, or a reason for caution? Market data, not financial advice.\n\n#TSX #BlackBerry #CanadianBusiness #StockMarket",
+      "photo_queries": [],
+      "photo_file": "media/2026-12-30/06-photo.jpg",
+      "source": "",
+      "link": "",
+      "story_title": "stocks-2026-12-30",
+      "name": "BlackBerry",
+      "number": 6,
+      "slot": "16:30",
+      "format": "carousel",
+      "status": "approved",
+      "subjects": [
+        {
+          "name": "BlackBerry",
+          "kind": "brand",
+          "wiki": "BlackBerry Limited",
+          "scene": "cybersecurity software office"
+        }
+      ],
+      "photo_credit": "Photo: Michael Pereira / CC BY-SA 4.0 / Wikimedia",
+      "image": "media/2026-12-30/06-1.jpg",
+      "images": [
+        "media/2026-12-30/06-1.jpg",
+        "media/2026-12-30/06-2.jpg",
+        "media/2026-12-30/06-3.jpg",
+        "media/2026-12-30/06-4.jpg",
+        "media/2026-12-30/06-5.jpg",
+        "media/2026-12-30/06-6.jpg",
+        "media/2026-12-30/06-7.jpg"
+      ]
     }
   ]
 }
