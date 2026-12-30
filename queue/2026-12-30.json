@@ -1,0 +1,179 @@
+{
+  "day": "2026-12-30",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:19",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-30/01-1.jpg",
+        "media/2026-12-30/01-2.jpg",
+        "media/2026-12-30/01-3.jpg"
+      ],
+      "image": "media/2026-12-30/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Michael J. Fox",
+      "headline": "Michael J. Fox: a Canadian star who conquered Hollywood",
+      "hook": "From child actor to Order of Canada",
+      "wiki": "Michael J. Fox",
+      "facts": [
+        "Five Primetime Emmys, four Golden Globes and a Grammy",
+        "Inducted into Canada's Walk of Fame in 2000",
+        "Made a Companion of the Order of Canada in 2026"
+      ],
+      "slides": [
+        {
+          "title": "Where it started",
+          "body": "Born Michael Andrew Fox on June 9, 1961, he began acting as a child in the 1970s. He later took the stage name Michael J. Fox."
+        },
+        {
+          "title": "The big break",
+          "body": "As Alex P. Keaton on NBC's Family Ties (1982–1989), he became a TV favourite. Then came Marty McFly in the Back to the Future trilogy (1985–1990)."
+        },
+        {
+          "title": "A career of hits",
+          "body": "Teen Wolf, The Secret of My Success and The American President followed. He led ABC's Spin City and voiced Stuart Little and Milo Thatch in Atlantis."
+        },
+        {
+          "title": "Honoured on both sides",
+          "body": "Canada's Walk of Fame in 2000, Hollywood's in 2002. The Presidential Medal of Freedom in 2025, then Companion of the Order of Canada in 2026."
+        }
+      ],
+      "subline": "",
+      "caption": "Great Scott, what a career. ⚡\nMichael J. Fox went from child actor to one of the most recognizable faces on screen.\n- Marty McFly in the Back to the Future trilogy\n- Alex P. Keaton on Family Ties and Mike Flaherty on Spin City\n- Five Emmys, four Golden Globes and a Grammy\n- Companion of the Order of Canada in 2026\nWhat's your favourite Michael J. Fox role? 🎬\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@realmikejfox\n\n#Canada #CanadianIcons #MichaelJFox #BackToTheFuture #CanadianActors",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Michael_J._Fox",
+      "story_title": "Michael J. Fox",
+      "subject_kind": "person",
+      "slot": "10:58",
+      "format": "carousel",
+      "number": 2,
+      "subjects": [
+        {
+          "name": "Michael J. Fox",
+          "kind": "person",
+          "wiki": "Michael J. Fox",
+          "scene": "film set camera"
+        }
+      ],
+      "tags": [
+        "realmikejfox"
+      ],
+      "photo_file": "media/2026-12-30/02-photo.jpg",
+      "photo_credit": "Photo: Chuck Kennedy (Pete for America) / Public domain / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2026-12-30/02-1.jpg",
+      "images": [
+        "media/2026-12-30/02-1.jpg",
+        "media/2026-12-30/02-2.jpg",
+        "media/2026-12-30/02-3.jpg",
+        "media/2026-12-30/02-4.jpg",
+        "media/2026-12-30/02-5.jpg",
+        "media/2026-12-30/02-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Ontario's top court rules Ottawa must pay Mobilicity investors",
+      "subline": "Taxpayers face a damages bill in the hundreds of millions over a wireless policy change",
+      "caption": "A wireless policy change from years ago could now cost Ottawa hundreds of millions. ⚖️\n\nOntario's top court has sided with investors in the former wireless carrier Mobilicity in their lawsuit against the federal government. The investors argued they lost money after Ottawa unexpectedly changed its rules on reselling wireless spectrum. The ruling leaves the federal government on the hook for damages in the hundreds of millions of dollars.\n\nWhy it matters: The payout comes from public funds. The case also tests how far businesses can rely on federal rules staying the same when they make big investment decisions.\n\nShould governments be liable when a policy change hits investors, or do they need room to change course? Where do you stand?\n\nSource: Court of Appeal for Ontario.\n\n#Canada #Mobilicity #CanadianTelecom #CdnPoli #CanadaNews",
+      "photo_queries": [
+        "Osgoode Hall Toronto",
+        "Parliament Hill Ottawa",
+        "cell tower Canada"
+      ],
+      "hook": "A spectrum rule change just cost Ottawa big",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Globe and Mail Business",
+      "credit": "Court of Appeal for Ontario",
+      "link": "https://www.theglobeandmail.com/business/article-ontario-court-of-appeal-decision-mobility-investors-lawsuit-ottawa/",
+      "story_title": "Ontario’s top court sides with Mobilicity investors in spectrum resale suit against Ottawa",
+      "slot": "15:24",
+      "format": "reel",
+      "number": 3,
+      "subjects": [
+        {
+          "name": "Mobilicity",
+          "kind": "brand",
+          "wiki": "Mobilicity",
+          "scene": "cell tower"
+        }
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-30/03-feed.jpg",
+      "video": "media/2026-12-30/03-reel.mp4",
+      "image": "media/2026-12-30/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b34dcf0436250c81f0216f2"
+    },
+    {
+      "category": "PEOPLE SPOTLIGHT",
+      "headline": "Ontario man among 6 Canadians living with a Neuralink brain chip",
+      "subline": "Brain-chip tech is already helping Canadians with paralysis regain some independence",
+      "caption": "Six Canadians now have Elon Musk's Neuralink chip in their brains. One of them is from Ontario. 🧠\n\nJackson Harding was left paralyzed from the neck down after a serious car crash. He now uses an implant about the size of a quarter. He says it has given him a new sense of autonomy in daily life.\n\nWhy it matters: Brain-computer interfaces are moving from labs into the lives of real Canadian patients, raising new questions for health care, accessibility and privacy.\n\nWould you trust a tech company's chip inside your brain if it gave you more independence? Tell us why or why not.\n\nSource: Global News Canada.\n\n#Canada #Neuralink #Ontario #CanadianTech #CanadaNews",
+      "photo_queries": [
+        "Neuralink brain chip",
+        "Elon Musk Neuralink",
+        "person using computer accessibility"
+      ],
+      "hook": "A quarter-sized chip changed his daily life",
+      "stat_value": "6",
+      "stat_label": "Canadians with a Neuralink brain chip",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "Global News Canada",
+      "link": "https://globalnews.ca/news/12204945/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-brain-chip/",
+      "story_title": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
+      "slot": "19:50",
+      "format": "reel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "Neuralink",
+          "kind": "brand",
+          "wiki": "Neuralink",
+          "scene": "brain scan research lab"
+        }
+      ],
+      "photo_file": "",
+      "fallback_image": "media/2026-12-30/04-feed.jpg",
+      "video": "media/2026-12-30/04-reel.mp4",
+      "image": "media/2026-12-30/04-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b34dcf47dd0814599000e84"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:10",
+      "format": "story",
+      "number": 5,
+      "images": [
+        "media/2026-12-30/05-1.jpg",
+        "media/2026-12-30/05-2.jpg"
+      ],
+      "image": "media/2026-12-30/05-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
