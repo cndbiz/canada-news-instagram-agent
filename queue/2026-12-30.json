@@ -161,8 +161,11 @@
       "fallback_image": "media/2026-12-30/04-feed.jpg",
       "video": "media/2026-12-30/04-reel.mp4",
       "image": "media/2026-12-30/04-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b34dcf47dd0814599000e84"
+      "status": "posted",
+      "onlypult_id": "6b34dcf47dd0814599000e84",
+      "permalink": "https://www.instagram.com/reel/Dhl-rNGh-p5/",
+      "posted_at": "2026-12-30T20:40:33.008710-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "DAILY RECAP",
