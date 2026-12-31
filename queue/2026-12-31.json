@@ -1,0 +1,198 @@
+{
+  "day": "2026-12-31",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "06:55",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2026-12-31/01-1.jpg",
+        "media/2026-12-31/01-2.jpg",
+        "media/2026-12-31/01-3.jpg",
+        "media/2026-12-31/01-4.jpg"
+      ],
+      "image": "media/2026-12-31/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "ECONOMY",
+      "headline": "Home prices fall 23% from peak, leaving more owners underwater",
+      "subline": "More Canadian homeowners now owe more on their mortgage than their home is worth",
+      "caption": "The typical Canadian home is worth 23% less than it was at the 2022 peak. 🏠\n\nSteep price declines across the country mean more Canadians are now underwater on their mortgages. That means they owe more on the loan than the home would sell for. The slide hits buyers who bought near the top hardest.\n\nWhy it matters: Owners who are underwater may find it harder to sell, move or refinance without covering the gap themselves. For buyers, lower prices change the math on getting into the market.\n\nAre falling prices a relief for buyers or a warning sign for owners? Tell us in the comments.\n\nSource: Globe and Mail Business.\n\n#Canada #CanadianRealEstate #HousingMarket #Mortgages #CanadaNews",
+      "photo_queries": [
+        "Toronto house for sale sign",
+        "Canadian suburban homes"
+      ],
+      "hook": "Canada's home prices are still sliding",
+      "stat_value": "23%",
+      "stat_label": "Drop in typical home price since 2022 peak",
+      "layout": "stat",
+      "source": "Globe and Mail Business",
+      "credit": "Globe and Mail Business",
+      "link": "https://www.theglobeandmail.com/business/article-more-canadians-underwater-on-their-mortgages-equifax/",
+      "story_title": "Steep home-price declines leave more Canadians underwater on their mortgages",
+      "slot": "11:19",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "media/2026-12-31/02-photo.jpg",
+      "photo_credit": "Photo: Ken Lund from Reno, Nevada, USA / CC BY-SA 2.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2026-12-31/02-feed.jpg",
+      "video": "media/2026-12-31/02-reel.mp4",
+      "image": "media/2026-12-31/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b3630db046643466c080072"
+    },
+    {
+      "category": "BUSINESS NEWS",
+      "headline": "Canadian furniture makers brace for higher U.S. tariffs Jan. 1",
+      "subline": "Exporters face higher costs selling into the U.S. starting tomorrow unless increases are delayed",
+      "caption": "Canadian furniture makers are counting down to New Year's Day for a different reason.\n\nHigher U.S. tariffs on furniture are set to take effect on January 1, 2027. Some Canadian business owners are hoping President Trump delays the increases again, as he has before. Others are preparing for the hit.\n\nWhy it matters: Higher tariffs can raise costs for Canadian manufacturers that sell to U.S. customers, which can affect their orders, margins and jobs.\n\nShould Canadian exporters keep betting on the U.S. market or look elsewhere? Share your view below.\n\n#Canada #CanadaUSTrade #Tariffs #CanadianManufacturing #CanadianBusiness",
+      "photo_queries": [
+        "Canadian furniture factory workers",
+        "furniture manufacturing workshop"
+      ],
+      "hook": "Canadian furniture makers face a Jan. 1 deadline",
+      "stat_value": "",
+      "stat_label": "",
+      "layout": "split",
+      "source": "Globe and Mail Business",
+      "credit": "",
+      "link": "https://www.theglobeandmail.com/business/article-canadian-furniture-makers-brace-higher-us-tariffs-january-1/",
+      "story_title": "Canadian furniture makers brace for higher U.S. tariffs as deadline looms",
+      "slot": "15:27",
+      "format": "reel",
+      "number": 3,
+      "photo_file": "media/2026-12-31/03-photo.jpg",
+      "photo_credit": "Photo: runran / CC BY-SA 2.0 / Wikimedia",
+      "fallback_image": "media/2026-12-31/03-feed.jpg",
+      "video": "media/2026-12-31/03-reel.mp4",
+      "image": "media/2026-12-31/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b3630de83a30fd84f008333"
+    },
+    {
+      "style": "spotlight",
+      "category": "BRAND SPOTLIGHT",
+      "name": "Cirque du Soleil",
+      "headline": "How Quebec street performers reinvented the circus",
+      "hook": "From stilt walkers to world stage",
+      "wiki": "Cirque du Soleil",
+      "facts": [
+        "Founded June 16, 1984, in Baie-Saint-Paul, Quebec",
+        "World's largest contemporary circus producer",
+        "No performing animals, just theatrical storytelling"
+      ],
+      "slides": [
+        {
+          "title": "Born on stilts",
+          "body": "Before Cirque du Soleil, there was Les Échassiers, a stilt-walking troupe that toured Quebec in various forms from 1979 to 1983."
+        },
+        {
+          "title": "A grant changes everything",
+          "body": "Money was tight until 1983, when the Canada Council for the Arts funded a show for the 450th anniversary of Jacques Cartier's voyage to Canada."
+        },
+        {
+          "title": "The first big show",
+          "body": "Le Grand Tour du Cirque du Soleil was a hit in 1984. With a second year of funding, Guy Laliberté hired Guy Caron of the National Circus School to rebuild it as a proper circus."
+        },
+        {
+          "title": "A new kind of circus",
+          "body": "Character-driven theatre and no performing animals helped define nouveau cirque. Today, the Montreal-based company is the world's largest contemporary circus producer."
+        }
+      ],
+      "subline": "",
+      "caption": "Two street performers from Quebec changed the circus forever. 🎪\n\nGuy Laliberté and Gilles Ste-Croix founded Cirque du Soleil in Baie-Saint-Paul on June 16, 1984. It started as Les Échassiers, a stilt-walking troupe touring Quebec. A Canada Council for the Arts grant helped fund their breakout show. Swapping animal acts for theatrical storytelling, they helped define contemporary circus, and grew into the largest producer of it in the world, headquartered in Montreal's Saint-Michel area.\n\nHave you seen a Cirque du Soleil show? Which one stuck with you?\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n@cirquedusolei\n\n#Canada #CanadianIcons #CirqueDuSoleil #MadeInQuebec #Montreal",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+      "story_title": "Cirque du Soleil",
+      "subject_kind": "brand",
+      "photo_hit": null,
+      "slot": "17:32",
+      "format": "carousel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "Cirque du Soleil",
+          "kind": "brand",
+          "wiki": "Cirque du Soleil",
+          "scene": "acrobats performing under big top"
+        },
+        {
+          "name": "Guy Laliberté",
+          "kind": "person",
+          "wiki": "Guy Laliberté",
+          "scene": "circus stilt walkers street performance"
+        }
+      ],
+      "tags": [
+        "cirquedusolei"
+      ],
+      "photo_file": "",
+      "layout": "spotlight_card",
+      "image": "media/2026-12-31/04-1.jpg",
+      "images": [
+        "media/2026-12-31/04-1.jpg",
+        "media/2026-12-31/04-2.jpg",
+        "media/2026-12-31/04-3.jpg",
+        "media/2026-12-31/04-4.jpg",
+        "media/2026-12-31/04-5.jpg",
+        "media/2026-12-31/04-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "Doug Ford pushes tougher penalties for home invasions",
+      "subline": "Proposed changes could reshape how Ontario handles break-ins and homeowner self-defence",
+      "caption": "Toronto saw violent home break-ins rise 45% this past year. Now Ontario's premier wants the law to change. ⚖️\n\nPremier Doug Ford is calling for harsher penalties for home invasions and stronger rights for people who defend themselves at home. He frames the push as a response to the spike in violent break-ins in Toronto. Supporters see it as protecting families, while the scope of self-defence rights is a long-debated legal question.\n\nWhy it matters: The proposals could affect how homeowners are treated under the law if they confront an intruder, and how offenders are sentenced.\n\nWhere do you stand: should self-defence rights at home be expanded? Let us know in the comments.\n\n#Canada #DougFord #OntarioPolitics #Toronto #CanadaNews",
+      "photo_queries": [
+        "Doug Ford",
+        "Queen's Park Toronto",
+        "Toronto residential street at night"
+      ],
+      "hook": "Toronto break-ins jumped 45% this year",
+      "stat_value": "45%",
+      "stat_label": "Rise in violent home break-ins in Toronto",
+      "layout": "photo_hero",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12210061/ontario-home-invasion-laws-homeowner-self-defence-protections/",
+      "story_title": "Ford pushes for tougher home invasion penalties, stronger self-defence rights",
+      "slot": "21:19",
+      "format": "single",
+      "number": 5,
+      "photo_file": "media/2026-12-31/05-photo.jpg",
+      "photo_credit": "Photo: Unknown authorUnknown author / Public domain / Wikimedia",
+      "subjects": [],
+      "image": "media/2026-12-31/05-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:39",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2026-12-31/06-1.jpg",
+        "media/2026-12-31/06-2.jpg"
+      ],
+      "image": "media/2026-12-31/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
