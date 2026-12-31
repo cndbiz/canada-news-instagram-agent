@@ -155,7 +155,9 @@
         "media/2026-12-31/04-5.jpg",
         "media/2026-12-31/04-6.jpg"
       ],
-      "status": "approved"
+      "status": "posted",
+      "permalink": "https://www.instagram.com/p/DhoWpbWFFJU/",
+      "posted_at": "2026-12-31T17:58:25.739502-05:00"
     },
     {
       "category": "POLITICS",
@@ -223,11 +225,13 @@
       "slot": "breaking",
       "format": "single",
       "number": 7,
-      "status": "approved",
+      "status": "posted",
       "photo_file": "media/2026-12-31/07-photo.jpg",
       "photo_credit": "Photo: Marek Ślusarczyk (Tupungato) Photo portfolio / CC BY 3.0 / Wikimedia",
       "subjects": [],
-      "image": "media/2026-12-31/07-1.jpg"
+      "image": "media/2026-12-31/07-1.jpg",
+      "permalink": "https://www.instagram.com/p/DhoWrJolGvC/",
+      "posted_at": "2026-12-31T17:58:38.765530-05:00"
     },
     {
       "category": "BREAKING",
@@ -240,11 +244,13 @@
       "slot": "breaking",
       "format": "story",
       "number": 8,
-      "status": "approved",
+      "status": "posted",
       "images": [
         "media/2026-12-31/08-1.jpg"
       ],
-      "image": "media/2026-12-31/08-1.jpg"
+      "image": "media/2026-12-31/08-1.jpg",
+      "permalink": "https://www.instagram.com/stories/canadianbusiness/4064598492693419983",
+      "posted_at": "2026-12-31T17:58:52.875236-05:00"
     }
   ]
 }
