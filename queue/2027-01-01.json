@@ -76,8 +76,11 @@
       "fallback_image": "media/2027-01-01/03-feed.jpg",
       "video": "media/2027-01-01/03-reel.mp4",
       "image": "media/2027-01-01/03-reel.jpg",
-      "status": "scheduled",
-      "onlypult_id": "6b3783383b969a856e00bfd2"
+      "status": "posted",
+      "onlypult_id": "6b3783383b969a856e00bfd2",
+      "permalink": "https://www.instagram.com/reel/DhqF7mbTh_l/",
+      "posted_at": "2027-01-01T10:26:40.904236-05:00",
+      "posted_as": "Reel via Onlypult (scheduled)"
     },
     {
       "category": "WEEK IN CANADA",
