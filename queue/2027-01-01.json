@@ -1,0 +1,186 @@
+{
+  "day": "2027-01-01",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:00",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2027-01-01/01-1.jpg",
+        "media/2027-01-01/01-2.jpg",
+        "media/2027-01-01/01-3.jpg"
+      ],
+      "image": "media/2027-01-01/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "kind": "greeting",
+      "category": "GREETING",
+      "name": "New Year's Day",
+      "headline": "Happy New Year, Canada",
+      "hook": "Happy New Year, Canada",
+      "subline": "Here's to bold ideas and shared wins from coast to coast to coast",
+      "caption": "As 2027 begins, we're grateful for every founder, worker, and neighbour who keeps Canada's communities and businesses moving forward. Whatever you're building this year, may it bring growth, good health, and time with the people who matter most. What's one goal you're excited to chase in 2027?\n\n#Canada #HappyNewYear #NewYear2027 #CanadianBusiness #ShopLocalCanada",
+      "photo_queries": [
+        "New Year fireworks Toronto",
+        "fireworks Parliament Hill Ottawa",
+        "fireworks Vancouver"
+      ],
+      "story_title": "New Year's Day 2027",
+      "source": "",
+      "link": "",
+      "slot": "09:00",
+      "format": "single",
+      "number": 2,
+      "photo_file": "media/2027-01-01/02-photo.jpg",
+      "photo_credit": "Photo: Thom Quine / CC BY 2.0 / Wikimedia",
+      "layout": "greeting",
+      "image": "media/2027-01-01/02-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "U.S. moves to raise tariffs on Canadian cars and core parts to 35%",
+      "subline": "Union warns Canadian auto jobs and Detroit Three plants face rising pressure",
+      "caption": "Washington just raised the stakes for Canada's auto sector. 🚗\n\nOn Dec. 31, the United States announced it intends to lift tariffs on Canadian-made vehicles and core auto parts to 35%. Prime Minister Mark Carney called the move unjustified and said it violates U.S. commitments under CUSMA. An auto workers' union says the combined parts and vehicle tariffs sharply escalate the threat to Canadian jobs.\n\nWhy it matters: Auto workers, parts suppliers and the communities that rely on them face more uncertainty. The union warns the pressure also hits Detroit Three manufacturing on both sides of the border.\n\nHow should Ottawa respond to the proposed tariffs? Tell us where you stand.\n\nSource: Government of Canada.\n\n#Canada #CanadianAutoIndustry #Tariffs #CanadaUS #CanadaNews",
+      "photo_queries": [
+        "Mark Carney",
+        "Windsor Ontario auto plant",
+        "car assembly line"
+      ],
+      "hook": "A 35% tariff aimed at Canadian cars",
+      "stat_value": "35%",
+      "stat_label": "Proposed U.S. tariff on Canadian cars, parts",
+      "layout": "stat",
+      "source": "Canada Newswire",
+      "credit": "Government of Canada",
+      "link": "https://www.newswire.ca/news-releases/statement-by-prime-minister-carney-on-proposed-u-s-auto-tariffs-873836277.html",
+      "story_title": "Statement by Prime Minister Carney on proposed U.S. auto tariffs",
+      "slot": "10:10",
+      "format": "reel",
+      "number": 3,
+      "subjects": [],
+      "photo_file": "media/2027-01-01/03-photo.jpg",
+      "photo_credit": "Photo: Policy Exchange / CC BY 2.0 / Wikimedia",
+      "fallback_image": "media/2027-01-01/03-feed.jpg",
+      "video": "media/2027-01-01/03-reel.mp4",
+      "image": "media/2027-01-01/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b3783383b969a856e00bfd2"
+    },
+    {
+      "category": "WEEK IN CANADA",
+      "name": "Week in Canada",
+      "headline": "Week in Canada: Rates up, 35% auto tariffs, homes down 23%",
+      "subline": "The stories that mattered this week. Swipe for the essentials.",
+      "slides": [
+        {
+          "title": "Bank of Canada hikes rates again",
+          "body": "The Bank of Canada raised its key rate again. Macklem says he is now 'more comfortable' with rates but warns no decision is a sure thing. Loans and variable mortgages cost more."
+        },
+        {
+          "title": "U.S. hits Canadian autos with 35% tariff",
+          "body": "The U.S. raised tariffs on Canadian-built cars and auto parts to 35%. Furniture makers also face higher U.S. tariffs from Jan. 1 unless the increases are delayed."
+        },
+        {
+          "title": "Home prices down 23% from peak",
+          "body": "More owners now owe more on their mortgage than their home is worth. Stretched households are also turning to second mortgages to cope with tight finances."
+        },
+        {
+          "title": "Rogers says customer data may be exposed",
+          "body": "Rogers says hackers may have accessed customer data in Ontario, New Brunswick and N.L. Separately, most Canadians now keep cash on hand in case a cyberattack takes systems down."
+        },
+        {
+          "title": "Ottawa's $1.6B Cohere bet draws scrutiny",
+          "body": "Up to $1.6B in public money is tied to one Canadian AI company, Cohere. The size of the commitment is now drawing scrutiny."
+        },
+        {
+          "title": "Court: Ottawa must pay Mobilicity backers",
+          "body": "Ontario's top court ruled Ottawa must pay Mobilicity investors over a wireless policy change. Taxpayers face a damages bill in the hundreds of millions."
+        },
+        {
+          "title": "BlackBerry jumps 11.7%",
+          "body": "BlackBerry shares surged 11.7% this week, reaching a three-month high."
+        }
+      ],
+      "caption": "Higher rates, 35% tariffs and falling home prices all landed in the same week. 📊\n\nThe Bank of Canada raised its key rate again, while Macklem signalled he is more comfortable with current levels but said no decision is guaranteed. The U.S. lifted tariffs on Canadian cars and parts to 35%, with furniture exporters next in line. Home prices are down 23% from their peak, leaving more owners underwater.\n\nWhy it matters: Variable-rate borrowers and businesses using credit lines pay more, exporters to the U.S. face higher costs, and homeowners have less equity to lean on.\n\nWhich of these stories will affect your business or household the most in the new year?\n\n#Canada #WeekInReview #CanadianBusiness #WeekInCanada #BankOfCanada",
+      "photo_query": "",
+      "source": "This week's coverage",
+      "link": "",
+      "story_title": "week",
+      "slot": "12:11",
+      "format": "carousel",
+      "number": 4,
+      "photo_file": "",
+      "layout": "hook",
+      "image": "media/2027-01-01/04-1.jpg",
+      "images": [
+        "media/2027-01-01/04-1.jpg",
+        "media/2027-01-01/04-2.jpg",
+        "media/2027-01-01/04-3.jpg",
+        "media/2027-01-01/04-4.jpg",
+        "media/2027-01-01/04-5.jpg",
+        "media/2027-01-01/04-6.jpg",
+        "media/2027-01-01/04-7.jpg",
+        "media/2027-01-01/04-8.jpg",
+        "media/2027-01-01/04-9.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "CANADA NEWS",
+      "headline": "Ottawa not arranging flights for Canadians in Cuba after U.S. strikes",
+      "subline": "Canadians in Cuba can't count on a government-arranged flight home for now",
+      "caption": "Nearly 1,700 Canadians are registered in Cuba, and Ottawa isn't sending planes. ✈️\n\nAfter U.S. strikes on Cuba, the federal government says it is not offering flights for Canadians there. Global Affairs Canada says 1,694 Canadians were registered in the country as of Thursday. The department notes that figure is only an estimate.\n\nWhy it matters: Cuba is a common winter getaway for Canadians. Travellers already there, or planning a trip, may need to arrange their own way home.\n\nShould Ottawa be doing more to help Canadians abroad in a crisis, or is this the right call? Share your view.\n\nSource: Global Affairs Canada.\n\n#Canada #CanadiansInCuba #GlobalAffairsCanada #CanadaTravel #CanadaNews",
+      "photo_queries": [
+        "Havana Cuba",
+        "Global Affairs Canada Ottawa",
+        "airport departures board"
+      ],
+      "hook": "No government flights home from Cuba",
+      "stat_value": "1,694",
+      "stat_label": "Canadians registered in Cuba",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "Global Affairs Canada",
+      "link": "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
+      "story_title": "Ottawa not offering flights for Canadians in Cuba after U.S. strikes",
+      "slot": "14:34",
+      "format": "reel",
+      "number": 5,
+      "photo_file": "media/2027-01-01/05-photo.jpg",
+      "photo_credit": "Photo: Jorge Royan / CC BY-SA 3.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2027-01-01/05-feed.jpg",
+      "video": "media/2027-01-01/05-reel.mp4",
+      "image": "media/2027-01-01/05-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b37833d3b969a856e00bfd3"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:30",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2027-01-01/06-1.jpg",
+        "media/2027-01-01/06-2.jpg"
+      ],
+      "image": "media/2027-01-01/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
