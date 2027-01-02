@@ -1,0 +1,237 @@
+{
+  "day": "2027-01-02",
+  "posts": [
+    {
+      "category": "MORNING BRIEF",
+      "headline": "Morning Brief (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "brief",
+      "slot": "07:11",
+      "format": "story",
+      "number": 1,
+      "images": [
+        "media/2027-01-02/01-1.jpg",
+        "media/2027-01-02/01-2.jpg",
+        "media/2027-01-02/01-3.jpg"
+      ],
+      "image": "media/2027-01-02/01-1.jpg",
+      "status": "approved"
+    },
+    {
+      "category": "POLITICS",
+      "headline": "U.S. raises tariff on Canadian-made passenger cars to 35%",
+      "subline": "Canadian-built passenger vehicles now face a steeper levy to enter the U.S. market",
+      "caption": "Canadian-made cars just got a lot more expensive to sell in the U.S. 🚗\n\nU.S. President Donald Trump signed a proclamation on Thursday raising tariffs on Canadian passenger vehicles. The rate jumps from 25% to 35%, calculated on the vehicle's value. Canada's autoworkers' union says the move takes the sector in the \"wrong direction.\"\n\nWhy it matters: A 10-point jump in the levy raises the cost of every Canadian-built passenger vehicle headed across the border. That puts fresh pressure on automakers, parts suppliers and the communities that rely on them.\n\nHow should Ottawa respond: push back with countermeasures, or keep negotiating? Tell us where you stand 👇\n\n#Canada #AutoTariffs #CanadianAutoIndustry #CanadaUSTrade #CanadaNews",
+      "photo_queries": [
+        "Ambassador Bridge Windsor Detroit",
+        "Canadian auto assembly plant",
+        "car carrier truck border crossing"
+      ],
+      "hook": "A 10-point tariff jump hits Canadian autos",
+      "stat_value": "35%",
+      "stat_label": "New U.S. tariff on Canadian passenger vehicles",
+      "layout": "stat",
+      "source": "Global News Canada",
+      "credit": "",
+      "link": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+      "story_title": "U.S. tariff hike moves auto sector in ‘wrong direction,’ union says",
+      "slot": "09:25",
+      "format": "reel",
+      "number": 2,
+      "photo_file": "media/2027-01-02/02-photo.jpg",
+      "photo_credit": "Photo: Chris Woodrich / CC BY-SA 4.0 / Wikimedia",
+      "subjects": [],
+      "fallback_image": "media/2027-01-02/02-feed.jpg",
+      "video": "media/2027-01-02/02-reel.mp4",
+      "image": "media/2027-01-02/02-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b38d48bd5b9fc86aa03b562"
+    },
+    {
+      "category": "CANADIAN HISTORY",
+      "headline": "Canadian citizenship turns 80",
+      "subline": "The status millions of Canadians hold has been Canada's own since January 1, 1947",
+      "caption": "Canadian citizenship just turned 80. 🇨🇦\n\nThe Canadian Citizenship Act came into force on January 1, 1947. It made Canada the first Commonwealth country to create its own distinct citizenship. Prime Minister Mark Carney marked the anniversary on New Year's Day, calling it a defining milestone for Canada as a sovereign nation.\n\nWhy it matters: The citizenship Canadians hold today traces straight back to this 1947 law, the point where Canada began defining its own citizens.\n\nWhat does being Canadian mean to you in 2027? Share it below.\n\nSource: Government of Canada.\n\n#Canada #CanadianCitizenship #CanadianHistory #CanadaNews",
+      "photo_queries": [
+        "Parliament Hill Ottawa",
+        "Canadian citizenship ceremony",
+        "Canadian flag"
+      ],
+      "hook": "Canada's own citizenship began 80 years ago",
+      "stat_value": "80",
+      "stat_label": "Years since the Canadian Citizenship Act",
+      "layout": "stat",
+      "source": "Canada Newswire",
+      "credit": "Government of Canada",
+      "link": "https://www.newswire.ca/news-releases/statement-by-prime-minister-carney-on-the-80th-anniversary-of-canadian-citizenship-824338237.html",
+      "story_title": "Statement by Prime Minister Carney on the 80th anniversary of Canadian citizenship",
+      "slot": "12:19",
+      "format": "reel",
+      "number": 3,
+      "subjects": [],
+      "photo_file": "",
+      "fallback_image": "media/2027-01-02/03-feed.jpg",
+      "video": "media/2027-01-02/03-reel.mp4",
+      "image": "media/2027-01-02/03-reel.jpg",
+      "status": "scheduled",
+      "onlypult_id": "6b38d48f5211259c90034d82"
+    },
+    {
+      "style": "spotlight",
+      "category": "CANADIAN ICON",
+      "name": "Jim Carrey",
+      "headline": "From sketch comedy to Hollywood's $20 million man",
+      "hook": "The comedian who broke Hollywood's pay ceiling",
+      "wiki": "Jim Carrey",
+      "facts": [
+        "Born January 17, 1962; holds Canadian and American citizenship",
+        "First comedic actor paid $20M upfront (The Cable Guy, 1996)",
+        "Two Golden Globes, plus Grammy, Emmy and BAFTA nominations"
+      ],
+      "slides": [
+        {
+          "title": "Paying his dues",
+          "body": "Jim Carrey spent the 1980s sharpening his comedy act and taking supporting film roles. It was a long build before the big break."
+        },
+        {
+          "title": "The breakout",
+          "body": "Fox's sketch series In Living Color, which ran from 1990 to 1994, put Carrey on the map. His high-energy slapstick quickly stood out."
+        },
+        {
+          "title": "The 1994 explosion",
+          "body": "In a single year, Ace Ventura: Pet Detective, The Mask and Dumb and Dumber turned him into a box office star. Batman Forever and an Ace Ventura sequel followed in 1995."
+        },
+        {
+          "title": "A record and a legacy",
+          "body": "The Cable Guy made him the first comedic actor to earn $20 million upfront. Hits like Liar Liar, The Grinch and Bruce Almighty followed. Today he is also a visual artist."
+        }
+      ],
+      "subline": "",
+      "caption": "One Canadian comedian changed what Hollywood pays for laughs. 🎬\n\nJim Carrey broke out on Fox's In Living Color in the early 1990s. In 1994 alone, he starred in Ace Ventura, The Mask and Dumb and Dumber. With The Cable Guy in 1996, he became the first comedic actor to get a $20 million upfront salary. Along the way, he earned two Golden Globes and nominations for a Grammy, an Emmy and a BAFTA.\n\nWhich Jim Carrey role is your all-time favourite? 👇\n\nKnow a Canadian brand or person we should feature? Tell us in the comments.\n\n#Canada #CanadianIcons #JimCarrey #CanadianComedy #CanadianActors",
+      "photo_queries": [],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/Jim_Carrey",
+      "story_title": "Jim Carrey",
+      "subject_kind": "person",
+      "slot": "15:40",
+      "format": "carousel",
+      "number": 4,
+      "subjects": [
+        {
+          "name": "Jim Carrey",
+          "kind": "person",
+          "wiki": "Jim Carrey",
+          "scene": "comedy film set"
+        }
+      ],
+      "photo_file": "media/2027-01-02/04-photo.jpg",
+      "photo_credit": "Photo: SHOWTIME / CC BY 3.0 / Wikimedia",
+      "layout": "spotlight_hero",
+      "image": "media/2027-01-02/04-1.jpg",
+      "images": [
+        "media/2027-01-02/04-1.jpg",
+        "media/2027-01-02/04-2.jpg",
+        "media/2027-01-02/04-3.jpg",
+        "media/2027-01-02/04-4.jpg",
+        "media/2027-01-02/04-5.jpg",
+        "media/2027-01-02/04-6.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "style": "spotlight",
+      "kind": "history",
+      "category": "CANADIAN HISTORY",
+      "name": "The 1995 Quebec Referendum",
+      "headline": "Quebec 1995: Decided by 54,288 votes",
+      "hook": "Canada stayed together by just 54,288 votes in 1995",
+      "wiki": "1995 Quebec referendum",
+      "wikis": [],
+      "cta": null,
+      "facts": [
+        "No won with 50.58% of votes cast, a margin of 54,288",
+        "Turnout hit 93.52%, the highest in Quebec's history",
+        "Yes surged after Lucien Bouchard took over the campaign"
+      ],
+      "slides": [
+        {
+          "title": "A second vote on independence",
+          "body": "On 30 October 1995, Quebec voted for the second time on whether to proclaim sovereignty and become an independent country.",
+          "photo_query": "Quebec referendum October 30 1995"
+        },
+        {
+          "title": "Born from failed accords",
+          "body": "It followed years of debate after the Meech Lake and Charlottetown accords collapsed. Jacques Parizeau's Parti Québécois government launched it.",
+          "photo_query": "Jacques Parizeau 1995 Parti Québécois"
+        },
+        {
+          "title": "The comeback few predicted",
+          "body": "Early forecasts pointed to a heavy sovereignist defeat. Then Bloc Québécois leader Lucien Bouchard took over the Yes side, and it gained fast.",
+          "photo_query": "Lucien Bouchard Yes campaign 1995"
+        },
+        {
+          "title": "A record turnout",
+          "body": "93.52% of eligible voters cast a ballot, the largest turnout in Quebec's history.",
+          "photo_query": "Quebec voters polling station 1995 referendum"
+        },
+        {
+          "title": "Decided by 54,288 votes",
+          "body": "No won with 50.58% of the votes cast. The next day, Premier Jacques Parizeau announced he would resign.",
+          "photo_query": "No side celebration Montreal 1995 referendum"
+        },
+        {
+          "title": "The debate: what if Yes had won?",
+          "body": "Parizeau later said he would have quickly declared independence on his own if talks with Canada failed or were refused. That what-if is still debated.",
+          "photo_query": "Parizeau referendum night speech 1995"
+        }
+      ],
+      "subline": "",
+      "caption": "In 1995, Canada's future came down to about one percentage point. 🇨🇦 Quebec voted on sovereignty after the Meech Lake and Charlottetown accords failed. Early polls suggested a clear No, until Lucien Bouchard took over the Yes campaign. A record 93.52% turned out, and No won by just 54,288 votes. Parizeau later said he would have moved quickly toward a unilateral declaration if talks failed. Looking back, what do you think this close result says about Canada, and how should a country handle a question this big?\n\n#Canada #CanadianHistory #QuebecReferendum #Quebec1995",
+      "photo_queries": [
+        "Quebec referendum 1995",
+        "Lucien Bouchard Jacques Parizeau 1995"
+      ],
+      "source": "Wikipedia",
+      "link": "https://en.wikipedia.org/wiki/1995_Quebec_referendum",
+      "story_title": "The 1995 Quebec Referendum",
+      "slot": "19:42",
+      "format": "carousel",
+      "number": 5,
+      "photo_file": "",
+      "layout": "fact_carousel",
+      "image": "media/2027-01-02/05-1.jpg",
+      "images": [
+        "media/2027-01-02/05-1.jpg",
+        "media/2027-01-02/05-2.jpg",
+        "media/2027-01-02/05-3.jpg",
+        "media/2027-01-02/05-4.jpg",
+        "media/2027-01-02/05-5.jpg",
+        "media/2027-01-02/05-6.jpg",
+        "media/2027-01-02/05-7.jpg",
+        "media/2027-01-02/05-8.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "category": "DAILY RECAP",
+      "headline": "Evening recap (Story)",
+      "subline": "",
+      "caption": "",
+      "source": "",
+      "link": "",
+      "story_title": "recap",
+      "slot": "21:13",
+      "format": "story",
+      "number": 6,
+      "images": [
+        "media/2027-01-02/06-1.jpg",
+        "media/2027-01-02/06-2.jpg"
+      ],
+      "image": "media/2027-01-02/06-1.jpg",
+      "status": "approved"
+    }
+  ]
+}
